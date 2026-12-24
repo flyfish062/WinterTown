@@ -1,73 +1,80 @@
 {
-    "id":  "2020000000000000",
-    "quests":  [
-                   {
-                       "id":  "2020000000000101",
-                       "description":  [
-                                           "用普通箱子标出投料口和取货处，亲手从采集点送一趟木料。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2020000000000102",
-                                         "type":  "item",
-                                         "item":  "minecraft:chest"
-                                     },
-                                     {
-                                         "description":  "确认两处箱子标识清楚。",
-                                         "id":  "2020000000000103",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  0,
-                       "title":  "分开原料与成品"
-                   },
-                   {
-                       "id":  "2020000000000201",
-                       "description":  [
-                                           "查阅配方，接一段短传动，让流动水带动水车。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2020000000000202",
-                                         "type":  "item",
-                                         "item":  "create:water_wheel"
-                                     },
-                                     {
-                                         "description":  "确认水车在实际装置中转动。",
-                                         "id":  "2020000000000203",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  2,
-                       "title":  "接起水车传动"
-                   },
-                   {
-                       "id":  "2020000000000301",
-                       "description":  [
-                                           "把小麦送进磨石，取出产物并放进成品箱。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2020000000000302",
-                                         "type":  "item",
-                                         "item":  "create:shaft"
-                                     },
-                                     {
-                                         "description":  "确认成品箱中有本次加工产物。",
-                                         "id":  "2020000000000303",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  4,
-                       "title":  "磨出一份小麦粉"
-                   }
-               ],
-    "order_index":  2,
-    "icon":  "create:water_wheel",
-    "filename":  "l02.snbt",
-    "title":  "L02 工业与运输",
-    "group":  "7000000000000002"
+  "id": "2020000000000000",
+  "quests": [
+    {
+      "id": "2020000000000001",
+      "description": [
+        "用普通箱子标出投料口和取货处，亲手从采集点送一趟木料。",
+        "勾选前，确认两处箱子标识清楚。"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000000102",
+          "type": "item",
+          "item": "minecraft:chest",
+          "consume_items": false
+        },
+        {
+          "id": "2020000000000103",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": -2,
+      "title": "1 · 分开原料与成品",
+      "icon": "create:water_wheel"
+    },
+    {
+      "id": "2020000000000201",
+      "description": [
+        "查阅配方，接一段短传动，让流动水带动水车。",
+        "勾选前，确认水车在实际装置中转动。"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000000202",
+          "type": "item",
+          "item": "create:water_wheel",
+          "consume_items": false
+        },
+        {
+          "id": "2020000000000203",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 0,
+      "title": "2 · 接起水车传动"
+    },
+    {
+      "id": "2020000000000301",
+      "description": [
+        "按住 W 看机械动力演示。用传动杆把水车接到磨石，投入小麦。拿到小麦粉，给食堂留一袋。",
+        "勾选前，确认成品箱中有本次加工产物。"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000000302",
+          "type": "item",
+          "item": "create:wheat_flour",
+          "consume_items": false
+        },
+        {
+          "id": "2020000000000303",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 2,
+      "title": "3 · 磨出一份小麦粉"
+    }
+  ],
+  "order_index": 2,
+  "icon": "create:water_wheel",
+  "filename": "l02",
+  "title": "L02 工业与运输",
+  "group": "7000000000000002"
 }

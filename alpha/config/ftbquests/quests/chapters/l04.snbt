@@ -1,73 +1,75 @@
 {
-    "id":  "2040000000000000",
-    "quests":  [
-                   {
-                       "id":  "2040000000000101",
-                       "description":  [
-                                           "给家门和常用采集点做地图标记，或用路牌记下坐标与方向。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2040000000000102",
-                                         "type":  "item",
-                                         "item":  "minecraft:compass"
-                                     },
-                                     {
-                                         "description":  "确认坐标或地图标记能帮助辨认家门。",
-                                         "id":  "2040000000000103",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  0,
-                       "title":  "记下回家坐标"
-                   },
-                   {
-                       "id":  "2040000000000201",
-                       "description":  [
-                                           "从常去地点步行或乘船回家；已激活的传送碑也可选用。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2040000000000202",
-                                         "type":  "item",
-                                         "item":  "minecraft:boat"
-                                     },
-                                     {
-                                         "description":  "确认到达家门，且普通返程路线仍可用。",
-                                         "id":  "2040000000000203",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  2,
-                       "title":  "走一趟回家路"
-                   },
-                   {
-                       "id":  "2040000000000301",
-                       "description":  [
-                                           "检查常用工具；有条件时准备附魔台或铁砧，按实际装备槽位试用饰品。"
-                                       ],
-                       "tasks":  [
-                                     {
-                                         "id":  "2040000000000302",
-                                         "type":  "item",
-                                         "item":  "minecraft:iron_pickaxe"
-                                     },
-                                     {
-                                         "description":  "由本人记录实际完成的准备或试用。",
-                                         "id":  "2040000000000303",
-                                         "type":  "checkmark"
-                                     }
-                                 ],
-                       "y":  0,
-                       "x":  4,
-                       "title":  "备好日常工具"
-                   }
-               ],
-    "order_index":  4,
-    "icon":  "minecraft:compass",
-    "filename":  "l04.snbt",
-    "title":  "L04 生活魔法与出行",
-    "group":  "7000000000000002"
+  "id": "2040000000000000",
+  "quests": [
+    {
+      "id": "2040000000000001",
+      "description": [
+        "给家门和常用采集点做地图标记，或用路牌记下坐标与方向。",
+        "勾选前，确认坐标或地图标记能帮助辨认家门。"
+      ],
+      "tasks": [
+        {
+          "id": "2040000000000102",
+          "type": "item",
+          "item": "minecraft:compass",
+          "consume_items": false
+        },
+        {
+          "id": "2040000000000103",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": -2,
+      "title": "1 · 记下回家坐标",
+      "icon": "minecraft:compass"
+    },
+    {
+      "id": "2040000000000201",
+      "description": [
+        "从常去地点步行或乘船回家，已激活的传送碑也可选用。",
+        "勾选前，确认到达家门，且普通返程路线仍可用。"
+      ],
+      "tasks": [
+        {
+          "id": "2040000000000203",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 0,
+      "title": "2 · 走一趟回家路",
+      "icon": "minecraft:oak_boat"
+    },
+    {
+      "id": "2040000000000301",
+      "description": [
+        "检查常用工具，有条件时准备附魔台或铁砧，按实际装备槽位试用饰品。",
+        "勾选前，由本人记录实际完成的准备或试用。"
+      ],
+      "tasks": [
+        {
+          "id": "2040000000000302",
+          "type": "item",
+          "item": "minecraft:iron_pickaxe",
+          "consume_items": false
+        },
+        {
+          "id": "2040000000000303",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 2,
+      "title": "3 · 备好日常工具"
+    }
+  ],
+  "order_index": 4,
+  "icon": "minecraft:compass",
+  "filename": "l04",
+  "title": "L04 生活魔法与出行",
+  "group": "7000000000000002"
 }
