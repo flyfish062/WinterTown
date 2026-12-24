@@ -1,0 +1,15 @@
+{
+  "version": 13,
+  "title": "冬日小镇",
+  "default_reward_team": false,
+  "default_consume_items": false,
+  "default_autoclaim_rewards": "disabled",
+  "default_quest_shape": "circle",
+  "grid_scale": 1,
+  "detection_delay": 20,
+  "drop_book_on_death": false,
+  "pause_game": true,
+  "progression_mode": "linear",
+  "emergency_items_cooldown": 300,
+  "drop_loot_crates": false
+}
