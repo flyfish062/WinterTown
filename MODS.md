@@ -1,6 +1,6 @@
-# 冬日小镇 · 0.1.0 模组表
+# 冬日小镇 · 0.2.0 模组表
 
-点击各模组可查看精确版本的发布页。语言列仅检查主文件中有无简体中文语言文件，不能代表翻译完整度。
+点击各模组可查看精确版本的发布页。语言列仅检查主文件中有无简体中文语言文件，不能代表翻译完整度；补充汉化见 [WinterTown-ZH](client/resourcepacks/WinterTown-ZH/)。
 
 |模组|版本|安装位置|简中资源|
 |---|---|---|---|
@@ -42,3 +42,20 @@
 |[spark](https://modrinth.com/mod/spark/version/4FXHDE9F)|1.10.53-forge|服务端|未检出|
 |[Chunky](https://modrinth.com/mod/chunky/version/4FTDk9wv)|1.3.146|服务端|未检出|
 |[Ready Player Fun](https://modrinth.com/mod/ready-player-fun/version/t4YcNELq)|1.20.1-3.0.1.2-FORGE|服务端|未检出|
+|[Terralith](https://modrinth.com/mod/terralith/version/WeYhEb5d)|2.5.4|双端|未检出|
+|[Tectonic](https://modrinth.com/mod/tectonic/version/KLmvRxwh)|3.0.17|双端|未检出|
+|[Lithostitched](https://modrinth.com/mod/lithostitched/version/Uqt1Zm1l)|1.4.12-forge-20.1|双端|未检出|
+|[Ecliptic Seasons](https://modrinth.com/mod/ecliptic-seasons/version/TfrLk7Hn)|0.15.6.2|双端|有|
+|[The Undergarden](https://modrinth.com/mod/the-undergarden/version/pXfmvzA9)|0.8.14|双端|有|
+|[Structory](https://modrinth.com/mod/structory/version/FkaSuQb0)|1.3.5|双端|有|
+|[YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments/version/SN4iZ7wf)|1.20-Forge-3.0.4|双端|未检出|
+|[YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples/version/lRK2ZA9U)|1.20-Forge-3.0.3|双端|未检出|
+|[YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples/version/CXQc6EnZ)|1.20-Forge-2.0.5|双端|未检出|
+|[YUNG's Better Witch Huts](https://modrinth.com/mod/yungs-better-witch-huts/version/mwlYB7rq)|1.20-Forge-3.0.3|双端|未检出|
+|[YUNG's Better Nether Fortresses](https://modrinth.com/mod/yungs-better-nether-fortresses/version/2nUEz0zq)|1.20-Forge-2.0.6|双端|未检出|
+|[YUNG's Bridges](https://modrinth.com/mod/yungs-bridges/version/KgO1gfM2)|1.20-Forge-4.0.3|双端|未检出|
+|[Nature's Compass](https://modrinth.com/mod/natures-compass/version/eRSDvCjN)|1.20.1-1.12.0-forge|双端|有|
+|[Explorer's Compass](https://modrinth.com/mod/explorers-compass/version/7ZdJbCOx)|1.20.1-1.4.0-forge|双端|有|
+|[Noisium](https://modrinth.com/mod/noisium/version/gbYUKrDP)|2.3.0+mc1.20-1.20.1|双端|未检出|
+|[Radium](https://modrinth.com/mod/radium/version/n947JjJH)|0.12.4|双端|未检出|
+|[Alternate Current](https://modrinth.com/mod/alternate-current/version/kC6SY4Zp)|forge-mc1.20-1.7.0|双端|未检出|
