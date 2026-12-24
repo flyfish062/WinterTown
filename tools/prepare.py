@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
-from pack import ROOT, read_json, require, validate_content, validate_lock
+from pack import ROOT, SHARED_CONFIGS, read_json, require, validate_content, validate_lock, validate_mods_doc
 
 FORGE = "1.20.1-47.4.32"
 INSTALLER = f"forge-{FORGE}-installer.jar"
@@ -120,16 +120,28 @@ def prepare_server(java):
     print("This tool does not edit eula.txt or start the game.")
 
 
+def sync_client_configs():
+    for rel in SHARED_CONFIGS:
+        src = ROOT / "server" / rel
+        dst = ROOT / "client" / rel
+        dst.parent.mkdir(exist_ok=True, parents=True)
+        shutil.copyfile(src, dst)
+    print(f"{len(SHARED_CONFIGS)} shared client configs synced")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("side", choices=["client", "server"])
     side = parser.parse_args().side
     lock = read_json(ROOT / "versions.lock.json")
     validate_lock(lock)
+    validate_mods_doc(lock)
     validate_content()
     java = java17() if side == "server" else None
     prepare_mods(lock["mods"], side)
-    if side == "server":
+    if side == "client":
+        sync_client_configs()
+    else:
         prepare_server(java)
 
 
