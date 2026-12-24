@@ -1,0 +1,9 @@
+{
+  "Use /locate structure betterdeserttemples:desert_temple instead!": "请改用 /locate structure betterdeserttemples:desert_temple！",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.title": "YUNG 的更好沙漠神殿",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids": "禁用原版沙漠神殿",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.disableVanillaPyramids.@Tooltip": "是否禁用原版沙漠神殿生成。",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue": "施加挖掘疲劳",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[0]": "未攻略沙漠神殿前，是否对进入神殿的玩家施加挖掘疲劳。",
+  "text.autoconfig.betterdeserttemples-fabric-1_20.option.general.applyMiningFatigue.@Tooltip[1]": "清除神殿威胁后自动解除。"
+}

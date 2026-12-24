@@ -5,7 +5,7 @@ set "JAVA=java.exe"
 if defined JAVA_HOME set "JAVA=%JAVA_HOME%\bin\java.exe"
 "%JAVA%" -XshowSettings:properties -version 2>&1 | findstr /l /c:"java.specification.version = 17" >nul
 if errorlevel 1 goto :missing
-if not exist "mods\create-1.20.1-6.0.8.jar" goto :missing
+if not exist "mods\create-*.jar" goto :missing
 if not exist "server.properties" goto :missing
 if not exist "libraries\net\minecraftforge\forge\1.20.1-47.4.32\win_args.txt" goto :missing
 findstr /x /l "server-ip=127.0.0.1" server.properties >nul || goto :missing
