@@ -1,0 +1,28 @@
+name: Pack checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check tracked files
+        run: |
+          if git ls-files | grep -Ei '(^|/)(eula\.txt|server\.properties|whitelist\.json|ops\.json|usercache\.json|\.env(\..*)?|\.minecraft|playerdata|logs|saves|crash-reports)(/|$)|\.(jar|key|pem|dat|mca|log|zip)$'; then
+            echo 'Remove private runtime files before merging.'
+            exit 1
+          fi
+      - name: Check lock, translations, advancement graph and client build
+        run: |
+          python3 tools/test_pack.py
+          python3 tools/pack.py build
