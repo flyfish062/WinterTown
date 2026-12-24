@@ -1,0 +1,8 @@
+* text=auto
+*.json text eol=lf
+*.mcmeta text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.cmd text eol=crlf
+*.mrpack binary

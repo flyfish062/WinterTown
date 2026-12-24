@@ -1,3 +1,41 @@
+# Generated files, caches and credentials
+/.cache/
+/dist/
+__pycache__/
+*.py[cod]
+*.tmp
+*.part
+*.log
+*.zip
+*.jar
+*.mrpack
+*.jks
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.dat
+*.mca
+*.mcr
+**/session.lock
+**/playerdata/
+**/saves/
+**/screenshots/
+**/crash-reports/
+**/logs/
+
+# Only the project's source pack belongs in the client tree.
+/client/*
+!/client/resourcepacks/
+/client/resourcepacks/*
+!/client/resourcepacks/WinterTown-ZH/
+
+# Source files and our test datapack share the server folder with a live local install.
 /server/*
 !/server/Start-Local.cmd
 !/server/WinterTest/
@@ -8,7 +46,3 @@
 !/server/WinterTest/datapacks/
 /server/WinterTest/datapacks/*
 !/server/WinterTest/datapacks/wintertown/
-/client/
-*.mrpack
-*.zip
-*.log
