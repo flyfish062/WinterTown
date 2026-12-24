@@ -47,7 +47,7 @@ Thumbs.db
 !/server/config/aether-common.toml
 !/server/config/tectonic.json
 !/server/config/eclipticseasons-common.toml
-!/server/config/radium.properties
+!/server/config/lithium.properties
 /server/WinterTest/*
 !/server/WinterTest/datapacks/
 /server/WinterTest/datapacks/*

@@ -104,8 +104,8 @@ class PackTests(unittest.TestCase):
         self.assertFalse(es["Season"]["RealWorldSolarTerms"])
         self.assertTrue(es["Compat"]["SereneSeasonsCropTag"])
         self.assertTrue(es["Compat"]["ShowCropGrowthInfoInProbe"])
-        radium = (pack.ROOT / "server/config/radium.properties").read_text("utf-8")
-        self.assertIn("mixin.world.temperature_cache=false", radium)
+        lithium = (pack.ROOT / "server/config/lithium.properties").read_text("utf-8")
+        self.assertIn("mixin.world.temperature_cache=false", lithium)
 
     def test_reject_winter_crop_halt_in_datapack(self):
         read = pack.read_json

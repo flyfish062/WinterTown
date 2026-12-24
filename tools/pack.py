@@ -26,7 +26,7 @@ SHARED_CONFIGS = (
     "config/aether-common.toml",
     "config/tectonic.json",
     "config/eclipticseasons-common.toml",
-    "config/radium.properties",
+    "config/lithium.properties",
 )
 
 
