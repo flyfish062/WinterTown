@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "eclipticseasons:calendar"
+    },
+    "title": "顺应四时农事",
+    "description": "准备节气日历查看二十四节气。原版与农夫乐事作物全年皆可种植，应季可享生长加速。",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "eclipticseasons:calendar"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:pot",
+  "rewards": {
+    "experience": 20
+  }
+}
