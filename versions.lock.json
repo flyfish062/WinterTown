@@ -674,6 +674,7 @@
       "number": "1.20-Forge-4.0.4",
       "source": "https://modrinth.com/mod/yungs-better-mineshafts/version/kVO57zxB",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": false,
@@ -686,7 +687,7 @@
         "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -702,6 +703,7 @@
       "number": "1.20-Forge-4.0.4",
       "source": "https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": true,
@@ -714,7 +716,7 @@
         "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -730,6 +732,7 @@
       "number": "1.20-Forge-4.0.3",
       "source": "https://modrinth.com/mod/yungs-better-strongholds/version/rwiShgsc",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": false,
@@ -742,7 +745,7 @@
         "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -785,7 +788,8 @@
       "number": "15.56.0.205",
       "source": "https://modrinth.com/mod/jei/version/9jqubC9n",
       "sides": [
-        "client"
+        "client",
+        "server"
       ],
       "zh_cn": true,
       "required": [],
@@ -796,7 +800,7 @@
       },
       "env": {
         "client": "required",
-        "server": "unsupported"
+        "server": "required"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/u6dRKJwZ/versions/9jqubC9n/jei-1.20.1-forge-15.56.0.205.jar"

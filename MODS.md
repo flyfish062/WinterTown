@@ -28,11 +28,11 @@
 |[Create Crafts & Additions](https://modrinth.com/mod/createaddition/version/9LgyB6Yb)|forge-1.20.1-1.3.3|双端|有|
 |[The Aether](https://modrinth.com/mod/aether/version/2411kUqF)|1.20.1-1.5.2-neoforge|双端|有|
 |[YUNG's API](https://modrinth.com/mod/yungs-api/version/PJOYAmAs)|1.20-Forge-4.0.6|双端|未检出|
-|[YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts/version/kVO57zxB)|1.20-Forge-4.0.4|服务端|未检出|
-|[YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q)|1.20-Forge-4.0.4|服务端|有|
-|[YUNG's Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds/version/rwiShgsc)|1.20-Forge-4.0.3|服务端|未检出|
+|[YUNG's Better Mineshafts](https://modrinth.com/mod/yungs-better-mineshafts/version/kVO57zxB)|1.20-Forge-4.0.4|双端|未检出|
+|[YUNG's Better Dungeons](https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q)|1.20-Forge-4.0.4|双端|有|
+|[YUNG's Better Strongholds](https://modrinth.com/mod/yungs-better-strongholds/version/rwiShgsc)|1.20-Forge-4.0.3|双端|未检出|
 |[Clumps](https://modrinth.com/mod/clumps/version/nAHGB5ls)|12.0.0.4|双端|未检出|
-|[Just Enough Items (JEI)](https://modrinth.com/mod/jei/version/9jqubC9n)|15.56.0.205|客户端|有|
+|[Just Enough Items (JEI)](https://modrinth.com/mod/jei/version/9jqubC9n)|15.56.0.205|双端|有|
 |[Embeddium](https://modrinth.com/mod/embeddium/version/UTbfe5d1)|0.3.31+mc1.20.1|客户端|有|
 |[Entity Culling](https://modrinth.com/mod/entityculling/version/cpYS7AdN)|1.12.3|客户端|有|
 |[Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks/version/7JVXOe3K)|1.20.1-2.25.1-forge|客户端|未检出|
