@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glowstone"
+    },
+    "title": "云上的初遇",
+    "description": "用萤石围成传送门框，在框内放水，进入天境。先找好落脚点。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "aether:the_aether"
+      }
+    }
+  },
+  "parent": "wintertown:field",
+  "rewards": {
+    "experience": 30
+  }
+}

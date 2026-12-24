@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "create:shaft"
+    },
+    "title": "转动第一根轴",
+    "description": "制作传动杆。把鼠标移到机械动力物品上，按住 W 看演示。",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create:shaft"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:home",
+  "rewards": {
+    "experience": 10
+  }
+}

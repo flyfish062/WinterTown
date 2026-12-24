@@ -1,0 +1,14 @@
+/server/*
+!/server/Start-Local.cmd
+!/server/WinterTest/
+!/server/config/
+/server/config/*
+!/server/config/readyplayerfun-common.toml
+/server/WinterTest/*
+!/server/WinterTest/datapacks/
+/server/WinterTest/datapacks/*
+!/server/WinterTest/datapacks/wintertown/
+/client/
+*.mrpack
+*.zip
+*.log

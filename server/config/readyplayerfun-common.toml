@@ -1,0 +1,3 @@
+[Server]
+    enableWelcomeMessage = true
+    pauseWhileEmptySeconds = 15

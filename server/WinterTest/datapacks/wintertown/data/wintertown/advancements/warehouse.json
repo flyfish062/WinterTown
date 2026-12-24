@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:item_frame"
+    },
+    "title": "仓库有了门牌",
+    "description": "准备物品展示框，用它给仓库分区。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:item_frame"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:build",
+  "rewards": {
+    "experience": 20
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "farmersdelight:cooking_pot"
+    },
+    "title": "开间小食堂",
+    "description": "备一口厨锅，架在营火上方。试试用碗盛出第一锅汤。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "farmersdelight:cooking_pot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:kitchen",
+  "rewards": {
+    "experience": 20
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "create:mechanical_mixer"
+    },
+    "title": "开一家面包房",
+    "description": "准备动力搅拌器。和朋友分工，试着把农场的小麦做成面包。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create:mechanical_mixer"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:wheel",
+  "rewards": {
+    "experience": 30
+  }
+}
