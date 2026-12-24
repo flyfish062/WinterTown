@@ -138,11 +138,29 @@ class PackTests(unittest.TestCase):
 
 class AlphaTests(unittest.TestCase):
     def test_book_and_both_inventories(self):
-        self.assertEqual(alpha.check_book(), 27)
+        self.assertEqual(alpha.check_book(), 62)
         for side, size in (("client", 56), ("server", 53)):
             mods = alpha.inventory(side)
             self.assertEqual(len(mods), size)
             self.assertTrue(alpha.ADDONS <= mods.keys())
+
+    def test_source_chapters_and_quest_layout(self):
+        chapters = sorted((alpha.BOOK / "chapters").glob("*.snbt"))
+        self.assertEqual(len(chapters), 7)
+        for path in chapters:
+            chapter = pack.read_json(path)
+            positions = set()
+            for quest in chapter["quests"]:
+                with self.subTest(chapter=path.stem, quest=quest["id"]):
+                    subtitle = quest.get("subtitle")
+                    self.assertIsInstance(subtitle, str)
+                    self.assertTrue(subtitle.strip())
+                    for key in ("dependencies", "rewards", "can_repeat"):
+                        self.assertNotIn(key, quest)
+            for node in chapter["quests"] + chapter.get("quest_links", []):
+                xy = node["x"], node["y"]
+                self.assertNotIn(xy, positions, f"{path.name}: overlapping node {node['id']} at {xy}")
+                positions.add(xy)
 
     def test_reject_orphan_and_overlapping_links(self):
         home = alpha.BOOK / "chapters/g00.snbt"
