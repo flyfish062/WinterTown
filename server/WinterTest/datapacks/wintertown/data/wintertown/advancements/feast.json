@@ -1,0 +1,95 @@
+{
+  "display": {
+    "icon": {
+      "item": "farmersdelight:roast_chicken_block"
+    },
+    "title": "小镇第一顿聚餐",
+    "description": "在地上摆出一份可共享的大餐（烤鸡、填馅南瓜、蜜汁火腿、牧羊人派、寿司拼盘或闪亮沙拉任一），让队友拿碗一起来盛。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "parent": "wintertown:pot",
+  "criteria": {
+    "roast_chicken": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:roast_chicken_block"
+          }
+        ]
+      }
+    },
+    "stuffed_pumpkin": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:stuffed_pumpkin_block"
+          }
+        ]
+      }
+    },
+    "honey_glazed_ham": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:honey_glazed_ham_block"
+          }
+        ]
+      }
+    },
+    "shepherds_pie": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:shepherds_pie_block"
+          }
+        ]
+      }
+    },
+    "rice_roll_medley": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:rice_roll_medley_block"
+          }
+        ]
+      }
+    },
+    "gleaming_salad": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "farmersdelight:gleaming_salad_block"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "roast_chicken",
+      "stuffed_pumpkin",
+      "honey_glazed_ham",
+      "shepherds_pie",
+      "rice_roll_medley",
+      "gleaming_salad"
+    ]
+  ],
+  "rewards": {
+    "experience": 30
+  }
+}
