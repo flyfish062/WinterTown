@@ -1,0 +1,117 @@
+{
+  "filename": "a01",
+  "group": "7000000000000001",
+  "id": "1010000000000000",
+  "title": "A01 永恒星光：先问路，再破防",
+  "icon": "eternal_starlight:seeking_eye",
+  "order_index": 1,
+  "quests": [
+    {
+      "id": "1010000000000001",
+      "title": "1 · 带上点火工具",
+      "description": [
+        "出发前带上打火石、食物和方块，在平原或热带草原寻找传送门遗迹。记下遗迹位置，留好退路。",
+        "试玩世界 WinterTownTrial 的第一处遗迹在主世界 X 32、Z 0 附近。其他种子可用探险家指南针搜传送门遗迹。出发前做盾和弓，再带些铁锭。"
+      ],
+      "x": -2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000101",
+          "type": "item",
+          "item": "minecraft:flint_and_steel",
+          "consume_items": false
+        }
+      ],
+      "icon": "eternal_starlight:seeking_eye"
+    },
+    {
+      "id": "1010000000000002",
+      "title": "2 · 进入星光",
+      "description": [
+        "先和守门人对话，确认挑战。举剑时侧移，锤击落空再还手。别选「请你离开」，下一位朋友还要找他。",
+        "胜利后查收先知球体。缺材料可用铁换银币，再换雕纹虚空石。补好菱形框，用球体开门。记下两侧坐标，回程可能偏离原门。"
+      ],
+      "x": 0,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000102",
+          "type": "dimension",
+          "dimension": "eternal_starlight:starlight"
+        }
+      ],
+      "icon": "eternal_starlight:orb_of_prophecy"
+    },
+    {
+      "id": "1010000000000003",
+      "title": "3 · 采一朵星光花",
+      "description": [
+        "在星光下采一朵花，记下它生长的地方。先确认能沿标记找到回程门，再去远处探险。"
+      ],
+      "x": 2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000103",
+          "type": "item",
+          "item": "eternal_starlight:starlight_flower",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000004",
+      "title": "4 · 准备寻觅之眼",
+      "description": [
+        "回到主世界找守门人。完成他的试炼后打开交易，用铁锭换银币，再用银币换寻觅之眼。给后来的人留着守门人。",
+        "先把眼放进背包。到星光世界后，一手持红石粉，另一手使用寻觅之眼。眼可能消耗，先看清飞行方向再追。"
+      ],
+      "x": -2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000104",
+          "type": "item",
+          "item": "eternal_starlight:seeking_eye",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000005",
+      "title": "5 · 锻造厂的线索",
+      "description": [
+        "在锻造厂找星光傀儡。它充能时先找亮起的供能方块，够不到就用弓射灭。全部熄灭再集中进攻。"
+      ],
+      "x": 0,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000105",
+          "type": "item",
+          "item": "minecraft:redstone",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000006",
+      "title": "6 · 花园方向",
+      "description": [
+        "手持月辉浆果配合寻觅之眼寻找诅咒花园。月藤巨物受到的伤害很低时，可先用打火石点燃；灵魂阶段听见撕咬前兆，正面举盾争取反击窗口。",
+        "回镇修好盾再约下一场。保留首领的重生方块，队伍勾选仅供参考，个人战果看自己的进度。"
+      ],
+      "x": 2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000106",
+          "type": "item",
+          "item": "eternal_starlight:lunar_berries",
+          "consume_items": false
+        }
+      ]
+    }
+  ]
+}

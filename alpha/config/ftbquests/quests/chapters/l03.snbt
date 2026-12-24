@@ -1,0 +1,80 @@
+{
+  "id": "2030000000000000",
+  "quests": [
+    {
+      "id": "2030000000000001",
+      "description": [
+        "从常走的路口铺一段连续小路到自家门口，填平危险落差。",
+        "勾选前，确认路段从起点连到门口。"
+      ],
+      "tasks": [
+        {
+          "id": "2030000000000102",
+          "type": "item",
+          "item": "minecraft:oak_planks",
+          "consume_items": false
+        },
+        {
+          "id": "2030000000000103",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": -2,
+      "title": "1 · 铺出回家的小路",
+      "icon": "minecraft:torch"
+    },
+    {
+      "id": "2030000000000201",
+      "description": [
+        "在常走路段补上照明，并在分岔处立一块指路牌。",
+        "勾选前，夜间走一遍，确认入口和路口可辨。"
+      ],
+      "tasks": [
+        {
+          "id": "2030000000000202",
+          "type": "item",
+          "item": "minecraft:torch",
+          "consume_items": false
+        },
+        {
+          "id": "2030000000000203",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 0,
+      "title": "2 · 点亮分岔路口"
+    },
+    {
+      "id": "2030000000000301",
+      "description": [
+        "从起点走到终点，再沿原路返回，把需要维护的位置写在牌上。",
+        "勾选前，本人确认往返走通。"
+      ],
+      "tasks": [
+        {
+          "id": "2030000000000302",
+          "type": "item",
+          "item": "minecraft:oak_sign",
+          "consume_items": false
+        },
+        {
+          "id": "2030000000000303",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 2,
+      "title": "3 · 走通再返回"
+    }
+  ],
+  "order_index": 3,
+  "icon": "minecraft:torch",
+  "filename": "l03",
+  "title": "L03 建筑与公共空间",
+  "group": "7000000000000002"
+}

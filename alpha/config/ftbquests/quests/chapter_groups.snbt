@@ -1,0 +1,14 @@
+{
+  "chapter_groups": [
+    {
+      "id": "7000000000000001",
+      "title": "雪线之外 · 冒险",
+      "icon": "minecraft:compass"
+    },
+    {
+      "id": "7000000000000002",
+      "title": "炉火之畔 · 生活",
+      "icon": "minecraft:campfire"
+    }
+  ]
+}
