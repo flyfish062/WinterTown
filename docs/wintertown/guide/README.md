@@ -21,10 +21,10 @@
 | **A01 永恒星光** | 想看星光异界？第一次只认传送门遗迹和回程位置，找到入口就值得折返。 | **待开放。** 两基线均未锁定。将来提示接模组的遗迹、守门人和石板。[Forge 项目](https://www.curseforge.com/minecraft/mc-mods/eternal-starlight-forge) · [石板线索定义](https://github.com/Estiiee/eternal-starlight/blob/7a51c9ad68471094b6a249046cf0d023e2b7006f/src/main/java/cn/leolezury/eternalstarlight/common/datagen/provider/book/ESBookDefinitionProvider.java#L116-L164) | 今晚在主世界认地标，或选 L01。 |
 | **A02 天境：重置** | 想去云上看看？先记地面门的位置，这次只认出口和一处安全落脚点。 | **部分现有线索。** 两基线都有天境本体，`wintertown:sky` 提示用萤石和水并记录入境。重置扩展待开放，图文本和扩展地牢跟随适配验收。[现有进度](../../../server/WinterTest/datapacks/wintertown/data/wintertown/advancements/sky.json) · [重置候选文件](https://www.curseforge.com/minecraft/mc-mods/aether-reforged/files/10465851) | 确认只装本体时可按「普通天境」提示换短线。没有门或未确认回路，就留镇备粮。 |
 | **A03 Animyth: Souls of Myth** | 对神话生物好奇？开放后先翻 Codex 的开篇，读到第一条地牢线索就可以收工。 | **待开放。** 首次加入给 Codex 及地牢指引来自作者说明，发书、译文与回路待验。[项目开篇说明](https://www.curseforge.com/minecraft/mc-mods/animyth-souls-of-myth) | 暂不找书或地牢，回 G00 选镇边活动。 |
-| **A04 暮色森林：终焉** | 想进森林？先看第一道关卡和回门的位置，第一趟可以只探路。 | **待开放。** 两基线都无本体和终焉；计划用本体简中进度提示前段，终焉文件与分发授权待核。[本体简中](https://github.com/TeamTwilight/twilightforest/blob/1.20.1/src/main/resources/assets/twilightforest/lang/zh_cn.json#L34-L77) · [终焉资料](https://www.mcmod.cn/class/26985.html) | 留在主世界探路。将来若只装本体，已验证的本体路线可另标，城堡终章保持关闭。 |
+| **A04 暮色森林：终焉** | 想进森林？先看第一道关卡和回门的位置，第一趟可以只探路。 | **待开放。** 两基线都无本体和终焉。计划用本体简中进度提示前段，终焉文件与分发授权待核。[本体简中](https://github.com/TeamTwilight/twilightforest/blob/1.20.1/src/main/resources/assets/twilightforest/lang/zh_cn.json#L34-L77) · [终焉资料](https://www.mcmod.cn/class/26985.html) | 留在主世界探路。将来若只装本体，已验证的本体路线可另标，城堡终章保持关闭。 |
 | **A05 Shattered Realms (RPG) 原包参考** | 喜欢远征后回家交接线索的节奏？这张卡留作故事参考，今晚可回 G00 挑一趟短路线。 | **原包参考。** 原作以碎片回祭坛串接各幕。[原包说明](https://www.curseforge.com/minecraft/modpacks/shattered-realmsrpg) | 评审可见，游戏中可省略或只显示参考短文。当前服没有对应祭坛或任务奖励。 |
-| **L01 农田与餐桌** | 只有一会儿？去镇边种点吃的，或看厨房缺什么。地在哪儿、下一班能做什么，留一句就好。 | **现有线索。** 小镇进度的 `field`、`kitchen`、`pot`；试玩快照另有 `seasons_calendar`。 | 公共田或厨房未建时，从自己的小田或工作台起步。无节气页也能种。 |
-| **L02 工业与运输** | 去看水车能带动什么，或沿镇边找一段适合铺路的地。今晚挑一件小事。 | **现有线索。** `shaft`、`wheel`、`bread` 提示 Create 起步；有轨道和机器的现场状态需确认。 | 没有机器可先走路认路线或整理材料，随时回镇。 |
+| **L01 农田与餐桌** | 只有一会儿？去镇边种点吃的，或看厨房缺什么。地在哪儿、下一班能做什么，留一句就好。 | **现有线索。** 小镇进度的 `field`、`kitchen`、`pot`。试玩快照另有 `seasons_calendar`。 | 公共田或厨房未建时，从自己的小田或工作台起步。无节气页也能种。 |
+| **L02 工业与运输** | 去看水车能带动什么，或沿镇边找一段适合铺路的地。今晚挑一件小事。 | **现有线索。** `shaft`、`wheel`、`bread` 提示 Create 起步。有轨道和机器的现场状态需确认。 | 没有机器可先走路认路线或整理材料，随时回镇。 |
 | **L03 建筑与公共空间** | 先认镇口和仓库。想动手，就挑一段已有共识的小路补个标记。 | **现有线索。** `build`、`warehouse` 给材料方向，施工权限和位置看镇内留言。 | 没有公共工程就记下自己的落脚点，材料先留在自家。 |
 | **L04 生活魔法与出行** | 想下回少走冤枉路？先标镇口，试着走回来。有启用的传送石碑再去认站点。 | **部分现有线索。** 两基线锁有 Waystones。试玩快照另有 `town_waystone`，判定是持有物品。 | 没有石碑、未绑定或用不起就沿标记步行，跨维度先找到原门。 |
 
