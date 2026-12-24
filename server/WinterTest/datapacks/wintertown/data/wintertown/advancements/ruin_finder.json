@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "explorerscompass:explorerscompass"
+    },
+    "title": "绘制遗迹图谱",
+    "description": "制作探险家指南针，定位神殿、地牢与荒野遗迹。箱内战利品均为每人独立拾取。",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "explorerscompass:explorerscompass"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:biome_scout",
+  "rewards": {
+    "experience": 20
+  }
+}

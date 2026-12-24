@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "undergarden:cloggrum_ingot"
+    },
+    "title": "地底异界的馈赠",
+    "description": "带回一块扼塞锭，为冬日小镇的旅行陈列室添上来自深暗之园的新展品。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "undergarden:cloggrum_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "parent": "wintertown:undergarden",
+  "rewards": {
+    "experience": 25
+  }
+}

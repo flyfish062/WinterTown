@@ -674,6 +674,7 @@
       "number": "1.20-Forge-4.0.4",
       "source": "https://modrinth.com/mod/yungs-better-mineshafts/version/kVO57zxB",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": false,
@@ -686,7 +687,7 @@
         "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -702,6 +703,7 @@
       "number": "1.20-Forge-4.0.4",
       "source": "https://modrinth.com/mod/yungs-better-dungeons/version/kPiQ6v4q",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": true,
@@ -714,7 +716,7 @@
         "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -730,6 +732,7 @@
       "number": "1.20-Forge-4.0.3",
       "source": "https://modrinth.com/mod/yungs-better-strongholds/version/rwiShgsc",
       "sides": [
+        "client",
         "server"
       ],
       "zh_cn": false,
@@ -742,7 +745,7 @@
         "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4"
       },
       "env": {
-        "client": "unsupported",
+        "client": "required",
         "server": "required"
       },
       "downloads": [
@@ -785,7 +788,8 @@
       "number": "15.56.0.205",
       "source": "https://modrinth.com/mod/jei/version/9jqubC9n",
       "sides": [
-        "client"
+        "client",
+        "server"
       ],
       "zh_cn": true,
       "required": [],
@@ -796,7 +800,7 @@
       },
       "env": {
         "client": "required",
-        "server": "unsupported"
+        "server": "required"
       },
       "downloads": [
         "https://cdn.modrinth.com/data/u6dRKJwZ/versions/9jqubC9n/jei-1.20.1-forge-15.56.0.205.jar"
@@ -1036,6 +1040,479 @@
         "https://cdn.modrinth.com/data/AwiAYDUq/versions/t4YcNELq/readyplayerfun-1.20.1-3.0.1.2-FORGE.jar"
       ],
       "fileSize": 162720
+    },
+    {
+      "title": "Terralith",
+      "slug": "terralith",
+      "project": "8oi3bsk5",
+      "versionID": "WeYhEb5d",
+      "number": "2.5.4",
+      "source": "https://modrinth.com/mod/terralith/version/WeYhEb5d",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [],
+      "path": "mods/Terralith_1.20.x_v2.5.4.jar",
+      "hashes": {
+        "sha1": "79e1409b8db4ce86df9d6d6730f09c4bd8860a30",
+        "sha512": "885e171d8b34aae7e142f082d0364285ec5a8e8342f11c60d341f7a94083d5a42c4e30612fe4f9f64d57b484396a3dff3a224e2a2497d4ced8d22f2ad6cd561d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar"
+      ],
+      "fileSize": 3156901
+    },
+    {
+      "title": "Tectonic",
+      "slug": "tectonic",
+      "project": "lWDHr9jE",
+      "versionID": "KLmvRxwh",
+      "number": "3.0.17",
+      "source": "https://modrinth.com/mod/tectonic/version/KLmvRxwh",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "XaDC71GB"
+      ],
+      "path": "mods/tectonic-3.0.17-forge-1.20.1.jar",
+      "hashes": {
+        "sha1": "07bfe13bc1bd75a6277f3d62bf92a549b33067a9",
+        "sha512": "96840393db8e50645d80ee1a04fdecf11b8e9ce5aa807fc1be626429d874fd5b7cb57a6ed8d7d7e2448a3e3f43ef3826f33abeafd430c6d852cb1b1af6c793b2"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lWDHr9jE/versions/KLmvRxwh/tectonic-3.0.17-forge-1.20.1.jar"
+      ],
+      "fileSize": 322575
+    },
+    {
+      "title": "Lithostitched",
+      "slug": "lithostitched",
+      "project": "XaDC71GB",
+      "versionID": "Uqt1Zm1l",
+      "number": "1.4.12-forge-20.1",
+      "source": "https://modrinth.com/mod/lithostitched/version/Uqt1Zm1l",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [],
+      "path": "mods/lithostitched-forge-1.20.1-1.4.12.jar",
+      "hashes": {
+        "sha1": "c8a23f9c1975f11a8d10110aa862251a6043db78",
+        "sha512": "bb96c8518cf0ccfa1210fee4f01ff38cbee09c3b7f82df330cef8fe4d2c8cfca19a1c7d36136fdd3f23804cb814317de99f907cd5880a8bf1229397e0b2ffc25"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar"
+      ],
+      "fileSize": 480788
+    },
+    {
+      "title": "Ecliptic Seasons",
+      "slug": "ecliptic-seasons",
+      "project": "ofdM7yJE",
+      "versionID": "TfrLk7Hn",
+      "number": "0.15.6.2",
+      "source": "https://modrinth.com/mod/ecliptic-seasons/version/TfrLk7Hn",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": true,
+      "required": [],
+      "path": "mods/Ecliptic-Seasons-1.20.1-forge-0.15.6.2-all.jar",
+      "hashes": {
+        "sha1": "35473fa582acbf177cbe0cdc26e18c34891b216e",
+        "sha512": "cc5d87d55312bd29b7ff1b88b89bc3966173f5165403016579c93fdbc9a20d771286503e73718e6e5e0f603a2e165ab2b2c3ca8bf9886d2e541b20d35f83e837"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ofdM7yJE/versions/TfrLk7Hn/Ecliptic-Seasons-1.20.1-forge-0.15.6.2-all.jar"
+      ],
+      "fileSize": 10302208
+    },
+    {
+      "title": "The Undergarden",
+      "slug": "the-undergarden",
+      "project": "Ejfl5qDL",
+      "versionID": "pXfmvzA9",
+      "number": "0.8.14",
+      "source": "https://modrinth.com/mod/the-undergarden/version/pXfmvzA9",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": true,
+      "required": [],
+      "path": "mods/The_Undergarden-1.20.1-0.8.14.jar",
+      "hashes": {
+        "sha1": "d823f6da5ea81ee09df8038dc5645986b184a451",
+        "sha512": "1fa7bc50530af3d4f551bb617103c3556b37bb53bb1939203e6d623c0e33404562bb8b772a33d3d0034fd5a29d1fac8cb531a664893e57f2dd3b7d968e71a7a1"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ejfl5qDL/versions/pXfmvzA9/The_Undergarden-1.20.1-0.8.14.jar"
+      ],
+      "fileSize": 45084263
+    },
+    {
+      "title": "Structory",
+      "slug": "structory",
+      "project": "aKCwCJlY",
+      "versionID": "FkaSuQb0",
+      "number": "1.3.5",
+      "source": "https://modrinth.com/mod/structory/version/FkaSuQb0",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": true,
+      "required": [],
+      "path": "mods/Structory_1.20.x_v1.3.5.jar",
+      "hashes": {
+        "sha1": "4196a2fa68f755b46616f4071e84c72ec4d6dacc",
+        "sha512": "2239b6232b32b1358f56c8095b855b7ad3032cc872e2089359682b31dc16b7cad316ba601bfcfe314ab32a51f26cb5a4eb12d27d62a8c879eeda45a251d5839a"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/aKCwCJlY/versions/FkaSuQb0/Structory_1.20.x_v1.3.5.jar"
+      ],
+      "fileSize": 1286462
+    },
+    {
+      "title": "YUNG's Better Ocean Monuments",
+      "slug": "yungs-better-ocean-monuments",
+      "project": "3dT9sgt4",
+      "versionID": "SN4iZ7wf",
+      "number": "1.20-Forge-3.0.4",
+      "source": "https://modrinth.com/mod/yungs-better-ocean-monuments/version/SN4iZ7wf",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+      "hashes": {
+        "sha1": "d8e74ed19903752a97ed0e1d2b1a8bf378bc252f",
+        "sha512": "2c67db8caf355f2e3b4a6f2b99c64abfa3b084163b38e18aba7f8ad0fb297fab3bfa7a61cd6bff5391fdaad185ed8233f22080a2cd35f1428d2d04dbfdf10a1d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar"
+      ],
+      "fileSize": 1033262
+    },
+    {
+      "title": "YUNG's Better Desert Temples",
+      "slug": "yungs-better-desert-temples",
+      "project": "XNlO7sBv",
+      "versionID": "lRK2ZA9U",
+      "number": "1.20-Forge-3.0.3",
+      "source": "https://modrinth.com/mod/yungs-better-desert-temples/version/lRK2ZA9U",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+      "hashes": {
+        "sha1": "31b386b2dbaa4933e0a10ccdfb25f56da16931a6",
+        "sha512": "30ce20533c9a2cc11608120dd7d5fb0f9b48e11873eb1a653d2d88022d351f2c25b316b63df0dbc693de598e0f1c768a36865e0759dbab23e2f2e36a3918470a"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+      ],
+      "fileSize": 918012
+    },
+    {
+      "title": "YUNG's Better Jungle Temples",
+      "slug": "yungs-better-jungle-temples",
+      "project": "z9Ve58Ih",
+      "versionID": "CXQc6EnZ",
+      "number": "1.20-Forge-2.0.5",
+      "source": "https://modrinth.com/mod/yungs-better-jungle-temples/version/CXQc6EnZ",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+      "hashes": {
+        "sha1": "0b3c8556983895fea980247bb4d437ca535e7259",
+        "sha512": "433d84ca6a8f223376bc8e30c7ca2407294876c2fe8ef51fec9f12358b5b4f84c76031abba74a256eec12146817690224b141668890ebba99decd411d6b37b9c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar"
+      ],
+      "fileSize": 806652
+    },
+    {
+      "title": "YUNG's Better Witch Huts",
+      "slug": "yungs-better-witch-huts",
+      "project": "t5FRdP87",
+      "versionID": "mwlYB7rq",
+      "number": "1.20-Forge-3.0.3",
+      "source": "https://modrinth.com/mod/yungs-better-witch-huts/version/mwlYB7rq",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+      "hashes": {
+        "sha1": "71fee574f920c6b05004f100ba07e9b8d5844169",
+        "sha512": "c17d5b07ecf44aa4539bd7af37882a63ab73ec10dd2c9675ed715e7c1f0ee73ee9d9c32bfddfb67f8f3c6f8b753cb965119e31e64926ea6d50ef33f881fc61f1"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar"
+      ],
+      "fileSize": 179190
+    },
+    {
+      "title": "YUNG's Better Nether Fortresses",
+      "slug": "yungs-better-nether-fortresses",
+      "project": "Z2mXHnxP",
+      "versionID": "2nUEz0zq",
+      "number": "1.20-Forge-2.0.6",
+      "source": "https://modrinth.com/mod/yungs-better-nether-fortresses/version/2nUEz0zq",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+      "hashes": {
+        "sha1": "889cd16a93764d1d6af2e2dda5bbc286a2683e7a",
+        "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+      ],
+      "fileSize": 619255
+    },
+    {
+      "title": "YUNG's Bridges",
+      "slug": "yungs-bridges",
+      "project": "Ht4BfYp6",
+      "versionID": "KgO1gfM2",
+      "number": "1.20-Forge-4.0.3",
+      "source": "https://modrinth.com/mod/yungs-bridges/version/KgO1gfM2",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [
+        "Ua7DFN59"
+      ],
+      "path": "mods/YungsBridges-1.20-Forge-4.0.3.jar",
+      "hashes": {
+        "sha1": "88467fe87b95e6cf7a432822033cf74dd8586254",
+        "sha512": "2705fbaeb62115c5604719d68756f723a974ea9a62a4194771ebbea877ee715de72cefe3b01ec0d318d4d6fe2e9de87e6a7122ef21ee54d48153e84cb7bae0c6"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Ht4BfYp6/versions/KgO1gfM2/YungsBridges-1.20-Forge-4.0.3.jar"
+      ],
+      "fileSize": 136236
+    },
+    {
+      "title": "Nature's Compass",
+      "slug": "natures-compass",
+      "project": "fPetb5Kh",
+      "versionID": "eRSDvCjN",
+      "number": "1.20.1-1.12.0-forge",
+      "source": "https://modrinth.com/mod/natures-compass/version/eRSDvCjN",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": true,
+      "required": [],
+      "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "hashes": {
+        "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+        "sha512": "885671553f322c3125557343a66260b0723e6ad474d6786b1f252712162fee6175666f6ec640969dd9e0e09a26e95a69c3ab3626d78341644d3c0c86a244939c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar"
+      ],
+      "fileSize": 227495
+    },
+    {
+      "title": "Explorer's Compass",
+      "slug": "explorers-compass",
+      "project": "RV1qfVQ8",
+      "versionID": "7ZdJbCOx",
+      "number": "1.20.1-1.4.0-forge",
+      "source": "https://modrinth.com/mod/explorers-compass/version/7ZdJbCOx",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": true,
+      "required": [],
+      "path": "mods/ExplorersCompass-1.20.1-1.4.0-forge.jar",
+      "hashes": {
+        "sha1": "23b7544ab3ebd1ab9c88255434ff9dc7f217766b",
+        "sha512": "cc95056c371c4588d7e5f26509f58118f2335faa6985832cb9df0814877ac8b0aee7910dc5d30953b8b3571d7b6a99d76871a22f55f8f415266185ce6ec2285e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/RV1qfVQ8/versions/7ZdJbCOx/ExplorersCompass-1.20.1-1.4.0-forge.jar"
+      ],
+      "fileSize": 174387
+    },
+    {
+      "title": "Noisium",
+      "slug": "noisium",
+      "project": "KuNKN7d2",
+      "versionID": "gbYUKrDP",
+      "number": "2.3.0+mc1.20-1.20.1",
+      "source": "https://modrinth.com/mod/noisium/version/gbYUKrDP",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [],
+      "path": "mods/noisium-forge-2.3.0+mc1.20-1.20.1.jar",
+      "hashes": {
+        "sha1": "7da1cdf00c0ae5cad31e17f765f6ea021c8ac808",
+        "sha512": "5bc43bc1b748edcd63d074a8bb14d393d986c51e1933e1f38cd7a2dd2fd70dba5a46a6415f46d4a52c68e7e1e9ce101e54376ad04273df958608e2fdb43db502"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/KuNKN7d2/versions/gbYUKrDP/noisium-forge-2.3.0%2Bmc1.20-1.20.1.jar"
+      ],
+      "fileSize": 218152
+    },
+    {
+      "title": "Radium",
+      "slug": "radium",
+      "project": "2gvRmQXx",
+      "versionID": "n947JjJH",
+      "number": "0.12.4",
+      "source": "https://modrinth.com/mod/radium/version/n947JjJH",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [],
+      "path": "mods/radium-mc1.20.1-0.12.4+git.26c9d8e.jar",
+      "hashes": {
+        "sha1": "f5f5f792473bb7b85ec221f75c5afb3740afb13a",
+        "sha512": "7b59c491d72801257c740626faab8c14ed580db28493c474147341531bca3de5ea822d4042d3786ae619449b6f6ffc1001a1cdc1b9276ec900e57ab17dd8989a"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/2gvRmQXx/versions/n947JjJH/radium-mc1.20.1-0.12.4%2Bgit.26c9d8e.jar"
+      ],
+      "fileSize": 713454
+    },
+    {
+      "title": "Alternate Current",
+      "slug": "alternate-current",
+      "project": "r0v8vy1s",
+      "versionID": "kC6SY4Zp",
+      "number": "forge-mc1.20-1.7.0",
+      "source": "https://modrinth.com/mod/alternate-current/version/kC6SY4Zp",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "zh_cn": false,
+      "required": [],
+      "path": "mods/alternate_current-mc1.20-1.7.0.jar",
+      "hashes": {
+        "sha1": "02def44a2c416459ee5daecbe1caa6d78571e205",
+        "sha512": "d9ae21a3a389c63466bf22b36d4a78c859f30c901397622f1f1438737901a2c67e4d911c83831e0d4f1edabf0b86b58f4192d9980ecef8278393fd4af64a9585"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/r0v8vy1s/versions/kC6SY4Zp/alternate_current-mc1.20-1.7.0.jar"
+      ],
+      "fileSize": 36703
     }
   ]
 }
