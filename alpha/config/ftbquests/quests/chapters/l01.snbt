@@ -1,0 +1,73 @@
+{
+    "id":  "2010000000000000",
+    "quests":  [
+                   {
+                       "id":  "2010000000000101",
+                       "description":  [
+                                           "开一小块田或备好手边的粮食。留一份种子，靠水耕地并插上火把。"
+                                       ],
+                       "tasks":  [
+                                     {
+                                         "id":  "2010000000000102",
+                                         "type":  "item",
+                                         "item":  "minecraft:wheat_seeds"
+                                     },
+                                     {
+                                         "description":  "亲自确认田地或备粮位置，并记下可补种的种子。",
+                                         "id":  "2010000000000103",
+                                         "type":  "checkmark"
+                                     }
+                                 ],
+                       "y":  0,
+                       "x":  0,
+                       "title":  "镇边找一块田"
+                   },
+                   {
+                       "id":  "2010000000000201",
+                       "description":  [
+                                           "按配方备齐食材，合成整盘烤鸡并摆到桌面的实心方块上。背包中的菜盘只算备餐。"
+                                       ],
+                       "tasks":  [
+                                     {
+                                         "id":  "2010000000000202",
+                                         "type":  "item",
+                                         "item":  "farmersdelight:roast_chicken_block"
+                                     },
+                                     {
+                                         "description":  "确认盛宴方块已摆上桌；分餐和食用由玩家自行记录。",
+                                         "id":  "2010000000000203",
+                                         "type":  "checkmark"
+                                     }
+                                 ],
+                       "y":  0,
+                       "x":  2,
+                       "title":  "把烤鸡端上桌"
+                   },
+                   {
+                       "id":  "2010000000000301",
+                       "description":  [
+                                           "把空碗与食材放进标明用途的普通箱子，留好返种粮并写下接班提示。"
+                                       ],
+                       "tasks":  [
+                                     {
+                                         "id":  "2010000000000302",
+                                         "type":  "item",
+                                         "item":  "minecraft:bowl"
+                                     },
+                                     {
+                                         "description":  "确认交接箱和用途牌可辨认。",
+                                         "id":  "2010000000000303",
+                                         "type":  "checkmark"
+                                     }
+                                 ],
+                       "y":  0,
+                       "x":  4,
+                       "title":  "给晚班留一份"
+                   }
+               ],
+    "order_index":  1,
+    "icon":  "minecraft:wheat",
+    "filename":  "l01.snbt",
+    "title":  "L01 农田与餐桌",
+    "group":  "7000000000000002"
+}
