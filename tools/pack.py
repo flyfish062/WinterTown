@@ -186,7 +186,29 @@ def validate_content():
             seen.add(node)
             node = graph[node]
     validate_doc_links()
+    validate_mild_seasons_datapack()
     return len(graph)
+
+
+def validate_mild_seasons_datapack():
+    seasons_dir = DATA / "data/eclipticseasons/eclipticseasons/crop/seasons"
+    profiles = sorted(seasons_dir.glob("*.json"))
+    require(len(profiles) == 15, f"Expected 15 seasonal crop profiles, found {len(profiles)}")
+    for path in profiles:
+        obj = read_json(path)
+        terms = obj.get("solar_terms", {})
+        require(len(terms) == 24, f"Expected 24 solar terms in {path.name}")
+        max_grow = 0.0
+        for term, rates in terms.items():
+            grow = rates.get("grow_chance", 0.0)
+            fertile = rates.get("fertile_chance", 0.0)
+            require(grow >= 1.0 and fertile >= 1.0,
+                    f"Out-of-season crop halt detected in {path.name}.{term}: {rates}")
+            max_grow = max(max_grow, grow)
+        require(max_grow > 1.0, f"Missing in-season growth boost in {path.name}")
+    tag_file = DATA / "data/eclipticseasons/tags/blocks/crops/not_killed_by_climate.json"
+    tag_obj = read_json(tag_file)
+    require(tag_obj.get("values"), "Empty not_killed_by_climate tag")
 
 
 def build(lock, version, out_dir=None):

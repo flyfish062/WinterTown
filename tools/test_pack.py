@@ -107,6 +107,18 @@ class PackTests(unittest.TestCase):
         radium = (pack.ROOT / "server/config/radium.properties").read_text("utf-8")
         self.assertIn("mixin.world.temperature_cache=false", radium)
 
+    def test_reject_winter_crop_halt_in_datapack(self):
+        read = pack.read_json
+
+        def halted(path):
+            value = read(path)
+            if path.name == "summer.json" and "crop" in path.parts:
+                value["solar_terms"]["winter_solstice"]["grow_chance"] = 0.0
+            return value
+
+        with patch.object(pack, "read_json", halted), self.assertRaisesRegex(ValueError, "crop halt"):
+            pack.validate_mild_seasons_datapack()
+
     def test_build_mrpack_contains_mods_lang_and_shared_configs(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = pack.build(self.lock, "0.1.0-test", out_dir=tmp)

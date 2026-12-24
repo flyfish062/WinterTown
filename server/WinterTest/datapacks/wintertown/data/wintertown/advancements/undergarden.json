@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "undergarden:catalyst"
+    },
+    "title": "步入深暗之园",
+    "description": "用石砖搭起传送门并以催化剂点燃，探索独立于主世界的幽暗地底维度。",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "start": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "undergarden:undergarden"
+      }
+    }
+  },
+  "parent": "wintertown:sky",
+  "rewards": {
+    "experience": 35
+  }
+}
