@@ -93,6 +93,19 @@ class PackTests(unittest.TestCase):
         self.assertGreater(waystones["xpCost"]["dimensionalWarpXpCost"], 0)
         rpf = tomllib.loads((pack.ROOT / "server/config/readyplayerfun-common.toml").read_text("utf-8"))
         self.assertEqual(rpf["Server"]["pauseWhileEmptySeconds"], 15)
+        tectonic = pack.read_json(pack.ROOT / "server/config/tectonic.json")
+        self.assertGreaterEqual(tectonic["continents"]["flat_terrain_skew"], 0.2)
+        self.assertEqual(tectonic["global_terrain"]["max_y"], 320)
+        es = tomllib.loads((pack.ROOT / "server/config/eclipticseasons-common.toml").read_text("utf-8"))
+        self.assertEqual(es["Core"]["SeasonalSimulationLevel"], "CUSTOM")
+        self.assertFalse(es["Temperature"]["HeatStroke"])
+        self.assertFalse(es["Crop"]["EnableCropHumidityControl"])
+        self.assertFalse(es["Crop"]["RestrictBoneMeal"])
+        self.assertFalse(es["Season"]["RealWorldSolarTerms"])
+        self.assertTrue(es["Compat"]["SereneSeasonsCropTag"])
+        self.assertTrue(es["Compat"]["ShowCropGrowthInfoInProbe"])
+        radium = (pack.ROOT / "server/config/radium.properties").read_text("utf-8")
+        self.assertIn("mixin.world.temperature_cache=false", radium)
 
     def test_build_mrpack_contains_mods_lang_and_shared_configs(self):
         with tempfile.TemporaryDirectory() as tmp:

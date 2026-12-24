@@ -24,6 +24,9 @@ SHARED_CONFIGS = (
     "config/lootr-common.toml",
     "config/waystones-common.toml",
     "config/aether-common.toml",
+    "config/tectonic.json",
+    "config/eclipticseasons-common.toml",
+    "config/radium.properties",
 )
 
 
@@ -117,6 +120,9 @@ def validate_configs():
             tomllib.loads(path.read_text("utf-8"))
         elif path.suffix == ".json":
             read_json(path)
+        elif path.suffix == ".properties":
+            lines = [l.strip() for l in path.read_text("utf-8").splitlines() if l.strip() and not l.strip().startswith("#")]
+            require(lines and all("=" in l for l in lines), f"Invalid properties config: {rel}")
 
 
 def validate_doc_links(doc_files=None):
@@ -217,7 +223,7 @@ def build(lock, version, out_dir=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["check", "build"])
-    parser.add_argument("--version", default="0.1.0-dev")
+    parser.add_argument("--version", default="0.2.0-dev")
     args = parser.parse_args()
     require(re.fullmatch(r"\d+\.\d+\.\d+(-[a-z0-9.-]+)?", args.version), "Invalid version")
     data = read_json(ROOT / "versions.lock.json")
