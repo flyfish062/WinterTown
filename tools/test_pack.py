@@ -1,5 +1,10 @@
 """Regression tests for common collaboration mistakes. No network or game required."""
+import json
+import tempfile
+import tomllib
 import unittest
+import zipfile
+from pathlib import Path
 from unittest.mock import patch
 
 import pack
@@ -43,6 +48,89 @@ class PackTests(unittest.TestCase):
 
         with patch.object(pack, "read_json", cycle), self.assertRaisesRegex(ValueError, "cycle"):
             pack.validate_content()
+
+    def test_reject_mods_doc_drift(self):
+        self.lock["mods"][0]["number"] = "999.0.0"
+        with self.assertRaisesRegex(ValueError, "MODS.md drift"):
+            pack.validate_mods_doc(self.lock)
+
+    def test_reject_invalid_advancement_icon(self):
+        read = pack.read_json
+
+        def bad_icon(path):
+            value = read(path)
+            if path.name == "kitchen.json":
+                value["display"]["icon"]["item"] = "BAD ICON"
+            return value
+
+        with patch.object(pack, "read_json", bad_icon), self.assertRaisesRegex(ValueError, "Invalid advancement icon"):
+            pack.validate_content()
+
+    def test_reject_empty_translation_value(self):
+        read = pack.read_json
+
+        def empty_lang(path):
+            value = read(path)
+            if path.name == "zh_cn.json" and path.parent.parent.name == "balm":
+                value["tag.item.balm.eggs"] = "   "
+            return value
+
+        with patch.object(pack, "read_json", empty_lang), self.assertRaisesRegex(ValueError, "Empty translation"):
+            pack.validate_content()
+
+    def test_reject_broken_doc_link(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            md = Path(tmp) / "BROKEN.md"
+            md.write_text("[missing](does-not-exist.md)\n", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "Broken doc link"):
+                pack.validate_doc_links([md])
+
+    def test_managed_configs_design_invariants(self):
+        lootr = tomllib.loads((pack.ROOT / "server/config/lootr-common.toml").read_text("utf-8"))
+        self.assertTrue(lootr["blast_resistant"])
+        waystones = tomllib.loads((pack.ROOT / "server/config/waystones-common.toml").read_text("utf-8"))
+        self.assertGreater(waystones["xpCost"]["waystoneXpCostMultiplier"], 0.0)
+        self.assertGreater(waystones["xpCost"]["dimensionalWarpXpCost"], 0)
+        rpf = tomllib.loads((pack.ROOT / "server/config/readyplayerfun-common.toml").read_text("utf-8"))
+        self.assertEqual(rpf["Server"]["pauseWhileEmptySeconds"], 15)
+        tectonic = pack.read_json(pack.ROOT / "server/config/tectonic.json")
+        self.assertGreaterEqual(tectonic["continents"]["flat_terrain_skew"], 0.2)
+        self.assertEqual(tectonic["global_terrain"]["max_y"], 320)
+        es = tomllib.loads((pack.ROOT / "server/config/eclipticseasons-common.toml").read_text("utf-8"))
+        self.assertEqual(es["Core"]["SeasonalSimulationLevel"], "CUSTOM")
+        self.assertFalse(es["Temperature"]["HeatStroke"])
+        self.assertFalse(es["Crop"]["EnableCropHumidityControl"])
+        self.assertFalse(es["Crop"]["RestrictBoneMeal"])
+        self.assertFalse(es["Season"]["RealWorldSolarTerms"])
+        self.assertTrue(es["Compat"]["SereneSeasonsCropTag"])
+        self.assertTrue(es["Compat"]["ShowCropGrowthInfoInProbe"])
+        lithium = (pack.ROOT / "server/config/lithium.properties").read_text("utf-8")
+        self.assertIn("mixin.world.temperature_cache=false", lithium)
+
+    def test_reject_winter_crop_halt_in_datapack(self):
+        read = pack.read_json
+
+        def halted(path):
+            value = read(path)
+            if path.name == "summer.json" and "crop" in path.parts:
+                value["solar_terms"]["winter_solstice"]["grow_chance"] = 0.0
+            return value
+
+        with patch.object(pack, "read_json", halted), self.assertRaisesRegex(ValueError, "crop halt"):
+            pack.validate_mild_seasons_datapack()
+
+    def test_build_mrpack_contains_mods_lang_and_shared_configs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pack.build(self.lock, "0.1.0-test", out_dir=tmp)
+            with zipfile.ZipFile(out) as archive:
+                names = set(archive.namelist())
+                index = json.loads(archive.read("modrinth.index.json"))
+                client_mods = [m for m in self.lock["mods"] if "client" in m["sides"]]
+                self.assertEqual(len(index["files"]), len(client_mods))
+                self.assertIn("overrides/resourcepacks/WinterTown-ZH/pack.mcmeta", names)
+                for rel in pack.SHARED_CONFIGS:
+                    self.assertIn("overrides/" + rel, names)
+                self.assertNotIn("overrides/config/readyplayerfun-common.toml", names)
 
 
 if __name__ == "__main__":

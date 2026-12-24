@@ -1,0 +1,105 @@
+{
+  "parent": [],
+  "apply_target": {
+    "blocks": "#eclipticseasons:crops/all_seasons"
+  },
+  "climate": "eclipticseasons:temperate",
+  "solar_terms": {
+    "beginning_of_spring": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "rain_water": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "insects_awakening": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "spring_equinox": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "fresh_green": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "grain_rain": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "beginning_of_summer": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "lesser_fullness": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "grain_in_ear": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "summer_solstice": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "lesser_heat": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "greater_heat": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "beginning_of_autumn": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "end_of_heat": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "white_dew": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "autumnal_equinox": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "cold_dew": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "first_frost": {
+      "grow_chance": 1.15,
+      "fertile_chance": 1.15
+    },
+    "beginning_of_winter": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    },
+    "light_snow": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    },
+    "heavy_snow": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    },
+    "winter_solstice": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    },
+    "lesser_cold": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    },
+    "greater_cold": {
+      "grow_chance": 1.0,
+      "fertile_chance": 1.0
+    }
+  }
+}
