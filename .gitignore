@@ -42,6 +42,9 @@ Thumbs.db
 !/server/config/
 /server/config/*
 !/server/config/readyplayerfun-common.toml
+!/server/config/lootr-common.toml
+!/server/config/waystones-common.toml
+!/server/config/aether-common.toml
 /server/WinterTest/*
 !/server/WinterTest/datapacks/
 /server/WinterTest/datapacks/*
