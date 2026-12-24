@@ -1,59 +1,114 @@
 {
-	filename: "a02"
-	group: "7000000000000001"
-	id: "1020000000000000"
-	title: "A02 天境：给浮岛留一条回路"
-	icon: "minecraft:glowstone"
-	order_index: 2
-	progression_mode: "flexible"
-	quests: [
-		{
-			id: "1020000000000001"
-			title: "准备天境之门"
-			description: ["用萤石搭建门框，在框内放水开启传送门。带足方块、食物和镐，再动身前往浮岛。"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [{ id: "1020000000000101", type: "item", item: "minecraft:glowstone", consume_items: false }]
-		}
-		{
-			id: "1020000000000002"
-			title: "抵达浮岛"
-			description: ["穿过传送门进入天境。先围住落脚点，记好门和最近的岛屿，给探索留一条回路。"]
-			x: 2.0d
-			y: 0.0d
-			tasks: [{ id: "1020000000000102", type: "dimension", dimension: "aether:the_aether" }]
-		}
-		{
-			id: "1020000000000003"
-			title: "收集天根木"
-			description: ["在安全的岛面收集天根原木，准备建桥和制作工具；靠近岛屿边缘时先铺好脚下的路。"]
-			x: 0.0d
-			y: 2.0d
-			tasks: [{ id: "1020000000000103", type: "item", item: "aether:skyroot_log", consume_items: false }]
-		}
-		{
-			id: "1020000000000004"
-			title: "一把圣石镐"
-			description: ["制作圣石镐，带着它寻找资源和滑块迷宫。青铜房的滑行魔石冲过后再找机会还击。"]
-			x: 2.0d
-			y: 2.0d
-			tasks: [{ id: "1020000000000104", type: "item", item: "aether:holystone_pickaxe", consume_items: false }]
-		}
-		{
-			id: "1020000000000005"
-			title: "采集神能晶片"
-			description: ["采集神能晶片，补充探索资源。进入白银神庙前准备好装备；挑战女王前需要足够的胜利奖牌。"]
-			x: 4.0d
-			y: 2.0d
-			tasks: [{ id: "1020000000000105", type: "item", item: "aether:ambrosium_shard", consume_items: false }]
-		}
-		{
-			id: "1020000000000006"
-			title: "带回紫晶"
-			description: ["用合适的镐采集紫晶宝石，回安全地点整理装备。若前往黄金房，留意烈阳巨灵发出的冰晶，找机会反击；打完记得回家。"]
-			x: 4.0d
-			y: 0.0d
-			tasks: [{ id: "1020000000000106", type: "item", item: "aether:zanite_gemstone", consume_items: false }]
-		}
-	]
+  "filename": "a02",
+  "group": "7000000000000001",
+  "id": "1020000000000000",
+  "title": "A02 普通天境 · 浮岛归途",
+  "icon": "minecraft:glowstone",
+  "order_index": 2,
+  "quests": [
+    {
+      "id": "1020000000000001",
+      "title": "1 · 准备天境之门",
+      "description": [
+        "用萤石搭建门框，在框内放水开启传送门。带足方块、食物和镐，再动身前往浮岛。"
+      ],
+      "x": -2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1020000000000101",
+          "type": "item",
+          "item": "minecraft:glowstone",
+          "consume_items": false
+        }
+      ],
+      "icon": "minecraft:glowstone"
+    },
+    {
+      "id": "1020000000000002",
+      "title": "2 · 抵达浮岛",
+      "description": [
+        "穿过传送门进入天境。先围住落脚点，记好门和最近的岛屿，给探索留一条回路。"
+      ],
+      "x": 0,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1020000000000102",
+          "type": "dimension",
+          "dimension": "aether:the_aether"
+        }
+      ],
+      "icon": "minecraft:water_bucket"
+    },
+    {
+      "id": "1020000000000003",
+      "title": "3 · 收集天根原木",
+      "description": [
+        "在安全的岛面收集天根原木，准备建桥和制作工具；靠近岛屿边缘时先铺好脚下的路。"
+      ],
+      "x": 2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1020000000000103",
+          "type": "item",
+          "item": "aether:skyroot_log",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1020000000000004",
+      "title": "4 · 一把圣石镐",
+      "description": [
+        "用天根木做工具，再升级到圣石镐。找到青铜地牢后，用镐唤醒滑行魔石。躲开冲撞，趁它停下用镐还击。"
+      ],
+      "x": -2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1020000000000104",
+          "type": "item",
+          "item": "aether:holystone_pickaxe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1020000000000005",
+      "title": "5 · 采集神能晶片",
+      "description": [
+        "采集神能晶片给长途探险补给。到白银神庙挑战武神，带齐十枚胜利奖牌再找武神女王。"
+      ],
+      "x": 0,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1020000000000105",
+          "type": "item",
+          "item": "aether:ambrosium_shard",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1020000000000006",
+      "title": "6 · 带回紫晶",
+      "description": [
+        "带紫晶石回家，或继续找黄金地牢。把烈阳巨灵射来的冰晶打回去。",
+        "击败它会结束整个天境的永昼。动手前告诉伙伴，给门口点灯，留一座完整地牢给后来的人。"
+      ],
+      "x": 2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1020000000000106",
+          "type": "item",
+          "item": "aether:zanite_gemstone",
+          "consume_items": false
+        }
+      ]
+    }
+  ]
 }

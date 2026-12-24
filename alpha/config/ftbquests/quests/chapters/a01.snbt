@@ -1,59 +1,116 @@
 {
-	filename: "a01"
-	group: "7000000000000001"
-	id: "1010000000000000"
-	title: "A01 永恒星光：先问路，再破防"
-	icon: "eternal_starlight:seeking_eye"
-	order_index: 1
-	progression_mode: "flexible"
-	quests: [
-		{
-			id: "1010000000000001"
-			title: "带上点火工具"
-			description: ["出发前带上打火石、食物和方块，在平原或热带草原寻找传送门遗迹。记下遗迹位置，留好退路。"]
-			x: 0.0d
-			y: 0.0d
-			tasks: [{ id: "1010000000000101", type: "item", item: "minecraft:flint_and_steel", consume_items: false }]
-		}
-		{
-			id: "1010000000000002"
-			title: "进入星光"
-			description: ["和守门人交谈并确认挑战；看见蓄势就侧移，等攻击落空再反击。保留这位向导，胜利后补齐菱形门框并用先知球体开门。两侧都记点，回传落点未必在原门。"]
-			x: 2.0d
-			y: 0.0d
-			tasks: [{ id: "1010000000000102", type: "dimension", dimension: "eternal_starlight:starlight" }]
-		}
-		{
-			id: "1010000000000003"
-			title: "采一朵星光花"
-			description: ["在旅途中收集星光花；它可以与末影珍珠合成寻觅之眼。探索时记得保留回程物资。"]
-			x: 0.0d
-			y: 2.0d
-			tasks: [{ id: "1010000000000103", type: "item", item: "eternal_starlight:starlight_flower", consume_items: false }]
-		}
-		{
-			id: "1010000000000004"
-			title: "准备寻觅之眼"
-			description: ["制作寻觅之眼。另一手持红石粉可以寻找傀儡锻造厂；眼可能消耗，先看飞行方向再追。"]
-			x: 2.0d
-			y: 2.0d
-			tasks: [{ id: "1010000000000104", type: "item", item: "eternal_starlight:seeking_eye", consume_items: false }]
-		}
-		{
-			id: "1010000000000005"
-			title: "锻造厂的线索"
-			description: ["带上红石粉作为定位物，和寻觅之眼配合寻找锻造厂。傀儡充能时，先找亮起的供能方块；够不到可以射箭熄灭。"]
-			x: 4.0d
-			y: 2.0d
-			tasks: [{ id: "1010000000000105", type: "item", item: "minecraft:redstone", consume_items: false }]
-		}
-		{
-			id: "1010000000000006"
-			title: "花园方向"
-			description: ["手持月辉浆果配合寻觅之眼寻找诅咒花园。月藤巨物受到的伤害很低时，可先用打火石点燃；灵魂阶段听见撕咬前兆，正面举盾争取反击窗口。"]
-			x: 4.0d
-			y: 0.0d
-			tasks: [{ id: "1010000000000106", type: "item", item: "eternal_starlight:lunar_berries", consume_items: false }]
-		}
-	]
+  "filename": "a01",
+  "group": "7000000000000001",
+  "id": "1010000000000000",
+  "title": "A01 永恒星光：先问路，再破防",
+  "icon": "eternal_starlight:seeking_eye",
+  "order_index": 1,
+  "quests": [
+    {
+      "id": "1010000000000001",
+      "title": "1 · 带上点火工具",
+      "description": [
+        "出发前带上打火石、食物和方块，在平原或热带草原寻找传送门遗迹。记下遗迹位置，留好退路。",
+        "试跑种子 20261224。先做盾和弓，带铁锭换补框材料。用探险家指南针搜传送门遗迹，找不到就换一片平原。"
+      ],
+      "x": -2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000101",
+          "type": "item",
+          "item": "minecraft:flint_and_steel",
+          "consume_items": false
+        }
+      ],
+      "icon": "eternal_starlight:seeking_eye"
+    },
+    {
+      "id": "1010000000000002",
+      "title": "2 · 进入星光",
+      "description": [
+        "先和守门人对话，确认挑战。举剑时侧移，锤击落空再还手。别选「请你离开」，下一位朋友还要找他。",
+        "胜利后查收先知球体。缺材料可用铁换银币，再换雕纹虚空石。补好菱形框，用球体开门。记下两侧坐标，回程可能偏离原门。"
+      ],
+      "x": 0,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000102",
+          "type": "dimension",
+          "dimension": "eternal_starlight:starlight"
+        }
+      ],
+      "icon": "eternal_starlight:orb_of_prophecy"
+    },
+    {
+      "id": "1010000000000003",
+      "title": "3 · 采一朵星光花",
+      "description": [
+        "在旅途中收集星光花；它可以与末影珍珠合成寻觅之眼。探索时记得保留回程物资。"
+      ],
+      "x": 2,
+      "y": -1,
+      "tasks": [
+        {
+          "id": "1010000000000103",
+          "type": "item",
+          "item": "eternal_starlight:starlight_flower",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000004",
+      "title": "4 · 准备寻觅之眼",
+      "description": [
+        "制作寻觅之眼。另一手持红石粉可以寻找傀儡锻造厂；眼可能消耗，先看飞行方向再追。"
+      ],
+      "x": -2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000104",
+          "type": "item",
+          "item": "eternal_starlight:seeking_eye",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000005",
+      "title": "5 · 锻造厂的线索",
+      "description": [
+        "带上红石粉作为定位物，和寻觅之眼配合寻找锻造厂。傀儡充能时，先找亮起的供能方块；够不到可以射箭熄灭。"
+      ],
+      "x": 0,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000105",
+          "type": "item",
+          "item": "minecraft:redstone",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1010000000000006",
+      "title": "6 · 花园方向",
+      "description": [
+        "手持月辉浆果配合寻觅之眼寻找诅咒花园。月藤巨物受到的伤害很低时，可先用打火石点燃；灵魂阶段听见撕咬前兆，正面举盾争取反击窗口。",
+        "回镇修好盾再约下一场。保留首领的重生方块，队伍勾选仅供参考，个人战果看自己的进度。"
+      ],
+      "x": 2,
+      "y": 1,
+      "tasks": [
+        {
+          "id": "1010000000000106",
+          "type": "item",
+          "item": "eternal_starlight:lunar_berries",
+          "consume_items": false
+        }
+      ]
+    }
+  ]
 }
