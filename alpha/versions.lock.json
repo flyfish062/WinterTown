@@ -1,0 +1,53 @@
+{
+  "version": "0.3.0-alpha",
+  "dependencies": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.32"
+  },
+  "mods": [
+    {
+      "filename": "ftb-library-forge-2001.2.9.jar",
+      "fileSize": 791841,
+      "sha512": "fe2ed3104442769f87d4f7d37f2585ee6097ccb041d2243155ab200f997dfd77f4eae6662e5baf53485513f2508806144b89b58f5bd341d628aa9f0670e8ab60",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/6164053",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "license": "All Rights Reserved"
+    },
+    {
+      "filename": "ftb-teams-forge-2001.3.2.jar",
+      "fileSize": 252579,
+      "sha512": "45f8980fa1cfcb7cd772f6a03abb0ac680f7c502dc569839e325553dcaa9105148a2c27a214cd1f1131f6b06bca957f8dd01dfb4a1ccb8e13d49502513480cae",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/7499810",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "license": "All Rights Reserved"
+    },
+    {
+      "filename": "ftb-quests-forge-2001.4.18.jar",
+      "fileSize": 1251902,
+      "sha512": "107393d1f356961de87bd4039bd6905b4ef672ff0cb3870a62d4843d5648edae255dab49537c890ea38f6109da81f7bf8bee64d499adc4653769afa5fe7d9cf6",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/7608804",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "license": "All Rights Reserved"
+    },
+    {
+      "filename": "EternalStarlight-0.9.2.jar",
+      "fileSize": 58241229,
+      "sha512": "ec7ef78f9326334a174fd917cdd2d279779561ab6e2f9598f5c2c4bee2c64f56c27462743e0336f00dfc8c90457d6171ecf9748cbddc1e7154aab5e71d75c239",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/eternal-starlight-forge/files/10389538",
+      "sides": [
+        "client",
+        "server"
+      ],
+      "license": "MIT"
+    }
+  ]
+}
