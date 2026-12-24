@@ -1,5 +1,20 @@
 # 冬日小镇 · 0.2.0 模组表
 
+## 0.3.0-alpha 本机附加项
+
+在以下基线之外增加四个双端文件，共 59 个模组，客户端 56 个，服务端 53 个。仅在独立实例中安装。精确大小和 SHA-512 见[附加锁](alpha/versions.lock.json)。[本机准备与回退](docs/ALPHA.md)。
+
+| 文件 | 许可 | 前置与范围 |
+|---|---|---|
+| [FTB Library 2001.2.9](https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/files/6164053) | ARR | 复用 Architectury 9.2.14 |
+| [FTB Teams 2001.3.2](https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/files/7499810) | ARR | Library、Architectury，默认保留个人队伍 |
+| [FTB Quests 2001.4.18](https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/files/7608804) | ARR | Teams、Library、Architectury，未启用额外过滤器和奖励 |
+| [永恒星光 Forge 回移版 0.9.2](https://www.curseforge.com/minecraft/mc-mods/eternal-starlight-forge/files/10389538) | MIT | Forge 47+，新增星光维度及主世界遗迹，限新测试档 |
+
+按 [FTB 分发许可](https://feed-the-beast.com/raw/docs/mod-license)，保留原有 Modrinth 基线，FTB 文件只在本地独立取得。不上传附加 JAR，不对外提供已组装的副本。
+
+## 0.2 基线
+
 点击各模组可查看精确版本的发布页。语言列仅检查主文件中有无简体中文语言文件，不能代表翻译完整度；补充汉化见 [WinterTown-ZH](client/resourcepacks/WinterTown-ZH/)。
 
 |模组|版本|安装位置|简中资源|

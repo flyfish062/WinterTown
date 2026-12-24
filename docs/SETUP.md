@@ -1,5 +1,7 @@
 # 开发环境与联调
 
+需要带中文任务书的试玩版，请先看 [0.3.0-alpha 本机准备](ALPHA.md)。下方是基线流程。合入聚餐进度后现有基线共 18 个节点。
+
 **适用范围**　这套流程在 Windows 上验证。所有命令都在仓库根目录的终端里运行。只体验 0.1.0 首版快照可直接下载根目录的 [0.1.0 整合包](../WinterTown-0.1.0.mrpack)；体验最新 0.2.0 开发版请按下方命令构建 `dist/WinterTown-0.2.0-dev.mrpack`。
 
 ## 1　环境
@@ -16,14 +18,14 @@ py -3 tools/test_pack.py
 py -3 tools/pack.py build
 ```
 
-当前 0.2.0 基线应显示 `52 client, 49 server, 17 advancements`，并运行 12 项自动化回归测试（校验版本锁、MODS.md 同步、受管配置不变量、轻四季不平地停种规则、翻译完整性、进度图无环、相对文档链接和 mrpack 构建完整性）。
+当前基线应显示 `52 client, 49 server, 18 advancements`。测试套件包含 12 项基线检查和 6 项 Alpha 检查。
 
 ## 2　客户端
 
 1. 用 PCL2 的“安装整合包”选择刚生成的 `dist/WinterTown-0.2.0-dev.mrpack`。使用全新隔离版本，第一次安装需要联网。该包已内置 `WinterTown-ZH`（630 条简中补充）和 6 份双端共享配置（Lootr 防爆、Waystones 适度传送成本、Aether 提示精简、Tectonic 平原倾向、节气轻四季配置与 Radium 兼容配置）。根目录的 0.1.0 快照不会随开发自动更新。
 2. 如果启动器下载失败，运行 `py -3 tools/prepare.py client`。脚本会自动校验 52 个客户端模组并同步 6 份共享配置。再用 PCL2 单独安装 1.20.1 和 Forge 47.4.32，把仓库 `client` 目录里的 `mods`、`config`、`resourcepacks` 复制到新实例的游戏目录。两种路径任选一种。
 3. 16 GB 内存、RTX 4060 级电脑建议分配 6 GB 内存（暂不加载光影，光影与画质预设将在 0.7 阶段统一调优）。进入设置选简体中文，在资源包里开启 `WinterTown-ZH`。修改翻译后重新构建并导入新实例，或只同步该资源包到隔离实例。
-4. 单人临时世界或新建服务器测试档默认不包含 [wintertown](../server/WinterTest/datapacks/wintertown/) 数据包。该数据包同时提供 **17 个中文进度节点** 与 **节气轻四季增产覆盖规则（全年 1.0x 保底，应季 1.35x～1.50x）**。请在建档界面直接载入，或关闭世界后将该目录复制到测试世界的 `datapacks/` 下再重进。不要往长期档直接复制实验内容。
+4. 单人新世界请加载 [wintertown](../server/WinterTest/datapacks/wintertown/) 数据包。它提供 **18 个中文进度节点** 和节气增产规则。可在建档界面载入，或关闭世界后复制到测试世界的 `datapacks/` 下再重进。不要往长期档直接复制实验内容。
 
 ## 3　本机开发服
 
