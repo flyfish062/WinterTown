@@ -1,0 +1,12 @@
+{
+  "pack": {"pack_format": 15, "description": "WinterTown 0.4 | Foundry and compatibility"},
+  "filter": {
+    "block": [
+      {"namespace": "^buildinggadgets2$", "path": "^recipes/my_book_recipe_shapeless[.]json$"},
+      {"namespace": "^tinkers_delight$", "path": "^recipes/(vegetarian_tossed_noodles|tinkering/tools/papas_fried_rice/repair_4)[.]json$"},
+      {"namespace": "^farmersrespite$", "path": "^recipes/chilidog_alt[.]json$"},
+      {"namespace": "^nethersdelight$", "path": "^recipes/cutting/hoglin_sausage_alt[.]json$"},
+      {"namespace": "^brewinandchewin$", "path": "^recipes/fermenting/ghast_sourdough[.]json$"}
+    ]
+  }
+}
