@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 from unittest.mock import patch
 
+import alpha
 import pack
 
 
@@ -131,6 +132,59 @@ class PackTests(unittest.TestCase):
                 for rel in pack.SHARED_CONFIGS:
                     self.assertIn("overrides/" + rel, names)
                 self.assertNotIn("overrides/config/readyplayerfun-common.toml", names)
+                self.assertFalse(any(name.endswith(".jar") or "ftbquests" in name for name in names))
+                self.assertTrue(alpha.ADDONS.isdisjoint(Path(m["path"]).name for m in index["files"]))
+
+
+class AlphaTests(unittest.TestCase):
+    def test_book_and_both_inventories(self):
+        self.assertEqual(alpha.check_book(), 27)
+        for side, size in (("client", 56), ("server", 53)):
+            mods = alpha.inventory(side)
+            self.assertEqual(len(mods), size)
+            self.assertTrue(alpha.ADDONS <= mods.keys())
+
+    def test_reject_orphan_and_overlapping_links(self):
+        home = alpha.BOOK / "chapters/g00.snbt"
+        for change in ({"linked_quest": "1010000000000777"}, {"x": 0, "y": 0}):
+            data = pack.read_json(home)
+            data["quest_links"][0].update(change)
+            with patch.object(alpha, "read_json", lambda p: data if p == home else pack.read_json(p)):
+                with self.assertRaises(ValueError):
+                    alpha.check_book()
+
+    def test_shared_sites_do_not_require_moving_equipment(self):
+        for name in ("l01", "l02"):
+            chapter = pack.read_json(alpha.BOOK / f"chapters/{name}.snbt")
+            self.assertEqual([t["type"] for t in chapter["quests"][1]["tasks"]], ["checkmark"])
+
+    def test_no_write_to_existing_instance(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            with self.assertRaisesRegex(ValueError, "new directory"):
+                alpha.stage("client", folder, folder)
+            self.assertEqual(list(folder.iterdir()), [])
+
+    def test_missing_mod_rejected_before_staging(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            dest = folder / "test"
+            with self.assertRaisesRegex(ValueError, "missing JARs"):
+                alpha.stage("server", folder, dest)
+            self.assertFalse(dest.exists())
+
+    def test_local_server_defaults_and_datapack(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, "inventory", return_value={}):
+            root = Path(tmp)
+            dest = root / "test"
+            alpha.stage("server", root, dest)
+            config = (dest / "server.properties").read_text("ascii").splitlines()
+            for line in ("level-name=WinterTownTrial", "level-seed=20261224", "server-ip=127.0.0.1",
+                         "server-port=25673", "online-mode=true", "white-list=true",
+                         "enforce-whitelist=true", "enable-rcon=false"):
+                self.assertIn(line, config)
+            self.assertTrue((dest / "WinterTownTrial/datapacks/wintertown/pack.mcmeta").is_file())
+            self.assertFalse((dest / "eula.txt").exists())
 
 
 if __name__ == "__main__":

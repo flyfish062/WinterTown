@@ -1,0 +1,75 @@
+{
+  "id": "2010000000000000",
+  "quests": [
+    {
+      "id": "2010000000000001",
+      "description": [
+        "开一小块田或备好手边的粮食。留一份种子，靠水耕地并插上火把。",
+        "勾选前，亲自确认田地或备粮位置，并记下可补种的种子。"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000102",
+          "type": "item",
+          "item": "minecraft:wheat_seeds",
+          "consume_items": false
+        },
+        {
+          "id": "2010000000000103",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": -2,
+      "title": "1 · 镇边找一块田",
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "2010000000000201",
+      "description": [
+        "在 JEI 搜「烤鸡」，按 R 查配方。做好后把整盘烤鸡摆在桌上，拿空碗盛一份。",
+        "朋友已经摆好菜了？直接盛一碗，给晚归的人留一份。摆好或分过餐，就可以勾选。"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000203",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 0,
+      "title": "2 · 把烤鸡端上桌",
+      "icon": "farmersdelight:roast_chicken_block"
+    },
+    {
+      "id": "2010000000000301",
+      "description": [
+        "把空碗与食材放进标明用途的普通箱子，留好返种粮并写下接班提示。",
+        "勾选前，确认交接箱和用途牌可辨认。"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000302",
+          "type": "item",
+          "item": "minecraft:bowl",
+          "consume_items": false
+        },
+        {
+          "id": "2010000000000303",
+          "type": "checkmark",
+          "title": "我已确认"
+        }
+      ],
+      "y": 0,
+      "x": 2,
+      "title": "3 · 给晚班留一份"
+    }
+  ],
+  "order_index": 1,
+  "icon": "minecraft:wheat",
+  "filename": "l01",
+  "title": "L01 农田与餐桌",
+  "group": "7000000000000002"
+}

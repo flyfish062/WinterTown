@@ -1,5 +1,7 @@
 # 冬日小镇 · WinterTown
 
+**[0.3.0-alpha 本地试玩](docs/ALPHA.md)**　用 PCL2 选择独立实例，按 K 打开中文任务书。首轮有 G00 首页、永恒星光、普通天境和四条生活路线。原有 Modrinth 构建保留为 0.2 基线，FTB 等四个附加文件单独核验。
+
 [![Pack checks](https://github.com/zws520q/WinterTown/actions/workflows/check.yml/badge.svg)](https://github.com/zws520q/WinterTown/actions/workflows/check.yml)
 
 给 3～5 个朋友一起玩的 Minecraft Java 长期生存整合包。有人守着河畔工厂做面包，有人修铁路、装饰小镇，有人伴随二十四节气耕种，有人跨进天境与深暗之园探险寻宝。日常建设不受战斗等级限制，进度任务可以自由选做。
@@ -26,7 +28,7 @@
 | 镇中心与选址 | 做切石机与自然指南针，给仓库挂展示框 | 寻找平原河谷、铺路装修，立起小镇公共传送碑 |
 | 异界与遗迹探索 | 带上探险家指南针并标记家园 | 探索 YUNG's / Structory 遗迹（Lootr 独立拾取），踏入天境与深暗之园 |
 
-数据包 [wintertown](server/WinterTest/datapacks/wintertown/) 包含 17 个中文进度节点以及 15 套节气轻四季增产规则（全年保底原版 1.0 倍速、应季 1.35～1.50 倍速、不枯萎不强制体温）。单人或新建服务器测试档需要[加入该数据包](docs/SETUP.md)。当前锁定 55 个不同的外部模组，其中双端 46 个、客户端独有 6 个、服务端独有 3 个；[WinterTown-ZH](client/resourcepacks/WinterTown-ZH/) 提供 630 条补充简体中文翻译。仓库保留下载清单、受管配置与自制资源，游戏库、模组 JAR、存档、账号和个人配置均留在各自电脑。
+数据包 [wintertown](server/WinterTest/datapacks/wintertown/) 含聚餐在内共 18 个中文进度和 15 套节气轻四季增产规则。单人或新建服务器测试档需要[加入该数据包](docs/SETUP.md)。0.2 基线锁定 55 个模组，其中双端 46 个、客户端独有 6 个、服务端独有 3 个。[WinterTown-ZH](client/resourcepacks/WinterTown-ZH/) 提供补充简体中文翻译。游戏库、模组 JAR、存档、账号和个人配置均留在各自电脑。
 
 ## 版本与计划
 

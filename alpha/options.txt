@@ -1,0 +1,12 @@
+version:3465
+lang:zh_cn
+resourcePacks:["vanilla","mod_resources","file/WinterTown-ZH"]
+renderDistance:6
+simulationDistance:5
+guiScale:2
+maxFps:60
+fullscreen:false
+key_key.ftbquests.quests:key.keyboard.k
+key_gui.xaero_new_waypoint:key.keyboard.n
+key_gui.xaero_waypoints_key:key.keyboard.j
+key_keys.eclipticseasons.main/debug:key.keyboard.o
