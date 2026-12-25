@@ -31,7 +31,7 @@ py -3 tools/alpha.py server C:\WinterTownLab\server-mods --stage C:\WinterTownLa
 ```
 
 4. **客户端**　在 PCL2 新建独立 Forge 版本并启用版本隔离，选择 Java 17。首次启动前，把 client-new 的内容放入该全新版本的游戏目录。单人新建世界时在「数据包」里加载 [wintertown](../server/WinterTest/datapacks/wintertown/)，种子填 `20261224`。本地个人世界不会随仓库分发。
-5. **服务端**　在 server-new 内安装对应的官方 Forge 服务端。首次启动由管理员本人阅读并决定是否接受 EULA。检查 server.properties 保留 `127.0.0.1:25673`、正版验证、白名单和 `level-name=WinterTownTrial`。在此目录中用 Java 17 运行 Forge 生成的 `run.bat nogui`，不要套用 0.2 的端口脚本。等控制台出现 7 章、27 个任务，按需为本机正版测试者添加白名单。结束时输入 `stop` 并等全部维度保存。
+5. **服务端**　在 server-new 内安装对应的官方 Forge 服务端。首次启动由管理员本人阅读并决定是否接受 EULA。检查 server.properties 保留 `127.0.0.1:25673`、正版验证、白名单和 `level-name=WinterTownTrial`。在此目录中用 Java 17 运行 Forge 生成的 `run.bat nogui`，不要套用 0.2 的端口脚本。等控制台出现 7 章、62 个任务，按需为本机正版测试者添加白名单。结束时输入 `stop` 并等全部维度保存。
 
 **回退**　关服或退出游戏后，完整备份本地实例。重新选择保留的 0.2 实例和它原来的存档。不要让旧版本读取已生成永恒星光内容的世界。FTB 会重写运行目录中的 SNBT，修改源码时请保留仓库的 JSON 兼容格式和原有 ID。
 

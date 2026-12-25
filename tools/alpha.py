@@ -2,6 +2,7 @@
 import argparse
 import re
 import shutil
+from graphlib import TopologicalSorter
 from pathlib import Path
 
 from pack import DATA, LANG, ROOT, SHARED_CONFIGS, read_json, require, validate_lock
@@ -9,7 +10,12 @@ from prepare import PROPERTIES, verify
 
 ALPHA = ROOT / "alpha"
 BOOK = ALPHA / "config/ftbquests/quests"
-CHAPTERS = {"g00", "a01", "a02", "l01", "l02", "l03", "l04"}
+ART = ROOT / "client/resourcepacks/WinterTown-Quests-Art"
+DIMENSIONS = {
+    "a01": "eternal_starlight:starlight", "a02": "aether:the_aether",
+    "a03": "undergarden:undergarden", "a04": "twilightforest:twilight_forest",
+}
+CHAPTERS = {*DIMENSIONS, "g00", "b00", "c01", "c02", "l01", "l02", "l03", "l04", "l05"}
 ADDONS = {"ftb-library-forge-2001.2.9.jar", "ftb-teams-forge-2001.3.2.jar",
           "ftb-quests-forge-2001.4.18.jar", "EternalStarlight-0.9.2.jar"}
 
@@ -29,8 +35,9 @@ def check_book(book=BOOK):
         return code
 
     groups = read_json(book / "chapter_groups.snbt")["chapter_groups"]
-    require(len(groups) == 2, "Expected two custom groups")
-    adventure, life = map(register, groups)
+    require(len(groups) == 3, "Expected three custom groups")
+    adventure, life, collection = map(register, groups)
+    group_for = {"a": adventure, "b": adventure, "l": life, "c": collection, "g": ""}
     files = sorted((book / "chapters").glob("*.snbt"))
     require({p.stem for p in files} == CHAPTERS, "Unexpected chapter files")
     entries, links = set(), []
@@ -40,7 +47,20 @@ def check_book(book=BOOK):
         register(ch)
         name = path.stem
         require(ch["filename"] == name, f"Filename drift: {name}")
-        require(ch["group"] == {"a": adventure, "l": life, "g": ""}[name[0]], name)
+        require(ch["group"] == group_for[name[0]], name)
+        images = ch.get("images", [])
+        require(len(images) == 1, f"Expected one background: {name}")
+        image = images[0]["image"]
+        require(re.fullmatch(rf"wintertown:textures/quests/bg/bg_{name}_[a-z0-9_]+\.png", image)
+                and (ART / "assets" / image.replace(":", "/")).is_file(),
+                f"Invalid background: {image}")
+        if name == "b00":
+            graph = {q["id"]: q.get("dependencies", []) for q in ch["quests"]}
+            for key, parents in graph.items():
+                require(isinstance(parents, list) and set(parents) <= graph.keys()
+                        and len(set(parents)) == len(parents), f"Invalid B00 dependencies: {key}")
+            TopologicalSorter(graph).prepare()  # CycleError is a ValueError.
+            require(sum(map(len, graph.values())) == 13, "Expected 13 B00 dependencies")
         positions = set()
         if name == "g00":
             for link in ch["quest_links"]:
@@ -58,19 +78,20 @@ def check_book(book=BOOK):
             require(xy not in positions and q["tasks"] and q["description"]
                     and re.search("[\u4e00-\u9fff]", q["title"]), f"Invalid quest: {key}")
             positions.add(xy)
-            require(not any(q.get(k) for k in ("dependencies", "rewards", "can_repeat")),
+            require(name == "b00" or "dependencies" not in q, f"Unexpected dependencies: {key}")
+            require("rewards" not in q and "can_repeat" not in q,
                     f"Unexpected gate or reward: {key}")
             for task in q["tasks"]:
                 register(task)
                 kind = task["type"]
                 require(kind in {"item", "dimension", "checkmark"}, key)
                 if kind == "dimension":
-                    require(task[kind] == {"a01": "eternal_starlight:starlight",
-                                           "a02": "aether:the_aether"}.get(name), key)
+                    require(name in DIMENSIONS and task[kind] == DIMENSIONS[name], key)
                 if kind == "item":
                     require(task["consume_items"] is False and task["item"] != "minecraft:boat"
                             and re.fullmatch(r"[a-z0-9_]+:[a-z0-9_]+", task["item"]), key)
-    require(len(links) == len(entries) == 6 and set(links) == entries, "Broken G00 navigation")
+    require(len(links) == len(entries) == 12 and set(links) == entries, "Broken G00 navigation")
+    require(count == 433 and len(ids) == 907, "Unexpected quest or ID count")
     return count
 
 

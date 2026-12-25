@@ -1,0 +1,3 @@
+[#wintertown_quest_art]
+dependency_line_completed_color: #95F7BC
+dependency_line_uncompleted_color: #E8CCB2

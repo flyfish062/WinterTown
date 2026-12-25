@@ -138,11 +138,82 @@ class PackTests(unittest.TestCase):
 
 class AlphaTests(unittest.TestCase):
     def test_book_and_both_inventories(self):
-        self.assertEqual(alpha.check_book(), 27)
+        self.assertEqual(alpha.check_book(), 433)
         for side, size in (("client", 56), ("server", 53)):
             mods = alpha.inventory(side)
             self.assertEqual(len(mods), size)
             self.assertTrue(alpha.ADDONS <= mods.keys())
+
+    def test_source_chapters_and_quest_layout(self):
+        chapters = sorted((alpha.BOOK / "chapters").glob("*.snbt"))
+        self.assertEqual(len(chapters), 13)
+        for path in chapters:
+            chapter = pack.read_json(path)
+            positions = set()
+            for quest in chapter["quests"]:
+                with self.subTest(chapter=path.stem, quest=quest["id"]):
+                    subtitle = quest.get("subtitle")
+                    self.assertIsInstance(subtitle, str)
+                    self.assertTrue(subtitle.strip())
+                    if path.stem != "b00":
+                        self.assertNotIn("dependencies", quest)
+                    for key in ("rewards", "can_repeat"):
+                        self.assertNotIn(key, quest)
+            for node in chapter["quests"] + chapter.get("quest_links", []):
+                xy = node["x"], node["y"]
+                self.assertNotIn(xy, positions, f"{path.name}: overlapping node {node['id']} at {xy}")
+                positions.add(xy)
+
+    def test_legacy_quest_ids_and_parents(self):
+        # Frozen from e2beeca. Keep this test usable without Git history.
+        legacy = pack.read_json(Path(__file__).with_name("legacy_quest_ids.json"))
+        self.assertEqual(len(legacy), 149)
+        groups = pack.read_json(alpha.BOOK / "chapter_groups.snbt")["chapter_groups"]
+        current = {g["id"]: "group" for g in groups}
+        for path in (alpha.BOOK / "chapters").glob("*.snbt"):
+            chapter = pack.read_json(path)
+            current[chapter["id"]] = path.stem
+            for link in chapter.get("quest_links", []):
+                current[link["id"]] = "link:" + link["linked_quest"]
+            for quest in chapter["quests"]:
+                current[quest["id"]] = "quest:" + path.stem
+                for task in quest["tasks"]:
+                    current[task["id"]] = "task:" + quest["id"]
+        self.assertEqual(len(current), 907)
+        self.assertEqual(legacy, {key: current.get(key) for key in legacy})
+
+    def test_reject_dependencies_outside_b00(self):
+        for name in sorted(alpha.CHAPTERS - {"b00"}):
+            path = alpha.BOOK / f"chapters/{name}.snbt"
+            chapter = pack.read_json(path)
+            for deps in ([], [chapter["quests"][0]["id"]]):
+                chapter["quests"][1]["dependencies"] = deps
+                with self.subTest(name=name, deps=deps), patch.object(
+                        alpha, "read_json", lambda p: chapter if p == path else pack.read_json(p)):
+                    with self.assertRaisesRegex(ValueError, "Unexpected dependencies"):
+                        alpha.check_book()
+
+    def test_reject_b00_external_and_cyclic_links(self):
+        path = alpha.BOOK / "chapters/b00.snbt"
+        for target in ("6000000000000001", "3000000000000004"):
+            chapter = pack.read_json(path)
+            chapter["quests"][2]["dependencies"] = [target]
+            with patch.object(alpha, "read_json", lambda p: chapter if p == path else pack.read_json(p)):
+                with self.assertRaises(ValueError):
+                    alpha.check_book()
+
+    def test_reject_wrong_dimension_and_missing_art(self):
+        for name in ("a03", "a04", "c01"):
+            path = alpha.BOOK / f"chapters/{name}.snbt"
+            chapter = pack.read_json(path)
+            task = chapter["quests"][0]["tasks"][0]
+            task.update(type="dimension", dimension="aether:the_aether")
+            with patch.object(alpha, "read_json", lambda p: chapter if p == path else pack.read_json(p)):
+                with self.assertRaises(ValueError):
+                    alpha.check_book()
+        with tempfile.TemporaryDirectory() as tmp, patch.object(alpha, "ART", Path(tmp)):
+            with self.assertRaisesRegex(ValueError, "Invalid background"):
+                alpha.check_book()
 
     def test_reject_orphan_and_overlapping_links(self):
         home = alpha.BOOK / "chapters/g00.snbt"
