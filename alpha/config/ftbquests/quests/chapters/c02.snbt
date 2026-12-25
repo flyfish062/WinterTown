@@ -1,0 +1,3592 @@
+{
+  "id": "4020000000000000",
+  "filename": "c02",
+  "group": "7000000000000003",
+  "title": "C02 百兵谱 · 武器全收集",
+  "icon": "simplyswords:stars_edge",
+  "order_index": 2,
+  "subtitle": [
+    "按维度与模组整齐排布全包 174 件精选神兵与匠魂武器原型，放进背包即点亮且绝不消耗。"
+  ],
+  "quests": [
+    {
+      "id": "4020000000000001",
+      "title": "百兵谱 · 武器全收集总览",
+      "subtitle": "自动对照实装图鉴收录 174 件诸界神兵、匠魂原型与独特兵器",
+      "icon": "eternal_starlight:golem_steel_greatsword",
+      "shape": "hexagon",
+      "size": 1.5,
+      "x": 0.0,
+      "y": -11.15,
+      "description": [
+        "欢迎来到「C02 百兵谱 · 武器全收集」！本页全部条目由脚本直接读取实装图鉴（catalog.json）与模组 JAR 生成，严格剔除不可获取物、一次性消耗炸弹、普通伐木斧与 75 件批量换皮铁金武器，精选收录 **174 件**核心冒险/Boss 武器、匠魂武器原型与独特神兵。",
+        "【五大分区自上而下排布】",
+        "· A 区（49 件）：永恒星光兵刃（含傀儡、月藤与永冻首领掉落）；",
+        "· B 区（25 件）：普通天境与深暗之园神兵（18 天境 + 7 深暗）；",
+        "· C 区（19 件）：暮色森林传奇兵器与四柄巫妖权杖；",
+        "· D 区（24 件）：匠魂百锻武器原型（含 Tinker Things/Delight）与 Relics 暗影飞刃；",
+        "· E 区（57 件）：Simply Swords 全部 57 把独特神兵（缺简中条目已查 JAR 补齐中文展示名并附英文原名方便 JEI 搜索）。",
+        "全部条目均不消耗物品、不挑耐久与材质 NBT，放进背包即点亮！"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000001",
+          "type": "checkmark",
+          "title": "开启冬日小镇百兵谱收藏之路"
+        }
+      ]
+    },
+    {
+      "id": "4020000000000002",
+      "title": "[A] 绯夜脂镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:amaramber_sickle",
+      "x": -8.125,
+      "y": -9.15,
+      "description": [
+        "「绯夜脂镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:amaramber_sickle`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000002",
+          "type": "item",
+          "item": "eternal_starlight:amaramber_sickle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000003",
+      "title": "[A] 绯夜脂剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:amaramber_sword",
+      "x": -6.875,
+      "y": -9.15,
+      "description": [
+        "「绯夜脂剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:amaramber_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000003",
+          "type": "item",
+          "item": "eternal_starlight:amaramber_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000004",
+      "title": "[A] 魔骨阔剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:bonemore",
+      "x": -5.625,
+      "y": -9.15,
+      "description": [
+        "「魔骨阔剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:bonemore`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000004",
+          "type": "item",
+          "item": "eternal_starlight:bonemore",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000005",
+      "title": "[A] 血丝弓",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:bow_of_blood",
+      "x": -4.375,
+      "y": -9.15,
+      "description": [
+        "「血丝弓」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:bow_of_blood`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000005",
+          "type": "item",
+          "item": "eternal_starlight:bow_of_blood",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000006",
+      "title": "[A] 霜截棍",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:coldsnap",
+      "x": -3.125,
+      "y": -9.15,
+      "description": [
+        "「霜截棍」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:coldsnap`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000006",
+          "type": "item",
+          "item": "eternal_starlight:coldsnap",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000007",
+      "title": "[A] 月弧长枪",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:crescent_spear",
+      "x": -1.875,
+      "y": -9.15,
+      "description": [
+        "「月弧长枪」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:crescent_spear`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000007",
+          "type": "item",
+          "item": "eternal_starlight:crescent_spear",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000008",
+      "title": "[A] 水晶弩",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:crystal_crossbow",
+      "x": -0.625,
+      "y": -9.15,
+      "description": [
+        "「水晶弩」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:crystal_crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000008",
+          "type": "item",
+          "item": "eternal_starlight:crystal_crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000009",
+      "title": "[A] 水晶巨剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:crystal_greatsword",
+      "x": 0.625,
+      "y": -9.15,
+      "description": [
+        "「水晶巨剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:crystal_greatsword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000009",
+          "type": "item",
+          "item": "eternal_starlight:crystal_greatsword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000A",
+      "title": "[A] 饥渴匕首",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:dagger_of_hunger",
+      "x": 1.875,
+      "y": -9.15,
+      "description": [
+        "「饥渴匕首」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:dagger_of_hunger`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000A",
+          "type": "item",
+          "item": "eternal_starlight:dagger_of_hunger",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000B",
+      "title": "[A] 深银镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:deepsilver_sickle",
+      "x": 3.125,
+      "y": -9.15,
+      "description": [
+        "「深银镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:deepsilver_sickle`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000B",
+          "type": "item",
+          "item": "eternal_starlight:deepsilver_sickle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000C",
+      "title": "[A] 深银剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:deepsilver_sword",
+      "x": 4.375,
+      "y": -9.15,
+      "description": [
+        "「深银剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:deepsilver_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000C",
+          "type": "item",
+          "item": "eternal_starlight:deepsilver_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000D",
+      "title": "[A] 魔窟剑客之剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:doomeden_rapier",
+      "x": 5.625,
+      "y": -9.15,
+      "description": [
+        "「魔窟剑客之剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:doomeden_rapier`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000D",
+          "type": "item",
+          "item": "eternal_starlight:doomeden_rapier",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000E",
+      "title": "[A] 能量回旋镖",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:energy_boomerang",
+      "x": 6.875,
+      "y": -9.15,
+      "description": [
+        "「能量回旋镖」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:energy_boomerang`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000E",
+          "type": "item",
+          "item": "eternal_starlight:energy_boomerang",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000000F",
+      "title": "[A] 能量剑",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:energy_sword",
+      "x": 8.125,
+      "y": -9.15,
+      "description": [
+        "「能量剑」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:energy_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000000F",
+          "type": "item",
+          "item": "eternal_starlight:energy_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000010",
+      "title": "[A] 流璃弓",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:flowglaze_bow",
+      "x": -8.125,
+      "y": -7.9,
+      "description": [
+        "「流璃弓」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:flowglaze_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000010",
+          "type": "item",
+          "item": "eternal_starlight:flowglaze_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000011",
+      "title": "[A] 流璃战镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:flowglaze_scythe",
+      "x": -6.875,
+      "y": -7.9,
+      "description": [
+        "「流璃战镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:flowglaze_scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000011",
+          "type": "item",
+          "item": "eternal_starlight:flowglaze_scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000012",
+      "title": "[A] 流璃剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:flowglaze_sword",
+      "x": -5.625,
+      "y": -7.9,
+      "description": [
+        "「流璃剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:flowglaze_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000012",
+          "type": "item",
+          "item": "eternal_starlight:flowglaze_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000013",
+      "title": "[A] 永冻石战镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:glacite_scythe",
+      "x": -4.375,
+      "y": -7.9,
+      "description": [
+        "「永冻石战镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:glacite_scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000013",
+          "type": "item",
+          "item": "eternal_starlight:glacite_scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000014",
+      "title": "[A] 永冻石剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:glacite_sword",
+      "x": -3.125,
+      "y": -7.9,
+      "description": [
+        "「永冻石剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:glacite_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000014",
+          "type": "item",
+          "item": "eternal_starlight:glacite_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000015",
+      "title": "[A] 闪烁弓",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:glistering_bow",
+      "x": -1.875,
+      "y": -7.9,
+      "description": [
+        "「闪烁弓」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:glistering_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000015",
+          "type": "item",
+          "item": "eternal_starlight:glistering_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000016",
+      "title": "[A] 闪烁巨剑",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:glistering_greatsword",
+      "x": -0.625,
+      "y": -7.9,
+      "description": [
+        "「闪烁巨剑」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:glistering_greatsword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000016",
+          "type": "item",
+          "item": "eternal_starlight:glistering_greatsword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000017",
+      "title": "[A] 闪烁晨星",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:glistering_morning_star",
+      "x": 0.625,
+      "y": -7.9,
+      "description": [
+        "「闪烁晨星」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:glistering_morning_star`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000017",
+          "type": "item",
+          "item": "eternal_starlight:glistering_morning_star",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000018",
+      "title": "[A] 闪烁剑",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:glistering_sword",
+      "x": 1.875,
+      "y": -7.9,
+      "description": [
+        "「闪烁剑」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:glistering_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000018",
+          "type": "item",
+          "item": "eternal_starlight:glistering_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000019",
+      "title": "[A] 傀儡钢巨剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:golem_steel_greatsword",
+      "x": 3.125,
+      "y": -7.9,
+      "description": [
+        "「傀儡钢巨剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:golem_steel_greatsword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000019",
+          "type": "item",
+          "item": "eternal_starlight:golem_steel_greatsword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001A",
+      "title": "[A] 魔窟魔杖",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:living_arm",
+      "x": 4.375,
+      "y": -7.9,
+      "description": [
+        "「魔窟魔杖」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:living_arm`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001A",
+          "type": "item",
+          "item": "eternal_starlight:living_arm",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001B",
+      "title": "[A] 瘴紫石镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:malarite_sickle",
+      "x": 5.625,
+      "y": -7.9,
+      "description": [
+        "「瘴紫石镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:malarite_sickle`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001B",
+          "type": "item",
+          "item": "eternal_starlight:malarite_sickle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001C",
+      "title": "[A] 瘴紫石矛",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:malarite_spear",
+      "x": 6.875,
+      "y": -7.9,
+      "description": [
+        "「瘴紫石矛」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:malarite_spear`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001C",
+          "type": "item",
+          "item": "eternal_starlight:malarite_spear",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001D",
+      "title": "[A] 瘴紫石剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:malarite_sword",
+      "x": 8.125,
+      "y": -7.9,
+      "description": [
+        "「瘴紫石剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:malarite_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001D",
+          "type": "item",
+          "item": "eternal_starlight:malarite_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001E",
+      "title": "[A] 机械弩",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:mechanical_crossbow",
+      "x": -8.125,
+      "y": -6.65,
+      "description": [
+        "「机械弩」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:mechanical_crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001E",
+          "type": "item",
+          "item": "eternal_starlight:mechanical_crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000001F",
+      "title": "[A] 月珥之弓",
+      "subtitle": "永恒星光 · 首领专属掉落兵器",
+      "icon": "eternal_starlight:moonring_bow",
+      "x": -6.875,
+      "y": -6.65,
+      "description": [
+        "「月珥之弓」是永恒星光维度代表兵器，可通过击败 A01「永恒星光」维度对应首领（星光傀儡、月藤巨物、永冻或守门人）直接获得。",
+        "物品注册 ID：`eternal_starlight:moonring_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000001F",
+          "type": "item",
+          "item": "eternal_starlight:moonring_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000020",
+      "title": "[A] 月珥巨剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:moonring_greatsword",
+      "x": -5.625,
+      "y": -6.65,
+      "description": [
+        "「月珥巨剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:moonring_greatsword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000020",
+          "type": "item",
+          "item": "eternal_starlight:moonring_greatsword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000021",
+      "title": "[A] 花瓣战镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:petal_scythe",
+      "x": -4.375,
+      "y": -6.65,
+      "description": [
+        "「花瓣战镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:petal_scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000021",
+          "type": "item",
+          "item": "eternal_starlight:petal_scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000022",
+      "title": "[A] 辛果矛",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:pungency_fruit_spear",
+      "x": -3.125,
+      "y": -6.65,
+      "description": [
+        "「辛果矛」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:pungency_fruit_spear`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000022",
+          "type": "item",
+          "item": "eternal_starlight:pungency_fruit_spear",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000023",
+      "title": "[A] 群星之怒",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:rage_of_stars",
+      "x": -1.875,
+      "y": -6.65,
+      "description": [
+        "「群星之怒」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:rage_of_stars`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000023",
+          "type": "item",
+          "item": "eternal_starlight:rage_of_stars",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000024",
+      "title": "[A] 种子发射器",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:seeds_launcher",
+      "x": -0.625,
+      "y": -6.65,
+      "description": [
+        "「种子发射器」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:seeds_launcher`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000024",
+          "type": "item",
+          "item": "eternal_starlight:seeds_launcher",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000025",
+      "title": "[A] 破碎之剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:shattered_sword",
+      "x": 0.625,
+      "y": -6.65,
+      "description": [
+        "「破碎之剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:shattered_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000025",
+          "type": "item",
+          "item": "eternal_starlight:shattered_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000026",
+      "title": "[A] 星陨长弓",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starfall_longbow",
+      "x": 1.875,
+      "y": -6.65,
+      "description": [
+        "「星陨长弓」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starfall_longbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000026",
+          "type": "item",
+          "item": "eternal_starlight:starfall_longbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000027",
+      "title": "[A] 星火弩",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starfire_crossbow",
+      "x": 3.125,
+      "y": -6.65,
+      "description": [
+        "「星火弩」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starfire_crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000027",
+          "type": "item",
+          "item": "eternal_starlight:starfire_crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000028",
+      "title": "[A] 星火锤",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starfire_hammer",
+      "x": 4.375,
+      "y": -6.65,
+      "description": [
+        "「星火锤」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starfire_hammer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000028",
+          "type": "item",
+          "item": "eternal_starlight:starfire_hammer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000029",
+      "title": "[A] 星火战镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starfire_scythe",
+      "x": 5.625,
+      "y": -6.65,
+      "description": [
+        "「星火战镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starfire_scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000029",
+          "type": "item",
+          "item": "eternal_starlight:starfire_scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002A",
+      "title": "[A] 星火剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starfire_sword",
+      "x": 6.875,
+      "y": -6.65,
+      "description": [
+        "「星火剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starfire_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002A",
+          "type": "item",
+          "item": "eternal_starlight:starfire_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002B",
+      "title": "[A] 星钻剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:starlit_diamond_sword",
+      "x": 8.125,
+      "y": -6.65,
+      "description": [
+        "「星钻剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:starlit_diamond_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002B",
+          "type": "item",
+          "item": "eternal_starlight:starlit_diamond_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002C",
+      "title": "[A] 热泉石锤",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:thermal_springstone_hammer",
+      "x": -3.75,
+      "y": -5.4,
+      "description": [
+        "「热泉石锤」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:thermal_springstone_hammer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002C",
+          "type": "item",
+          "item": "eternal_starlight:thermal_springstone_hammer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002D",
+      "title": "[A] 热泉石战镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:thermal_springstone_scythe",
+      "x": -2.5,
+      "y": -5.4,
+      "description": [
+        "「热泉石战镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:thermal_springstone_scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002D",
+          "type": "item",
+          "item": "eternal_starlight:thermal_springstone_scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002E",
+      "title": "[A] 热泉石剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:thermal_springstone_sword",
+      "x": -1.25,
+      "y": -5.4,
+      "description": [
+        "「热泉石剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:thermal_springstone_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002E",
+          "type": "item",
+          "item": "eternal_starlight:thermal_springstone_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000002F",
+      "title": "[A] 虚素弩",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:unrealium_crossbow",
+      "x": 0.0,
+      "y": -5.4,
+      "description": [
+        "「虚素弩」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:unrealium_crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000002F",
+          "type": "item",
+          "item": "eternal_starlight:unrealium_crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000030",
+      "title": "[A] 虚素镰",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:unrealium_sickle",
+      "x": 1.25,
+      "y": -5.4,
+      "description": [
+        "「虚素镰」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:unrealium_sickle`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000030",
+          "type": "item",
+          "item": "eternal_starlight:unrealium_sickle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000031",
+      "title": "[A] 虚素剑",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:unrealium_sword",
+      "x": 2.5,
+      "y": -5.4,
+      "description": [
+        "「虚素剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:unrealium_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000031",
+          "type": "item",
+          "item": "eternal_starlight:unrealium_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000032",
+      "title": "[A] 凋花弩",
+      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
+      "icon": "eternal_starlight:wilted_crossbow",
+      "x": 3.75,
+      "y": -5.4,
+      "description": [
+        "「凋花弩」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
+        "物品注册 ID：`eternal_starlight:wilted_crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000032",
+          "type": "item",
+          "item": "eternal_starlight:wilted_crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000033",
+      "title": "[B] 境云权杖",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:cloud_staff",
+      "x": -8.125,
+      "y": -3.45,
+      "description": [
+        "「境云权杖」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:cloud_staff`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000033",
+          "type": "item",
+          "item": "aether:cloud_staff",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000034",
+      "title": "[B] 神能吹箭筒",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:enchanted_dart_shooter",
+      "x": -6.875,
+      "y": -3.45,
+      "description": [
+        "「神能吹箭筒」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:enchanted_dart_shooter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000034",
+          "type": "item",
+          "item": "aether:enchanted_dart_shooter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000035",
+      "title": "[B] 烈焰长剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:flaming_sword",
+      "x": -5.625,
+      "y": -3.45,
+      "description": [
+        "「烈焰长剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:flaming_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000035",
+          "type": "item",
+          "item": "aether:flaming_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000036",
+      "title": "[B] 金琥珀吹箭筒",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:golden_dart_shooter",
+      "x": -4.375,
+      "y": -3.45,
+      "description": [
+        "「金琥珀吹箭筒」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:golden_dart_shooter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000036",
+          "type": "item",
+          "item": "aether:golden_dart_shooter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000037",
+      "title": "[B] 重力晶剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:gravitite_sword",
+      "x": -3.125,
+      "y": -3.45,
+      "description": [
+        "「重力晶剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:gravitite_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000037",
+          "type": "item",
+          "item": "aether:gravitite_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000038",
+      "title": "[B] 创世者飞锤",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:hammer_of_kingbdogz",
+      "x": -1.875,
+      "y": -3.45,
+      "description": [
+        "「创世者飞锤」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:hammer_of_kingbdogz`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000038",
+          "type": "item",
+          "item": "aether:hammer_of_kingbdogz",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000039",
+      "title": "[B] 神圣巨剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:holy_sword",
+      "x": -0.625,
+      "y": -3.45,
+      "description": [
+        "「神圣巨剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:holy_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000039",
+          "type": "item",
+          "item": "aether:holy_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003A",
+      "title": "[B] 圣石剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:holystone_sword",
+      "x": 0.625,
+      "y": -3.45,
+      "description": [
+        "「圣石剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:holystone_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003A",
+          "type": "item",
+          "item": "aether:holystone_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003B",
+      "title": "[B] 惊雷飞刀",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:lightning_knife",
+      "x": 1.875,
+      "y": -3.45,
+      "description": [
+        "「惊雷飞刀」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:lightning_knife`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003B",
+          "type": "item",
+          "item": "aether:lightning_knife",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003C",
+      "title": "[B] 疾电长剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:lightning_sword",
+      "x": 3.125,
+      "y": -3.45,
+      "description": [
+        "「疾电长剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:lightning_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003C",
+          "type": "item",
+          "item": "aether:lightning_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003D",
+      "title": "[B] 凤舞长弓",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:phoenix_bow",
+      "x": 4.375,
+      "y": -3.45,
+      "description": [
+        "「凤舞长弓」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:phoenix_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003D",
+          "type": "item",
+          "item": "aether:phoenix_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003E",
+      "title": "[B] 杀猪刀",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:pig_slayer",
+      "x": 5.625,
+      "y": -3.45,
+      "description": [
+        "「杀猪刀」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:pig_slayer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003E",
+          "type": "item",
+          "item": "aether:pig_slayer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000003F",
+      "title": "[B] 剧毒吹箭筒",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:poison_dart_shooter",
+      "x": 6.875,
+      "y": -3.45,
+      "description": [
+        "「剧毒吹箭筒」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:poison_dart_shooter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000003F",
+          "type": "item",
+          "item": "aether:poison_dart_shooter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000040",
+      "title": "[B] 天根木剑",
+      "subtitle": "普通天境 · 天境特色材料合成兵器",
+      "icon": "aether:skyroot_sword",
+      "x": 8.125,
+      "y": -3.45,
+      "description": [
+        "「天根木剑」属于云端/地底异界兵刃，使用 A02「普通天境」的天根木、圣石、紫晶石或神炼重力晶矿在工作台合成。",
+        "物品注册 ID：`aether:skyroot_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000040",
+          "type": "item",
+          "item": "aether:skyroot_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000041",
+      "title": "[B] 武神战斧",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:valkyrie_axe",
+      "x": -6.25,
+      "y": -2.2,
+      "description": [
+        "「武神战斧」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:valkyrie_axe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000041",
+          "type": "item",
+          "item": "aether:valkyrie_axe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000042",
+      "title": "[B] 武神长枪",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:valkyrie_lance",
+      "x": -5.0,
+      "y": -2.2,
+      "description": [
+        "「武神长枪」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:valkyrie_lance`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000042",
+          "type": "item",
+          "item": "aether:valkyrie_lance",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000043",
+      "title": "[B] 吸血魔剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:vampire_blade",
+      "x": -3.75,
+      "y": -2.2,
+      "description": [
+        "「吸血魔剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:vampire_blade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000043",
+          "type": "item",
+          "item": "aether:vampire_blade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000044",
+      "title": "[B] 紫晶剑",
+      "subtitle": "普通天境 · 地牢宝库战利品或高阶合成兵器",
+      "icon": "aether:zanite_sword",
+      "x": -2.5,
+      "y": -2.2,
+      "description": [
+        "「紫晶剑」属于云端/地底异界兵刃，产出于 A02「普通天境」青铜/白银/黄金三座地牢的宝库宝箱（部分基础款亦可直接合成）。",
+        "物品注册 ID：`aether:zanite_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000044",
+          "type": "item",
+          "item": "aether:zanite_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000045",
+      "title": "[B] 扼塞战斧",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:cloggrum_battleaxe",
+      "x": -1.25,
+      "y": -2.2,
+      "description": [
+        "「扼塞战斧」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:cloggrum_battleaxe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000045",
+          "type": "item",
+          "item": "undergarden:cloggrum_battleaxe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000046",
+      "title": "[B] 扼塞剑",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:cloggrum_sword",
+      "x": 0.0,
+      "y": -2.2,
+      "description": [
+        "「扼塞剑」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:cloggrum_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000046",
+          "type": "item",
+          "item": "undergarden:cloggrum_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000047",
+      "title": "[B] 遗忆战斧",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:forgotten_battleaxe",
+      "x": 1.25,
+      "y": -2.2,
+      "description": [
+        "「遗忆战斧」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:forgotten_battleaxe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000047",
+          "type": "item",
+          "item": "undergarden:forgotten_battleaxe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000048",
+      "title": "[B] 遗忆剑",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:forgotten_sword",
+      "x": 2.5,
+      "y": -2.2,
+      "description": [
+        "「遗忆剑」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:forgotten_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000048",
+          "type": "item",
+          "item": "undergarden:forgotten_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000049",
+      "title": "[B] 霜钢剑",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:froststeel_sword",
+      "x": 3.75,
+      "y": -2.2,
+      "description": [
+        "「霜钢剑」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:froststeel_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000049",
+          "type": "item",
+          "item": "undergarden:froststeel_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004A",
+      "title": "[B] 渊邃弹弓",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:slingshot",
+      "x": 5.0,
+      "y": -2.2,
+      "description": [
+        "「渊邃弹弓」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:slingshot`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004A",
+          "type": "item",
+          "item": "undergarden:slingshot",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004B",
+      "title": "[B] 御腐剑",
+      "subtitle": "深暗之园 · 地底矿材锻造或遗忆升阶兵器",
+      "icon": "undergarden:utherium_sword",
+      "x": 6.25,
+      "y": -2.2,
+      "description": [
+        "「御腐剑」属于云端/地底异界兵刃，使用 A03「深暗之园」的扼塞锭、霜钢、御腐水晶打造，终阶「遗忆」兵器需击败遗忆守卫得遗忆锭在锻造台升阶。",
+        "物品注册 ID：`undergarden:utherium_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004B",
+          "type": "item",
+          "item": "undergarden:utherium_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004C",
+      "title": "[C] 链锤",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:block_and_chain",
+      "x": -8.125,
+      "y": -0.25,
+      "description": [
+        "「链锤」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:block_and_chain`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004C",
+          "type": "item",
+          "item": "twilightforest:block_and_chain",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004D",
+      "title": "[C] 钻石米诺陶战斧",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:diamond_minotaur_axe",
+      "x": -6.875,
+      "y": -0.25,
+      "description": [
+        "「钻石米诺陶战斧」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:diamond_minotaur_axe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004D",
+          "type": "item",
+          "item": "twilightforest:diamond_minotaur_axe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004E",
+      "title": "[C] 末影弓",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:ender_bow",
+      "x": -5.625,
+      "y": -0.25,
+      "description": [
+        "「末影弓」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:ender_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004E",
+          "type": "item",
+          "item": "twilightforest:ender_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000004F",
+      "title": "[C] 炽铁剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:fiery_sword",
+      "x": -4.375,
+      "y": -0.25,
+      "description": [
+        "「炽铁剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:fiery_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000004F",
+          "type": "item",
+          "item": "twilightforest:fiery_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000050",
+      "title": "[C] 护盾权杖",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:fortification_scepter",
+      "x": -3.125,
+      "y": -0.25,
+      "description": [
+        "「护盾权杖」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:fortification_scepter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000050",
+          "type": "item",
+          "item": "twilightforest:fortification_scepter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000051",
+      "title": "[C] 巨人剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:giant_sword",
+      "x": -1.875,
+      "y": -0.25,
+      "description": [
+        "「巨人剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:giant_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000051",
+          "type": "item",
+          "item": "twilightforest:giant_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000052",
+      "title": "[C] 玻璃剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:glass_sword",
+      "x": -0.625,
+      "y": -0.25,
+      "description": [
+        "「玻璃剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:glass_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000052",
+          "type": "item",
+          "item": "twilightforest:glass_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000053",
+      "title": "[C] 金米诺陶战斧",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:gold_minotaur_axe",
+      "x": 0.625,
+      "y": -0.25,
+      "description": [
+        "「金米诺陶战斧」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:gold_minotaur_axe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000053",
+          "type": "item",
+          "item": "twilightforest:gold_minotaur_axe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000054",
+      "title": "[C] 寒冰弓",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:ice_bow",
+      "x": 1.875,
+      "y": -0.25,
+      "description": [
+        "「寒冰弓」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:ice_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000054",
+          "type": "item",
+          "item": "twilightforest:ice_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000055",
+      "title": "[C] 寒冰剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:ice_sword",
+      "x": 3.125,
+      "y": -0.25,
+      "description": [
+        "「寒冰剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:ice_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000055",
+          "type": "item",
+          "item": "twilightforest:ice_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000056",
+      "title": "[C] 铁木剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:ironwood_sword",
+      "x": 4.375,
+      "y": -0.25,
+      "description": [
+        "「铁木剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:ironwood_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000056",
+          "type": "item",
+          "item": "twilightforest:ironwood_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000057",
+      "title": "[C] 骑士剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:knightmetal_sword",
+      "x": 5.625,
+      "y": -0.25,
+      "description": [
+        "「骑士剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:knightmetal_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000057",
+          "type": "item",
+          "item": "twilightforest:knightmetal_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000058",
+      "title": "[C] 吸血权杖",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:lifedrain_scepter",
+      "x": 6.875,
+      "y": -0.25,
+      "description": [
+        "「吸血权杖」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:lifedrain_scepter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000058",
+          "type": "item",
+          "item": "twilightforest:lifedrain_scepter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000059",
+      "title": "[C] 孔雀羽扇",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:peacock_feather_fan",
+      "x": 8.125,
+      "y": -0.25,
+      "description": [
+        "「孔雀羽扇」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:peacock_feather_fan`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000059",
+          "type": "item",
+          "item": "twilightforest:peacock_feather_fan",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005A",
+      "title": "[C] 追踪弓",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:seeker_bow",
+      "x": -2.5,
+      "y": 1.0,
+      "description": [
+        "「追踪弓」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:seeker_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005A",
+          "type": "item",
+          "item": "twilightforest:seeker_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005B",
+      "title": "[C] 钢叶剑",
+      "subtitle": "暮色森林 · 暮色地牢宝藏或特色金属锻造",
+      "icon": "twilightforest:steeleaf_sword",
+      "x": -1.25,
+      "y": 1.0,
+      "description": [
+        "「钢叶剑」是暮色森林传奇兵器，通过探索 A04「暮色森林」空心矿山、骑士要塞、极光宫殿、浮云巨人或用铁木/钢叶/骑士金属/炽铁锻造获得。",
+        "物品注册 ID：`twilightforest:steeleaf_sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005B",
+          "type": "item",
+          "item": "twilightforest:steeleaf_sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005C",
+      "title": "[C] 三发弓",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:triple_bow",
+      "x": 0.0,
+      "y": 1.0,
+      "description": [
+        "「三发弓」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:triple_bow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005C",
+          "type": "item",
+          "item": "twilightforest:triple_bow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005D",
+      "title": "[C] 黄昏权杖",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:twilight_scepter",
+      "x": 1.25,
+      "y": 1.0,
+      "description": [
+        "「黄昏权杖」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:twilight_scepter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005D",
+          "type": "item",
+          "item": "twilightforest:twilight_scepter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005E",
+      "title": "[C] 僵尸权杖",
+      "subtitle": "暮色森林 · Boss 专属掉落兵器与权杖",
+      "icon": "twilightforest:zombie_scepter",
+      "x": 2.5,
+      "y": 1.0,
+      "description": [
+        "「僵尸权杖」是暮色森林传奇兵器，通过击败 A04「暮色森林」对应首领（巫妖、米诺菇、冰雪女王等）掉落获得。",
+        "物品注册 ID：`twilightforest:zombie_scepter`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005E",
+          "type": "item",
+          "item": "twilightforest:zombie_scepter",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000005F",
+      "title": "[D] 暗影飞刃",
+      "subtitle": "Relics 上古遗物兵器 · 宝箱开出，可研究升级",
+      "icon": "relics:shadow_glaive",
+      "x": -8.125,
+      "y": 2.95,
+      "description": [
+        "「暗影飞刃」：属于「Relics」独特投掷类遗物武器「暗影飞刃」，在遗迹宝箱开出，可放主背包按住 Shift 升级技能。",
+        "物品注册 ID：`relics:shadow_glaive`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000005F",
+          "type": "item",
+          "item": "relics:shadow_glaive",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000060",
+      "title": "[D] 战斗牌子",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:battlesign",
+      "x": -6.875,
+      "y": 2.95,
+      "description": [
+        "「战斗牌子」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:battlesign`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000060",
+          "type": "item",
+          "item": "tconstruct:battlesign",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000061",
+      "title": "[D] 板斧",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:broad_axe",
+      "x": -5.625,
+      "y": 2.95,
+      "description": [
+        "「板斧」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:broad_axe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000061",
+          "type": "item",
+          "item": "tconstruct:broad_axe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000062",
+      "title": "[D] 劈刀",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:cleaver",
+      "x": -4.375,
+      "y": 2.95,
+      "description": [
+        "「劈刀」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:cleaver`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000062",
+          "type": "item",
+          "item": "tconstruct:cleaver",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000063",
+      "title": "[D] 弩",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:crossbow",
+      "x": -3.125,
+      "y": 2.95,
+      "description": [
+        "「弩」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:crossbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000063",
+          "type": "item",
+          "item": "tconstruct:crossbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000064",
+      "title": "[D] 匕首",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:dagger",
+      "x": -1.875,
+      "y": 2.95,
+      "description": [
+        "「匕首」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:dagger`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000064",
+          "type": "item",
+          "item": "tconstruct:dagger",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000065",
+      "title": "[D] 燧石手里剑",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:flint_shuriken",
+      "x": -0.625,
+      "y": 2.95,
+      "description": [
+        "「燧石手里剑」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:flint_shuriken`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000065",
+          "type": "item",
+          "item": "tconstruct:flint_shuriken",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000066",
+      "title": "[D] 标枪",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:javelin",
+      "x": 0.625,
+      "y": 2.95,
+      "description": [
+        "「标枪」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:javelin`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000066",
+          "type": "item",
+          "item": "tconstruct:javelin",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000067",
+      "title": "[D] 长弓",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:longbow",
+      "x": 1.875,
+      "y": 2.95,
+      "description": [
+        "「长弓」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:longbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000067",
+          "type": "item",
+          "item": "tconstruct:longbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000068",
+      "title": "[D] 熔炼锅",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:melting_pan",
+      "x": 3.125,
+      "y": 2.95,
+      "description": [
+        "「熔炼锅」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:melting_pan`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000068",
+          "type": "item",
+          "item": "tconstruct:melting_pan",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000069",
+      "title": "[D] 石英手里剑",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:quartz_shuriken",
+      "x": 4.375,
+      "y": 2.95,
+      "description": [
+        "「石英手里剑」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:quartz_shuriken`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000069",
+          "type": "item",
+          "item": "tconstruct:quartz_shuriken",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006A",
+      "title": "[D] 镰刀",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:scythe",
+      "x": 5.625,
+      "y": 2.95,
+      "description": [
+        "「镰刀」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:scythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006A",
+          "type": "item",
+          "item": "tconstruct:scythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006B",
+      "title": "[D] 手里剑",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:shuriken",
+      "x": 6.875,
+      "y": 2.95,
+      "description": [
+        "「手里剑」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:shuriken`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006B",
+          "type": "item",
+          "item": "tconstruct:shuriken",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006C",
+      "title": "[D] 大锤",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:sledge_hammer",
+      "x": 8.125,
+      "y": 2.95,
+      "description": [
+        "「大锤」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:sledge_hammer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006C",
+          "type": "item",
+          "item": "tconstruct:sledge_hammer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006D",
+      "title": "[D] 喷流刃",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:swasher",
+      "x": -5.625,
+      "y": 4.2,
+      "description": [
+        "「喷流刃」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:swasher`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006D",
+          "type": "item",
+          "item": "tconstruct:swasher",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006E",
+      "title": "[D] 剑",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:sword",
+      "x": -4.375,
+      "y": 4.2,
+      "description": [
+        "「剑」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:sword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006E",
+          "type": "item",
+          "item": "tconstruct:sword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000006F",
+      "title": "[D] 投斧",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:throwing_axe",
+      "x": -3.125,
+      "y": 4.2,
+      "description": [
+        "「投斧」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:throwing_axe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000006F",
+          "type": "item",
+          "item": "tconstruct:throwing_axe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000070",
+      "title": "[D] 战镐",
+      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "icon": "tconstruct:war_pick",
+      "x": -1.875,
+      "y": 4.2,
+      "description": [
+        "「战镐」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "物品注册 ID：`tconstruct:war_pick`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000070",
+          "type": "item",
+          "item": "tconstruct:war_pick",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000071",
+      "title": "[D] 觉醒的金华火腿",
+      "subtitle": "Tinkers' Delight 趣味跨界匠魂兵器 · 不限材质",
+      "icon": "tinkers_delight:awakened_jinhua_ham",
+      "x": -0.625,
+      "y": 4.2,
+      "description": [
+        "「觉醒的金华火腿」：属于 L05「Tinkers' Delight」厨具/美食跨界匠魂武器，按 JEI 配方或工匠砧锻造即可点亮。",
+        "物品注册 ID：`tinkers_delight:awakened_jinhua_ham`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000071",
+          "type": "item",
+          "item": "tinkers_delight:awakened_jinhua_ham",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000072",
+      "title": "[D] 煎锅",
+      "subtitle": "Tinkers' Delight 趣味跨界匠魂兵器 · 不限材质",
+      "icon": "tinkers_delight:skillet",
+      "x": 0.625,
+      "y": 4.2,
+      "description": [
+        "「煎锅」：属于 L05「Tinkers' Delight」厨具/美食跨界匠魂武器，按 JEI 配方或工匠砧锻造即可点亮。",
+        "物品注册 ID：`tinkers_delight:skillet`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000072",
+          "type": "item",
+          "item": "tinkers_delight:skillet",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000073",
+      "title": "[D] 紫水晶手杖",
+      "subtitle": "Tinker Things 匠魂拓展武器原型 · 不限材质",
+      "icon": "tinkers_things:amethyst_staff",
+      "x": 1.875,
+      "y": 4.2,
+      "description": [
+        "「紫水晶手杖」：属于 L05「Tinker Things」新增模块化武器原型，在工匠站或工匠砧用任意材质组装出炉即可点亮。",
+        "物品注册 ID：`tinkers_things:amethyst_staff`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000073",
+          "type": "item",
+          "item": "tinkers_things:amethyst_staff",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000074",
+      "title": "[D] 吹箭筒",
+      "subtitle": "Tinker Things 匠魂拓展武器原型 · 不限材质",
+      "icon": "tinkers_things:blowpipe",
+      "x": 3.125,
+      "y": 4.2,
+      "description": [
+        "「吹箭筒」：属于 L05「Tinker Things」新增模块化武器原型，在工匠站或工匠砧用任意材质组装出炉即可点亮。",
+        "物品注册 ID：`tinkers_things:blowpipe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000074",
+          "type": "item",
+          "item": "tinkers_things:blowpipe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000075",
+      "title": "[D] 戟",
+      "subtitle": "Tinker Things 匠魂拓展武器原型 · 不限材质",
+      "icon": "tinkers_things:halberd",
+      "x": 4.375,
+      "y": 4.2,
+      "description": [
+        "「戟」：属于 L05「Tinker Things」新增模块化武器原型，在工匠站或工匠砧用任意材质组装出炉即可点亮。",
+        "物品注册 ID：`tinkers_things:halberd`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000075",
+          "type": "item",
+          "item": "tinkers_things:halberd",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000076",
+      "title": "[D] 短弓",
+      "subtitle": "Tinker Things 匠魂拓展武器原型 · 不限材质",
+      "icon": "tinkers_things:shortbow",
+      "x": 5.625,
+      "y": 4.2,
+      "description": [
+        "「短弓」：属于 L05「Tinker Things」新增模块化武器原型，在工匠站或工匠砧用任意材质组装出炉即可点亮。",
+        "物品注册 ID：`tinkers_things:shortbow`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000076",
+          "type": "item",
+          "item": "tinkers_things:shortbow",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000077",
+      "title": "[E] 奥术紫晶戟",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:arcanethyst",
+      "x": -8.125,
+      "y": 6.15,
+      "description": [
+        "「奥术紫晶戟」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:arcanethyst`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000077",
+          "type": "item",
+          "item": "simplyswords:arcanethyst",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000078",
+      "title": "[E] 觉醒的巫妖巨剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:awakened_lichblade",
+      "x": -6.875,
+      "y": 6.15,
+      "description": [
+        "「觉醒的巫妖巨剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:awakened_lichblade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000078",
+          "type": "item",
+          "item": "simplyswords:awakened_lichblade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000079",
+      "title": "[E] 血涌之刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Bloodwake）",
+      "icon": "simplyswords:bloodwake",
+      "x": -5.625,
+      "y": 6.15,
+      "description": [
+        "「血涌之刃」（本条目游戏内暂无简中，英文原名：**Bloodwake**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:bloodwake`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000079",
+          "type": "item",
+          "item": "simplyswords:bloodwake",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007A",
+      "title": "[E] 棘刺",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:bramblethorn",
+      "x": -4.375,
+      "y": 6.15,
+      "description": [
+        "「棘刺」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:bramblethorn`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007A",
+          "type": "item",
+          "item": "simplyswords:bramblethorn",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007B",
+      "title": "[E] 硫磺阔剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:brimstone_claymore",
+      "x": -3.125,
+      "y": 6.15,
+      "description": [
+        "「硫磺阔剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:brimstone_claymore`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007B",
+          "type": "item",
+          "item": "simplyswords:brimstone_claymore",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007C",
+      "title": "[E] 星阙",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:caelestis",
+      "x": -1.875,
+      "y": 6.15,
+      "description": [
+        "「星阙」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:caelestis`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007C",
+          "type": "item",
+          "item": "simplyswords:caelestis",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007D",
+      "title": "[E] 咬咬蝾螈剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Chomp'olotl）",
+      "icon": "simplyswords:chompolotl",
+      "x": -0.625,
+      "y": 6.15,
+      "description": [
+        "「咬咬蝾螈剑」（本条目游戏内暂无简中，英文原名：**Chomp'olotl**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:chompolotl`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007D",
+          "type": "item",
+          "item": "simplyswords:chompolotl",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007E",
+      "title": "[E] 黎明颤刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Dawnquiver）",
+      "icon": "simplyswords:dawnquiver",
+      "x": 0.625,
+      "y": 6.15,
+      "description": [
+        "「黎明颤刃」（本条目游戏内暂无简中，英文原名：**Dawnquiver**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:dawnquiver`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007E",
+          "type": "item",
+          "item": "simplyswords:dawnquiver",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000007F",
+      "title": "[E] 腐朽遗杖",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:decaying_relic",
+      "x": 1.875,
+      "y": 6.15,
+      "description": [
+        "「腐朽遗杖」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:decaying_relic`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000007F",
+          "type": "item",
+          "item": "simplyswords:decaying_relic",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000080",
+      "title": "[E] 沉眠遗剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:dormant_relic",
+      "x": 3.125,
+      "y": 6.15,
+      "description": [
+        "「沉眠遗剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:dormant_relic`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000080",
+          "type": "item",
+          "item": "simplyswords:dormant_relic",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000081",
+      "title": "[E] 恐魅低语",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Dreadwhisper）",
+      "icon": "simplyswords:dreadwhisper",
+      "x": 4.375,
+      "y": 6.15,
+      "description": [
+        "「恐魅低语」（本条目游戏内暂无简中，英文原名：**Dreadwhisper**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:dreadwhisper`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000081",
+          "type": "item",
+          "item": "simplyswords:dreadwhisper",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000082",
+      "title": "[E] 余烬之刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:emberblade",
+      "x": 5.625,
+      "y": 6.15,
+      "description": [
+        "「余烬之刃」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:emberblade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000082",
+          "type": "item",
+          "item": "simplyswords:emberblade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000083",
+      "title": "[E] 余烬鞭挞",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:emberlash",
+      "x": 6.875,
+      "y": 6.15,
+      "description": [
+        "「余烬鞭挞」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:emberlash`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000083",
+          "type": "item",
+          "item": "simplyswords:emberlash",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000084",
+      "title": "[E] 谜风",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:enigma",
+      "x": 8.125,
+      "y": 6.15,
+      "description": [
+        "「谜风」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:enigma`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000084",
+          "type": "item",
+          "item": "simplyswords:enigma",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000085",
+      "title": "[E] 燎原",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:flamewind",
+      "x": -8.125,
+      "y": 7.4,
+      "description": [
+        "「燎原」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:flamewind`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000085",
+          "type": "item",
+          "item": "simplyswords:flamewind",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000086",
+      "title": "[E] 霜降",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:frostfall",
+      "x": -6.875,
+      "y": 7.4,
+      "description": [
+        "「霜降」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:frostfall`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000086",
+          "type": "item",
+          "item": "simplyswords:frostfall",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000087",
+      "title": "[E] 幽暮穿刺",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Gloampiercer）",
+      "icon": "simplyswords:gloampiercer",
+      "x": -5.625,
+      "y": 7.4,
+      "description": [
+        "「幽暮穿刺」（本条目游戏内暂无简中，英文原名：**Gloampiercer**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:gloampiercer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000087",
+          "type": "item",
+          "item": "simplyswords:gloampiercer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000088",
+      "title": "[E] 噩兆",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:harbinger",
+      "x": -4.375,
+      "y": 7.4,
+      "description": [
+        "「噩兆」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:harbinger`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000088",
+          "type": "item",
+          "item": "simplyswords:harbinger",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000089",
+      "title": "[E] 炉火巨锤",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:hearthflame",
+      "x": -3.125,
+      "y": 7.4,
+      "description": [
+        "「炉火巨锤」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:hearthflame`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000089",
+          "type": "item",
+          "item": "simplyswords:hearthflame",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008A",
+      "title": "[E] 群蜂之心",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:hiveheart",
+      "x": -1.875,
+      "y": 7.4,
+      "description": [
+        "「群蜂之心」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:hiveheart`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008A",
+          "type": "item",
+          "item": "simplyswords:hiveheart",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008B",
+      "title": "[E] 冰语",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:icewhisper",
+      "x": -0.625,
+      "y": 7.4,
+      "description": [
+        "「冰语」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:icewhisper`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008B",
+          "type": "item",
+          "item": "simplyswords:icewhisper",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008C",
+      "title": "[E] 雷缚风暴鳞",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Ionbound Stormscale）",
+      "icon": "simplyswords:ionbound_stormscale",
+      "x": 0.625,
+      "y": 7.4,
+      "description": [
+        "「雷缚风暴鳞」（本条目游戏内暂无简中，英文原名：**Ionbound Stormscale**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:ionbound_stormscale`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008C",
+          "type": "item",
+          "item": "simplyswords:ionbound_stormscale",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008D",
+      "title": "[E] 利维坦",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:livyatan",
+      "x": 1.875,
+      "y": 7.4,
+      "description": [
+        "「利维坦」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:livyatan`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008D",
+          "type": "item",
+          "item": "simplyswords:livyatan",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008E",
+      "title": "[E] 秘法双头剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:magiblade",
+      "x": 3.125,
+      "y": 7.4,
+      "description": [
+        "「秘法双头剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:magiblade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008E",
+          "type": "item",
+          "item": "simplyswords:magiblade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000008F",
+      "title": "[E] 秘法之镰",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:magiscythe",
+      "x": 4.375,
+      "y": 7.4,
+      "description": [
+        "「秘法之镰」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:magiscythe`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000008F",
+          "type": "item",
+          "item": "simplyswords:magiscythe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000090",
+      "title": "[E] 秘法之矛",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:magispear",
+      "x": 5.625,
+      "y": 7.4,
+      "description": [
+        "「秘法之矛」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:magispear`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000090",
+          "type": "item",
+          "item": "simplyswords:magispear",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000091",
+      "title": "[E] 雷神之锤",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:mjolnir",
+      "x": 6.875,
+      "y": 7.4,
+      "description": [
+        "「雷神之锤」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:mjolnir`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000091",
+          "type": "item",
+          "item": "simplyswords:mjolnir",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000092",
+      "title": "[E] 熔火",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:molten_edge",
+      "x": 8.125,
+      "y": 7.4,
+      "description": [
+        "「熔火」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:molten_edge`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000092",
+          "type": "item",
+          "item": "simplyswords:molten_edge",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000093",
+      "title": "[E] 荣缎劈刀",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:ribboncleaver",
+      "x": -8.125,
+      "y": 8.65,
+      "description": [
+        "「荣缎劈刀」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:ribboncleaver`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000093",
+          "type": "item",
+          "item": "simplyswords:ribboncleaver",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000094",
+      "title": "[E] 裂隙鬃刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Riftmane）",
+      "icon": "simplyswords:riftmane",
+      "x": -6.875,
+      "y": 8.65,
+      "description": [
+        "「裂隙鬃刃」（本条目游戏内暂无简中，英文原名：**Riftmane**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:riftmane`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000094",
+          "type": "item",
+          "item": "simplyswords:riftmane",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000095",
+      "title": "[E] 正义遗剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:righteous_relic",
+      "x": -5.625,
+      "y": 8.65,
+      "description": [
+        "「正义遗剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:righteous_relic`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000095",
+          "type": "item",
+          "item": "simplyswords:righteous_relic",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000096",
+      "title": "[E] 影刺",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:shadowsting",
+      "x": -4.375,
+      "y": 8.65,
+      "description": [
+        "「影刺」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:shadowsting`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000096",
+          "type": "item",
+          "item": "simplyswords:shadowsting",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000097",
+      "title": "[E] 沉眠的巫妖巨剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:slumbering_lichblade",
+      "x": -3.125,
+      "y": 8.65,
+      "description": [
+        "「沉眠的巫妖巨剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:slumbering_lichblade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000097",
+          "type": "item",
+          "item": "simplyswords:slumbering_lichblade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000098",
+      "title": "[E] 聚魂",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:soulkeeper",
+      "x": -1.875,
+      "y": 8.65,
+      "description": [
+        "「聚魂」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:soulkeeper`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000098",
+          "type": "item",
+          "item": "simplyswords:soulkeeper",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4020000000000099",
+      "title": "[E] 葬魂",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:soulpyre",
+      "x": -0.625,
+      "y": 8.65,
+      "description": [
+        "「葬魂」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:soulpyre`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4021000000000099",
+          "type": "item",
+          "item": "simplyswords:soulpyre",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009A",
+      "title": "[E] 裂魂",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:soulrender",
+      "x": 0.625,
+      "y": 8.65,
+      "description": [
+        "「裂魂」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:soulrender`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009A",
+          "type": "item",
+          "item": "simplyswords:soulrender",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009B",
+      "title": "[E] 噬魂追猎",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Soulstalker）",
+      "icon": "simplyswords:soulstalker",
+      "x": 1.875,
+      "y": 8.65,
+      "description": [
+        "「噬魂追猎」（本条目游戏内暂无简中，英文原名：**Soulstalker**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:soulstalker`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009B",
+          "type": "item",
+          "item": "simplyswords:soulstalker",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009C",
+      "title": "[E] 窃魂",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:soulstealer",
+      "x": 3.125,
+      "y": 8.65,
+      "description": [
+        "「窃魂」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:soulstealer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009C",
+          "type": "item",
+          "item": "simplyswords:soulstealer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009D",
+      "title": "[E] 星芒",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:stars_edge",
+      "x": 4.375,
+      "y": 8.65,
+      "description": [
+        "「星芒」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:stars_edge`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009D",
+          "type": "item",
+          "item": "simplyswords:stars_edge",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009E",
+      "title": "[E] 风暴使者",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:stormbringer",
+      "x": 5.625,
+      "y": 8.65,
+      "description": [
+        "「风暴使者」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:stormbringer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009E",
+          "type": "item",
+          "item": "simplyswords:stormbringer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "402000000000009F",
+      "title": "[E] 风暴之刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:storms_edge",
+      "x": 6.875,
+      "y": 8.65,
+      "description": [
+        "「风暴之刃」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:storms_edge`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "402100000000009F",
+          "type": "item",
+          "item": "simplyswords:storms_edge",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A0",
+      "title": "[E] 风暴之鳞",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Stormscale）",
+      "icon": "simplyswords:stormscale",
+      "x": 8.125,
+      "y": 8.65,
+      "description": [
+        "「风暴之鳞」（本条目游戏内暂无简中，英文原名：**Stormscale**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:stormscale`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A0",
+          "type": "item",
+          "item": "simplyswords:stormscale",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A1",
+      "title": "[E] 日炎",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:sunfire",
+      "x": -8.125,
+      "y": 9.9,
+      "description": [
+        "「日炎」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:sunfire`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A1",
+          "type": "item",
+          "item": "simplyswords:sunfire",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A2",
+      "title": "[E] 魔化遗剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:tainted_relic",
+      "x": -6.875,
+      "y": 9.9,
+      "description": [
+        "「魔化遗剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:tainted_relic`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A2",
+          "type": "item",
+          "item": "simplyswords:tainted_relic",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A3",
+      "title": "[E] 烈风",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:tempest",
+      "x": -5.625,
+      "y": 9.9,
+      "description": [
+        "「烈风」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:tempest`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A3",
+          "type": "item",
+          "item": "simplyswords:tempest",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A4",
+      "title": "[E] 吞噬者",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 The Devourer）",
+      "icon": "simplyswords:the_devourer",
+      "x": -4.375,
+      "y": 9.9,
+      "description": [
+        "「吞噬者」（本条目游戏内暂无简中，英文原名：**The Devourer**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:the_devourer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A4",
+          "type": "item",
+          "item": "simplyswords:the_devourer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A5",
+      "title": "[E] 纵雷",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:thunderbrand",
+      "x": -3.125,
+      "y": 9.9,
+      "description": [
+        "「纵雷」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:thunderbrand`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A5",
+          "type": "item",
+          "item": "simplyswords:thunderbrand",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A6",
+      "title": "[E] 瘟疫长剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:toxic_longsword",
+      "x": -1.875,
+      "y": 9.9,
+      "description": [
+        "「瘟疫长剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:toxic_longsword`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A6",
+          "type": "item",
+          "item": "simplyswords:toxic_longsword",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A7",
+      "title": "[E] 扭曲波刃剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:twisted_blade",
+      "x": -0.625,
+      "y": 9.9,
+      "description": [
+        "「扭曲波刃剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:twisted_blade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A7",
+          "type": "item",
+          "item": "simplyswords:twisted_blade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A8",
+      "title": "[E] 苏醒的巫妖巨剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:waking_lichblade",
+      "x": 0.625,
+      "y": 9.9,
+      "description": [
+        "「苏醒的巫妖巨剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:waking_lichblade`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A8",
+          "type": "item",
+          "item": "simplyswords:waking_lichblade",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000A9",
+      "title": "[E] 守望阔剑",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:watcher_claymore",
+      "x": 1.875,
+      "y": 9.9,
+      "description": [
+        "「守望阔剑」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:watcher_claymore`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000A9",
+          "type": "item",
+          "item": "simplyswords:watcher_claymore",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AA",
+      "title": "[E] 守望战刃",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:watching_warglaive",
+      "x": 3.125,
+      "y": 9.9,
+      "description": [
+        "「守望战刃」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:watching_warglaive`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AA",
+          "type": "item",
+          "item": "simplyswords:watching_warglaive",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AB",
+      "title": "[E] 织蜡",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:waxweaver",
+      "x": 4.375,
+      "y": 9.9,
+      "description": [
+        "「织蜡」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:waxweaver`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AB",
+          "type": "item",
+          "item": "simplyswords:waxweaver",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AC",
+      "title": "[E] 风之低语",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:whisperwind",
+      "x": 5.625,
+      "y": 9.9,
+      "description": [
+        "「风之低语」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:whisperwind`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AC",
+          "type": "item",
+          "item": "simplyswords:whisperwind",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AD",
+      "title": "[E] 穿芯",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品",
+      "icon": "simplyswords:wickpiercer",
+      "x": 6.875,
+      "y": 9.9,
+      "description": [
+        "「穿芯」属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:wickpiercer`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AD",
+          "type": "item",
+          "item": "simplyswords:wickpiercer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AE",
+      "title": "[E] 怨灵之牙",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Wraithfang）",
+      "icon": "simplyswords:wraithfang",
+      "x": 8.125,
+      "y": 9.9,
+      "description": [
+        "「怨灵之牙」（本条目游戏内暂无简中，英文原名：**Wraithfang**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:wraithfang`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AE",
+          "type": "item",
+          "item": "simplyswords:wraithfang",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "40200000000000AF",
+      "title": "[E] 怨灵巨颚",
+      "subtitle": "Simply Swords 独特神兵 · 地牢宝箱与 Boss 战利品（JEI 搜 Wraithmaw）",
+      "icon": "simplyswords:wraithmaw",
+      "x": 0.0,
+      "y": 11.15,
+      "description": [
+        "「怨灵巨颚」（本条目游戏内暂无简中，英文原名：**Wraithmaw**，在 JEI 中请搜索英文原名查看详情）属于「Simply Swords」57 件独特神兵（Uniques）之一，自带独特被动或主动战斗特效。",
+        "获取途径：探索主世界各类改造地牢、村庄铁匠铺、下界堡垒、末地城及异界遗迹宝箱，或击败强敌 Boss 概率掉落（Lootr 独立宝箱让每位伙伴都有机会开出神兵）。",
+        "物品注册 ID：`simplyswords:wraithmaw`（背包持有即点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "40210000000000AF",
+          "type": "item",
+          "item": "simplyswords:wraithmaw",
+          "consume_items": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "wintertown_quest_art"
+  ],
+  "images": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 53.0,
+      "height": 29.8125,
+      "rotation": 0.0,
+      "image": "wintertown:textures/quests/bg/bg_c02_armory.png",
+      "alpha": 125,
+      "order": -10
+    }
+  ]
+}

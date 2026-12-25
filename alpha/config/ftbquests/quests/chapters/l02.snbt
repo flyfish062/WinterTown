@@ -2,11 +2,11 @@
   "id": "2020000000000000",
   "filename": "l02",
   "group": "7000000000000002",
-  "title": "L02 机械动力 · 模块化上手指南",
+  "title": "L02 机械动力 · 工业拓展与货币商店",
   "icon": "create:water_wheel",
   "order_index": 2,
   "subtitle": [
-    "悬停部件按住 W 看思索，先学动力源与四大单机模块，再像搭积木一样自由拼产线。"
+    "悬停按 W 看思索，先学动力源与单机模块，再解锁 Numismatics 货币商店与 Create 6.0.8 全套拓展。"
   ],
   "quests": [
     {
@@ -294,6 +294,127 @@
           "title": "我已看懂拼装思路，准备动手搭产线"
         }
       ]
+    },
+    {
+      "id": "2020000000000E01",
+      "title": "14 · 货币经济① · 银行终端与硬币",
+      "subtitle": "认识 Create: Numismatics 六档齿轮硬币、银行终端与个人账户",
+      "icon": "numismatics:bank_terminal",
+      "x": 6.25,
+      "y": -4.0,
+      "description": [
+        "冬日小镇 v0.4.0 采用「Create: Numismatics」作为全服唯一货币经济体系！硬币按面值从低到高分为六档：铜齿轮（1¤）→ 锌齿轮（8¤）→ 铁齿轮（16¤）→ 黄铜齿轮（64¤）→ 金齿轮（512¤）→ 下界合金齿轮（4096¤）。",
+        "在小镇中心或工坊摆一台「银行终端」，右键即可开通自己的专属银行账户，把硬币安全存进账户或自由兑换零钱，还能绑定各色「银行卡」与「身份卡」随身刷卡付款。",
+        "3～5 人错峰联机时，用银行卡和硬币互通矿石、热餐与建材，既不用守着对方在线，又能把每份劳动都换成实打实的收益！"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000000E02",
+          "type": "item",
+          "item": "numismatics:bank_terminal",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2020000000000F01",
+      "title": "15 · 货币经济② · 售货机、烈焰银行家与交易台",
+      "subtitle": "搭建全自动无人商店，并用 Trading Floor 接入村民自动交易",
+      "icon": "numismatics:vendor",
+      "x": 6.25,
+      "y": -2.0,
+      "description": [
+        "想在镇口开一家 24 小时无人便利店？合成一台「售货机」（numismatics:vendor），潜行右键配置要出售/收购的物品、单价与收款模式，塞满库存后朋友路过直接右键刷卡或投币就能成交！",
+        "想和伙伴共建公用金库或商店联名账户，只需用「银行指南」右键一只「烈焰人燃烧室」即可转变为「烈焰人银行家」，再将银行卡放进槽位绑定共享账户，并可信任多位队友。",
+        "此外，包内还实装了「Create: Trading Floor」的「交易置物台」（trading_floor:trading_depot）：配合传送带、安山/黄铜收银机与村民，还能把自动化交易生产线直接融入小镇商业街！"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000000F02",
+          "type": "item",
+          "item": "numismatics:vendor",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2020000000001001",
+      "title": "16 · 食品工厂 · 切割器与中央厨房",
+      "subtitle": "用 Slice & Dice 与 Central Kitchen 打造全自动农夫乐事产线",
+      "icon": "sliceanddice:slicer",
+      "x": 6.25,
+      "y": 0.0,
+      "description": [
+        "机械动力与 L01 农夫乐事现已深度打通！本包实装了 Create 6.0.8 适配版「Slice & Dice」与「Create: Central Kitchen」：",
+        "· 「切割器」（sliceanddice:slicer）：上方装入农夫乐事菜刀或斧头，下方配置物台或传送带，通入应力即可自动完成砧板切配与去皮；配套的「洒水器」接入液体肥料还能大幅加速农田生长！",
+        "· 「烹饪指南」（create_central_kitchen:cooking_guide）：给烈焰人燃烧室装上烹饪指南后，即可直接按配方自动炖煮农夫乐事厨锅料理，还能把番茄酱等酱汁接进流体管道，配合动力臂做出流水线汉堡与馅饼！"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000001002",
+          "type": "item",
+          "item": "sliceanddice:slicer",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2020000000001101",
+      "title": "17 · 进阶工业 · 附魔工业与柴油发电",
+      "subtitle": "自动化经验附魔（Enchantment Industry）与高出力柴油引擎（Diesel Generators）",
+      "icon": "createdieselgenerators:diesel_engine",
+      "x": 6.25,
+      "y": 2.0,
+      "description": [
+        "后期工坊进入大工业时代，两款硬核 Create 6.0.8 拓展将帮你解决附魔与大功率动力瓶颈：",
+        "· 「Create: Enchantment Industry」：用「经验舱口」存取液态经验，在「烈焰人附魔室」「烈焰人锻造室」与「打印机」中实现自动化附魔、复制附魔书甚至打造超越原版上限的附魔（先合一本「烈焰人附魔实用手册」查阅细节）。",
+        "· 「Create: Diesel Generators」：农作物经「大型发酵储罐」与「工作盆盖板」可酿出生物柴油，也可搭建「分馏塔控制器」精炼原油，通入「柴油引擎」或「模块柴油引擎」爆发惊人应力（SU），轻松驱动整座工业园！"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000001102",
+          "type": "item",
+          "item": "createdieselgenerators:diesel_engine",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2020000000001201",
+      "title": "18 · 传动连接与工业美学拓展",
+      "subtitle": "Connected 动力电池与触媒、Copycats+ 伪装块、Interiors 与 Create Deco",
+      "icon": "copycats:copycat_block",
+      "x": 6.25,
+      "y": 4.0,
+      "description": [
+        "最后四款 Create 6.0.8 拓展专为强迫症布线与工厂颜值而生：",
+        "· 「Create: Connected」：提供「动力电池」（蓄能防过载）、链式齿轮箱、反向离合器、「纵向物品保险库」以及各种整洁的「鼓风机触媒」（再也不用满地摆水池岩浆啦）。",
+        "· 「Create: Copycats+」：提供「伪装方块」「伪装楼梯」「伪装半砖/斜坡/栅栏」等全形态框架，右键贴上任意建筑方块就能继承它的材质，盖弧顶和屋檐绝佳！",
+        "· 「Create: Interiors」与「Create Deco」：前者带来精致车厢座椅与地板（JEI 搜 @interiors），后者提供工业猫道（英文原名 Andesite Catwalk，Create Deco 未附简中，JEI 搜 @createdeco）、铁艺栏杆与砖石，让你的车站与厂房宛如艺术品。"
+      ],
+      "tasks": [
+        {
+          "id": "2020000000001202",
+          "type": "item",
+          "item": "copycats:copycat_block",
+          "consume_items": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "wintertown_quest_art"
+  ],
+  "images": [
+    {
+      "x": 1.25,
+      "y": 0.0,
+      "width": 27.0,
+      "height": 15.1875,
+      "rotation": 0.0,
+      "image": "wintertown:textures/quests/bg/bg_l02_market.png",
+      "alpha": 125,
+      "order": -10
     }
   ]
 }

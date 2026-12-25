@@ -1,0 +1,2816 @@
+{
+  "id": "4010000000000000",
+  "filename": "c01",
+  "group": "7000000000000003",
+  "title": "C01 万物奇珍 · 饰品全收集",
+  "icon": "artifacts:crystal_heart",
+  "order_index": 1,
+  "subtitle": [
+    "按模组与来源整齐排布全包 132 件实装可获取饰品，放进背包即点亮且绝不消耗。"
+  ],
+  "quests": [
+    {
+      "id": "4010000000000001",
+      "title": "万物奇珍 · 饰品全收集总览",
+      "subtitle": "自动对照实装图鉴收录 132 件可获取饰品，按来源分五区排布",
+      "icon": "relics:magic_mirror",
+      "shape": "hexagon",
+      "size": 1.5,
+      "x": 0.0,
+      "y": -9.9,
+      "description": [
+        "欢迎来到「C01 万物奇珍 · 饰品全收集」！本页全部条目由脚本直接读取本包实装图鉴（catalog.json）自动生成，严格排除刷怪蛋、内部贴图与不可佩戴物品，共计收录 **132 件**实装可获取饰品。",
+        "【五大分区自上而下排布】",
+        "· A 区（41 件）：奇异饰品（Artifacts，已全面联动 Relics 升级）；",
+        "· B 区（27 件）：上古遗物（Relics，主背包按住 Shift 研究升级）；",
+        "· C 区（21 件）：生活向饰品（Majrusz's Accessories，种田挖矿钓鱼可得）；",
+        "· D 区（32 件）：天境秘宝（The Aether，按 I 键天境饰品栏佩戴）；",
+        "· E 区（11 件）：异界奇珍（永恒星光 6 件 + 暮色保命/保物符咒 5 件）。",
+        "全部条目均为「放进背包即点亮、绝不消耗、不挑随机词条品质」，放心把搜刮到的战利品拿在手里打卡吧！"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000001",
+          "type": "checkmark",
+          "title": "开启冬日小镇饰品全收集之旅"
+        }
+      ]
+    },
+    {
+      "id": "4010000000000002",
+      "title": "[A] 钓鱼佬帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:anglers_hat",
+      "x": -6.875,
+      "y": -7.9,
+      "description": [
+        "「钓鱼佬帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:anglers_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000002",
+          "type": "item",
+          "item": "artifacts:anglers_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000003",
+      "title": "[A] 解毒容器",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:antidote_vessel",
+      "x": -5.625,
+      "y": -7.9,
+      "description": [
+        "「解毒容器」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:antidote_vessel`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000003",
+          "type": "item",
+          "item": "artifacts:antidote_vessel",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000004",
+      "title": "[A] 水上漂鞋",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:aqua_dashers",
+      "x": -4.375,
+      "y": -7.9,
+      "description": [
+        "「水上漂鞋」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:aqua_dashers`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000004",
+          "type": "item",
+          "item": "artifacts:aqua_dashers",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000005",
+      "title": "[A] 跃兔鞋",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:bunny_hoppers",
+      "x": -3.125,
+      "y": -7.9,
+      "description": [
+        "「跃兔鞋」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:bunny_hoppers`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000005",
+          "type": "item",
+          "item": "artifacts:bunny_hoppers",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000006",
+      "title": "[A] 下沉护符",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:charm_of_sinking",
+      "x": -1.875,
+      "y": -7.9,
+      "description": [
+        "「下沉护符」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:charm_of_sinking`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000006",
+          "type": "item",
+          "item": "artifacts:charm_of_sinking",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000007",
+      "title": "[A] 紫颂图腾",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:chorus_totem",
+      "x": -0.625,
+      "y": -7.9,
+      "description": [
+        "「紫颂图腾」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:chorus_totem`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000007",
+          "type": "item",
+          "item": "artifacts:chorus_totem",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000008",
+      "title": "[A] 云朵瓶",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:cloud_in_a_bottle",
+      "x": 0.625,
+      "y": -7.9,
+      "description": [
+        "「云朵瓶」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:cloud_in_a_bottle`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000008",
+          "type": "item",
+          "item": "artifacts:cloud_in_a_bottle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000009",
+      "title": "[A] 牛仔帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:cowboy_hat",
+      "x": 1.875,
+      "y": -7.9,
+      "description": [
+        "「牛仔帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:cowboy_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000009",
+          "type": "item",
+          "item": "artifacts:cowboy_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000A",
+      "title": "[A] 十字项链",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:cross_necklace",
+      "x": 3.125,
+      "y": -7.9,
+      "description": [
+        "「十字项链」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:cross_necklace`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000A",
+          "type": "item",
+          "item": "artifacts:cross_necklace",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000B",
+      "title": "[A] 生命水晶",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:crystal_heart",
+      "x": 4.375,
+      "y": -7.9,
+      "description": [
+        "「生命水晶」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:crystal_heart`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000B",
+          "type": "item",
+          "item": "artifacts:crystal_heart",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000C",
+      "title": "[A] 掘地之爪",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:digging_claws",
+      "x": 5.625,
+      "y": -7.9,
+      "description": [
+        "「掘地之爪」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:digging_claws`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000C",
+          "type": "item",
+          "item": "artifacts:digging_claws",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000D",
+      "title": "[A] 狂野之爪",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:feral_claws",
+      "x": 6.875,
+      "y": -7.9,
+      "description": [
+        "「狂野之爪」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:feral_claws`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000D",
+          "type": "item",
+          "item": "artifacts:feral_claws",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000E",
+      "title": "[A] 烈火手套",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:fire_gauntlet",
+      "x": -6.875,
+      "y": -6.65,
+      "description": [
+        "「烈火手套」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:fire_gauntlet`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000E",
+          "type": "item",
+          "item": "artifacts:fire_gauntlet",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000000F",
+      "title": "[A] 烈焰吊坠",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:flame_pendant",
+      "x": -5.625,
+      "y": -6.65,
+      "description": [
+        "「烈焰吊坠」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:flame_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000000F",
+          "type": "item",
+          "item": "artifacts:flame_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000010",
+      "title": "[A] 脚蹼",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:flippers",
+      "x": -4.375,
+      "y": -6.65,
+      "description": [
+        "「脚蹼」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:flippers`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000010",
+          "type": "item",
+          "item": "artifacts:flippers",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000011",
+      "title": "[A] 金钩手",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:golden_hook",
+      "x": -3.125,
+      "y": -6.65,
+      "description": [
+        "「金钩手」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:golden_hook`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000011",
+          "type": "item",
+          "item": "artifacts:golden_hook",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000012",
+      "title": "[A] 氦气火烈鸟",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:helium_flamingo",
+      "x": -1.875,
+      "y": -6.65,
+      "description": [
+        "「氦气火烈鸟」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:helium_flamingo`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000012",
+          "type": "item",
+          "item": "artifacts:helium_flamingo",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000013",
+      "title": "[A] 猫咪拖鞋",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:kitty_slippers",
+      "x": -0.625,
+      "y": -6.65,
+      "description": [
+        "「猫咪拖鞋」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:kitty_slippers`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000013",
+          "type": "item",
+          "item": "artifacts:kitty_slippers",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000014",
+      "title": "[A] 幸运围巾",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:lucky_scarf",
+      "x": 0.625,
+      "y": -6.65,
+      "description": [
+        "「幸运围巾」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:lucky_scarf`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000014",
+          "type": "item",
+          "item": "artifacts:lucky_scarf",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000015",
+      "title": "[A] 夜视仪",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:night_vision_goggles",
+      "x": 1.875,
+      "y": -6.65,
+      "description": [
+        "「夜视仪」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:night_vision_goggles`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000015",
+          "type": "item",
+          "item": "artifacts:night_vision_goggles",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000016",
+      "title": "[A] 新型饮水帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:novelty_drinking_hat",
+      "x": 3.125,
+      "y": -6.65,
+      "description": [
+        "「新型饮水帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:novelty_drinking_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000016",
+          "type": "item",
+          "item": "artifacts:novelty_drinking_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000017",
+      "title": "[A] 黑曜石头颅",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:obsidian_skull",
+      "x": 4.375,
+      "y": -6.65,
+      "description": [
+        "「黑曜石头颅」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:obsidian_skull`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000017",
+          "type": "item",
+          "item": "artifacts:obsidian_skull",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000018",
+      "title": "[A] 洋葱指环",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:onion_ring",
+      "x": 5.625,
+      "y": -6.65,
+      "description": [
+        "「洋葱指环」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:onion_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000018",
+          "type": "item",
+          "item": "artifacts:onion_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000019",
+      "title": "[A] 恐惧项链",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:panic_necklace",
+      "x": 6.875,
+      "y": -6.65,
+      "description": [
+        "「恐惧项链」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:panic_necklace`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000019",
+          "type": "item",
+          "item": "artifacts:panic_necklace",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001A",
+      "title": "[A] 冶矿手套",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:pickaxe_heater",
+      "x": -6.875,
+      "y": -5.4,
+      "description": [
+        "「冶矿手套」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:pickaxe_heater`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001A",
+          "type": "item",
+          "item": "artifacts:pickaxe_heater",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001B",
+      "title": "[A] 塑料饮水帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:plastic_drinking_hat",
+      "x": -5.625,
+      "y": -5.4,
+      "description": [
+        "「塑料饮水帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:plastic_drinking_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001B",
+          "type": "item",
+          "item": "artifacts:plastic_drinking_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001C",
+      "title": "[A] 袖珍活塞",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:pocket_piston",
+      "x": -4.375,
+      "y": -5.4,
+      "description": [
+        "「袖珍活塞」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:pocket_piston`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001C",
+          "type": "item",
+          "item": "artifacts:pocket_piston",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001D",
+      "title": "[A] 强力手套",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:power_glove",
+      "x": -3.125,
+      "y": -5.4,
+      "description": [
+        "「强力手套」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:power_glove`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001D",
+          "type": "item",
+          "item": "artifacts:power_glove",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001E",
+      "title": "[A] 生长之靴",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:rooted_boots",
+      "x": -1.875,
+      "y": -5.4,
+      "description": [
+        "「生长之靴」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:rooted_boots`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001E",
+          "type": "item",
+          "item": "artifacts:rooted_boots",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000001F",
+      "title": "[A] 跑鞋",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:running_shoes",
+      "x": -0.625,
+      "y": -5.4,
+      "description": [
+        "「跑鞋」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:running_shoes`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000001F",
+          "type": "item",
+          "item": "artifacts:running_shoes",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000020",
+      "title": "[A] 隐身围巾",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:scarf_of_invisibility",
+      "x": 0.625,
+      "y": -5.4,
+      "description": [
+        "「隐身围巾」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:scarf_of_invisibility`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000020",
+          "type": "item",
+          "item": "artifacts:scarf_of_invisibility",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000021",
+      "title": "[A] 雷击吊坠",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:shock_pendant",
+      "x": 1.875,
+      "y": -5.4,
+      "description": [
+        "「雷击吊坠」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:shock_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000021",
+          "type": "item",
+          "item": "artifacts:shock_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000022",
+      "title": "[A] 通气管",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:snorkel",
+      "x": 3.125,
+      "y": -5.4,
+      "description": [
+        "「通气管」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:snorkel`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000022",
+          "type": "item",
+          "item": "artifacts:snorkel",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000023",
+      "title": "[A] 雪地鞋",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:snowshoes",
+      "x": 4.375,
+      "y": -5.4,
+      "description": [
+        "「雪地鞋」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:snowshoes`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000023",
+          "type": "item",
+          "item": "artifacts:snowshoes",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000024",
+      "title": "[A] 牢固鞋钉",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:steadfast_spikes",
+      "x": 5.625,
+      "y": -5.4,
+      "description": [
+        "「牢固鞋钉」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:steadfast_spikes`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000024",
+          "type": "item",
+          "item": "artifacts:steadfast_spikes",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000025",
+      "title": "[A] 迷信之帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:superstitious_hat",
+      "x": 6.875,
+      "y": -5.4,
+      "description": [
+        "「迷信之帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:superstitious_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000025",
+          "type": "item",
+          "item": "artifacts:superstitious_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000026",
+      "title": "[A] 荆棘吊坠",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:thorn_pendant",
+      "x": -2.5,
+      "y": -4.15,
+      "description": [
+        "「荆棘吊坠」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:thorn_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000026",
+          "type": "item",
+          "item": "artifacts:thorn_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000027",
+      "title": "[A] 强力磁铁",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:universal_attractor",
+      "x": -1.25,
+      "y": -4.15,
+      "description": [
+        "「强力磁铁」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:universal_attractor`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000027",
+          "type": "item",
+          "item": "artifacts:universal_attractor",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000028",
+      "title": "[A] 吸血手套",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:vampiric_glove",
+      "x": 0.0,
+      "y": -4.15,
+      "description": [
+        "「吸血手套」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:vampiric_glove`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000028",
+          "type": "item",
+          "item": "artifacts:vampiric_glove",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000029",
+      "title": "[A] 村民草帽",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:villager_hat",
+      "x": 1.25,
+      "y": -4.15,
+      "description": [
+        "「村民草帽」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:villager_hat`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000029",
+          "type": "item",
+          "item": "artifacts:villager_hat",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002A",
+      "title": "[A] 整蛊坐垫",
+      "subtitle": "奇异饰品 · 营地宝箱与宝箱怪掉落（支持 Relics 升级）",
+      "icon": "artifacts:whoopee_cushion",
+      "x": 2.5,
+      "y": -4.15,
+      "description": [
+        "「整蛊坐垫」属于「奇异饰品（Artifacts）」系列，可通过探索地下营地、遗迹宝箱或击败伪装宝箱怪获取（Lootr 机制保障多人独立掉落）。",
+        "佩戴方式：按 G 打开 Curios 饰品栏装入对应槽位；受益于包内「Reliquified Artifacts」，放进主背包悬停按住 Shift 还能直接打开遗物界面升级技能！",
+        "物品注册 ID：`artifacts:whoopee_cushion`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002A",
+          "type": "item",
+          "item": "artifacts:whoopee_cushion",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002B",
+      "title": "[B] 两栖靴",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:amphibian_boot",
+      "x": -6.875,
+      "y": -2.2,
+      "description": [
+        "「两栖靴」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:amphibian_boot`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002B",
+          "type": "item",
+          "item": "relics:amphibian_boot",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002C",
+      "title": "[B] 深海靴",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:aqua_walker",
+      "x": -5.625,
+      "y": -2.2,
+      "description": [
+        "「深海靴」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:aqua_walker`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002C",
+          "type": "item",
+          "item": "relics:aqua_walker",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002D",
+      "title": "[B] 箭袋",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:arrow_quiver",
+      "x": -4.375,
+      "y": -2.2,
+      "description": [
+        "「箭袋」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:arrow_quiver`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002D",
+          "type": "item",
+          "item": "relics:arrow_quiver",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002E",
+      "title": "[B] 堡垒戒指",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:bastion_ring",
+      "x": -3.125,
+      "y": -2.2,
+      "description": [
+        "「堡垒戒指」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:bastion_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002E",
+          "type": "item",
+          "item": "relics:bastion_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000002F",
+      "title": "[B] 烈焰瓶",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:blazing_flask",
+      "x": -1.875,
+      "y": -2.2,
+      "description": [
+        "「烈焰瓶」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:blazing_flask`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000002F",
+          "type": "item",
+          "item": "relics:blazing_flask",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000030",
+      "title": "[B] 控颂器",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:chorus_inhibitor",
+      "x": -0.625,
+      "y": -2.2,
+      "description": [
+        "「控颂器」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:chorus_inhibitor`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000030",
+          "type": "item",
+          "item": "relics:chorus_inhibitor",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000031",
+      "title": "[B] 溺尸腰带",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:drowned_belt",
+      "x": 0.625,
+      "y": -2.2,
+      "description": [
+        "「溺尸腰带」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:drowned_belt`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000031",
+          "type": "item",
+          "item": "relics:drowned_belt",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000032",
+      "title": "[B] 助推器",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:elytra_booster",
+      "x": 1.875,
+      "y": -2.2,
+      "description": [
+        "「助推器」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:elytra_booster`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000032",
+          "type": "item",
+          "item": "relics:elytra_booster",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000033",
+      "title": "[B] 末影之手",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:enders_hand",
+      "x": 3.125,
+      "y": -2.2,
+      "description": [
+        "「末影之手」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:enders_hand`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000033",
+          "type": "item",
+          "item": "relics:enders_hand",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000034",
+      "title": "[B] 神圣吊坠",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:holy_locket",
+      "x": 4.375,
+      "y": -2.2,
+      "description": [
+        "「神圣吊坠」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:holy_locket`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000034",
+          "type": "item",
+          "item": "relics:holy_locket",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000035",
+      "title": "[B] 马笛",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:horse_flute",
+      "x": 5.625,
+      "y": -2.2,
+      "description": [
+        "「马笛」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:horse_flute`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000035",
+          "type": "item",
+          "item": "relics:horse_flute",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000036",
+      "title": "[B] 猎人腰带",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:hunter_belt",
+      "x": 6.875,
+      "y": -2.2,
+      "description": [
+        "「猎人腰带」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:hunter_belt`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000036",
+          "type": "item",
+          "item": "relics:hunter_belt",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000037",
+      "title": "[B] 破冰靴",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:ice_breaker",
+      "x": -6.875,
+      "y": -0.95,
+      "description": [
+        "「破冰靴」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:ice_breaker`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000037",
+          "type": "item",
+          "item": "relics:ice_breaker",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000038",
+      "title": "[B] 溜冰鞋",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:ice_skates",
+      "x": -5.625,
+      "y": -0.95,
+      "description": [
+        "「溜冰鞋」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:ice_skates`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000038",
+          "type": "item",
+          "item": "relics:ice_skates",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000039",
+      "title": "[B] 无限火腿",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:infinity_ham",
+      "x": -4.375,
+      "y": -0.95,
+      "description": [
+        "「无限火腿」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:infinity_ham`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000039",
+          "type": "item",
+          "item": "relics:infinity_ham",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003A",
+      "title": "[B] 水母项链",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:jellyfish_necklace",
+      "x": -3.125,
+      "y": -0.95,
+      "description": [
+        "「水母项链」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:jellyfish_necklace`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003A",
+          "type": "item",
+          "item": "relics:jellyfish_necklace",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003B",
+      "title": "[B] 皮革腰带",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:leather_belt",
+      "x": -1.875,
+      "y": -0.95,
+      "description": [
+        "「皮革腰带」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:leather_belt`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003B",
+          "type": "item",
+          "item": "relics:leather_belt",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003C",
+      "title": "[B] 魔镜",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:magic_mirror",
+      "x": -0.625,
+      "y": -0.95,
+      "description": [
+        "「魔镜」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:magic_mirror`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003C",
+          "type": "item",
+          "item": "relics:magic_mirror",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003D",
+      "title": "[B] 岩浆靴",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:magma_walker",
+      "x": 0.625,
+      "y": -0.95,
+      "description": [
+        "「岩浆靴」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:magma_walker`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003D",
+          "type": "item",
+          "item": "relics:magma_walker",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003E",
+      "title": "[B] 午夜斗篷",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:midnight_robe",
+      "x": 1.875,
+      "y": -0.95,
+      "description": [
+        "「午夜斗篷」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:midnight_robe`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003E",
+          "type": "item",
+          "item": "relics:midnight_robe",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000003F",
+      "title": "[B] 狂怒手套",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:rage_glove",
+      "x": 3.125,
+      "y": -0.95,
+      "description": [
+        "「狂怒手套」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:rage_glove`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000003F",
+          "type": "item",
+          "item": "relics:rage_glove",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000040",
+      "title": "[B] 弹反项链",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:reflection_necklace",
+      "x": 4.375,
+      "y": -0.95,
+      "description": [
+        "「弹反项链」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:reflection_necklace`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000040",
+          "type": "item",
+          "item": "relics:reflection_necklace",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000041",
+      "title": "[B] 轮滑靴",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:roller_skates",
+      "x": 5.625,
+      "y": -0.95,
+      "description": [
+        "「轮滑靴」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:roller_skates`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000041",
+          "type": "item",
+          "item": "relics:roller_skates",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000042",
+      "title": "[B] 空间传送器",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:space_dissector",
+      "x": 6.875,
+      "y": -0.95,
+      "description": [
+        "「空间传送器」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:space_dissector`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000042",
+          "type": "item",
+          "item": "relics:space_dissector",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000043",
+      "title": "[B] 空间符文",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:spatial_sign",
+      "x": -1.25,
+      "y": 0.3,
+      "description": [
+        "「空间符文」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:spatial_sign`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000043",
+          "type": "item",
+          "item": "relics:spatial_sign",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000044",
+      "title": "[B] 孢子囊",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:spore_sack",
+      "x": 0.0,
+      "y": 0.3,
+      "description": [
+        "「孢子囊」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:spore_sack`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000044",
+          "type": "item",
+          "item": "relics:spore_sack",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000045",
+      "title": "[B] 羊毛手套",
+      "subtitle": "上古遗物 · 各维度宝箱开出，背包按住 Shift 研究升级",
+      "icon": "relics:wool_mitten",
+      "x": 1.25,
+      "y": 0.3,
+      "description": [
+        "「羊毛手套」是「Relics」实装上古遗物，分布于主世界地牢、村庄、下界堡垒、海底遗迹或末地城等宝箱战利品池中。",
+        "佩戴与升级：按 G 装入 Curios 对应槽位（部分主动遗物放快捷栏使用），放进主背包悬停按住 Shift 即可打开研究界面，用日常触发积攒的遗物经验升级与重铸品质。",
+        "物品注册 ID：`relics:wool_mitten`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000045",
+          "type": "item",
+          "item": "relics:wool_mitten",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000046",
+      "title": "[C] 冒险者套件",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:adventurer_kit",
+      "x": -6.875,
+      "y": 2.25,
+      "description": [
+        "「冒险者套件」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:adventurer_kit`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000046",
+          "type": "item",
+          "item": "majruszsaccessories:adventurer_kit",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000047",
+      "title": "[C] 冒险者符文",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:adventurer_rune",
+      "x": -5.625,
+      "y": 2.25,
+      "description": [
+        "「冒险者符文」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:adventurer_rune`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000047",
+          "type": "item",
+          "item": "majruszsaccessories:adventurer_rune",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000048",
+      "title": "[C] 远古甲虫",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:ancient_scarab",
+      "x": -4.375,
+      "y": 2.25,
+      "description": [
+        "「远古甲虫」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:ancient_scarab`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000048",
+          "type": "item",
+          "item": "majruszsaccessories:ancient_scarab",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000049",
+      "title": "[C] 垂钓者符文",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:angler_rune",
+      "x": -3.125,
+      "y": 2.25,
+      "description": [
+        "「垂钓者符文」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:angler_rune`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000049",
+          "type": "item",
+          "item": "majruszsaccessories:angler_rune",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004A",
+      "title": "[C] 垂钓者勋章",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:angler_trophy",
+      "x": -1.875,
+      "y": 2.25,
+      "description": [
+        "「垂钓者勋章」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:angler_trophy`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004A",
+          "type": "item",
+          "item": "majruszsaccessories:angler_trophy",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004B",
+      "title": "[C] 驯化之证",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:certificate_of_taming",
+      "x": -0.625,
+      "y": 2.25,
+      "description": [
+        "「驯化之证」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:certificate_of_taming`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004B",
+          "type": "item",
+          "item": "majruszsaccessories:certificate_of_taming",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004C",
+      "title": "[C] 折扣券",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:discount_voucher",
+      "x": 0.625,
+      "y": 2.25,
+      "description": [
+        "「折扣券」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:discount_voucher`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004C",
+          "type": "item",
+          "item": "majruszsaccessories:discount_voucher",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004D",
+      "title": "[C] 捕梦网",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:dream_catcher",
+      "x": 1.875,
+      "y": 2.25,
+      "description": [
+        "「捕梦网」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:dream_catcher`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004D",
+          "type": "item",
+          "item": "majruszsaccessories:dream_catcher",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004E",
+      "title": "[C] 皇家符文",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:household_rune",
+      "x": 3.125,
+      "y": 2.25,
+      "description": [
+        "「皇家符文」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:household_rune`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004E",
+          "type": "item",
+          "item": "majruszsaccessories:household_rune",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000004F",
+      "title": "[C] 繁育神像",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:idol_of_fertility",
+      "x": 4.375,
+      "y": 2.25,
+      "description": [
+        "「繁育神像」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:idol_of_fertility`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000004F",
+          "type": "item",
+          "item": "majruszsaccessories:idol_of_fertility",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000050",
+      "title": "[C] 幸运岩石",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:lucky_rock",
+      "x": 5.625,
+      "y": 2.25,
+      "description": [
+        "「幸运岩石」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:lucky_rock`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000050",
+          "type": "item",
+          "item": "majruszsaccessories:lucky_rock",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000051",
+      "title": "[C] 金属诱饵",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:metal_lure",
+      "x": 6.875,
+      "y": 2.25,
+      "description": [
+        "「金属诱饵」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:metal_lure`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000051",
+          "type": "item",
+          "item": "majruszsaccessories:metal_lure",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000052",
+      "title": "[C] 矿工指南",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:miner_guide",
+      "x": -5.0,
+      "y": 3.5,
+      "description": [
+        "「矿工指南」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:miner_guide`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000052",
+          "type": "item",
+          "item": "majruszsaccessories:miner_guide",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000053",
+      "title": "[C] 矿工符文",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:miner_rune",
+      "x": -3.75,
+      "y": 3.5,
+      "description": [
+        "「矿工符文」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:miner_rune`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000053",
+          "type": "item",
+          "item": "majruszsaccessories:miner_rune",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000054",
+      "title": "[C] 自然符文",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:nature_rune",
+      "x": -2.5,
+      "y": 3.5,
+      "description": [
+        "「自然符文」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:nature_rune`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000054",
+          "type": "item",
+          "item": "majruszsaccessories:nature_rune",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000055",
+      "title": "[C] 药水秘方",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:secret_ingredient",
+      "x": -1.25,
+      "y": 3.5,
+      "description": [
+        "「药水秘方」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:secret_ingredient`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000055",
+          "type": "item",
+          "item": "majruszsaccessories:secret_ingredient",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000056",
+      "title": "[C] 世界之魂",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:soul_of_minecraft",
+      "x": 0.0,
+      "y": 3.5,
+      "description": [
+        "「世界之魂」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:soul_of_minecraft`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000056",
+          "type": "item",
+          "item": "majruszsaccessories:soul_of_minecraft",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000057",
+      "title": "[C] 游泳者指南",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:swimmer_guide",
+      "x": 1.25,
+      "y": 3.5,
+      "description": [
+        "「游泳者指南」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:swimmer_guide`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000057",
+          "type": "item",
+          "item": "majruszsaccessories:swimmer_guide",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000058",
+      "title": "[C] 被驯化的马铃薯甲虫",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:tamed_potato_beetle",
+      "x": 2.5,
+      "y": 3.5,
+      "description": [
+        "「被驯化的马铃薯甲虫」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:tamed_potato_beetle`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000058",
+          "type": "item",
+          "item": "majruszsaccessories:tamed_potato_beetle",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000059",
+      "title": "[C] 工具残片",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:tool_scraps",
+      "x": 3.75,
+      "y": 3.5,
+      "description": [
+        "「工具残片」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:tool_scraps`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000059",
+          "type": "item",
+          "item": "majruszsaccessories:tool_scraps",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005A",
+      "title": "[C] 强力鱼线",
+      "subtitle": "生活向饰品 · 挖矿、垂钓、农耕、交易与探险日常掉落或合成",
+      "icon": "majruszsaccessories:unbreakable_fishing_line",
+      "x": 5.0,
+      "y": 3.5,
+      "description": [
+        "「强力鱼线」来自「Majrusz's Accessories」生活饰品库，可在下矿、钓鱼、收割农作物、驯养动物、村民交易或开箱探险时概率掉落（高阶符文与「世界之魂」需由基础饰品合成）。",
+        "佩戴方式：按 G 装入 Curios 槽位，非常适合在小镇日常劳作与外出远征时按场景切换佩戴。",
+        "物品注册 ID：`majruszsaccessories:unbreakable_fishing_line`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005A",
+          "type": "item",
+          "item": "majruszsaccessories:unbreakable_fishing_line",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005B",
+      "title": "[D] 迅捷披风",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:agility_cape",
+      "x": -6.875,
+      "y": 5.45,
+      "description": [
+        "「迅捷披风」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:agility_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005B",
+          "type": "item",
+          "item": "aether:agility_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005C",
+      "title": "[D] 天蓝披风",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:blue_cape",
+      "x": -5.625,
+      "y": 5.45,
+      "description": [
+        "「天蓝披风」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:blue_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005C",
+          "type": "item",
+          "item": "aether:blue_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005D",
+      "title": "[D] 锁链拳甲",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:chainmail_gloves",
+      "x": -4.375,
+      "y": 5.45,
+      "description": [
+        "「锁链拳甲」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:chainmail_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005D",
+          "type": "item",
+          "item": "aether:chainmail_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005E",
+      "title": "[D] 钻石护手",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:diamond_gloves",
+      "x": -3.125,
+      "y": 5.45,
+      "description": [
+        "「钻石护手」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:diamond_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005E",
+          "type": "item",
+          "item": "aether:diamond_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000005F",
+      "title": "[D] 金翎羽",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:golden_feather",
+      "x": -1.875,
+      "y": 5.45,
+      "description": [
+        "「金翎羽」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:golden_feather`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000005F",
+          "type": "item",
+          "item": "aether:golden_feather",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000060",
+      "title": "[D] 黄金护手",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:golden_gloves",
+      "x": -0.625,
+      "y": 5.45,
+      "description": [
+        "「黄金护手」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:golden_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000060",
+          "type": "item",
+          "item": "aether:golden_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000061",
+      "title": "[D] 黄金吊坠",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:golden_pendant",
+      "x": 0.625,
+      "y": 5.45,
+      "description": [
+        "「黄金吊坠」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:golden_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000061",
+          "type": "item",
+          "item": "aether:golden_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000062",
+      "title": "[D] 黄金戒指",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:golden_ring",
+      "x": 1.875,
+      "y": 5.45,
+      "description": [
+        "「黄金戒指」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:golden_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000062",
+          "type": "item",
+          "item": "aether:golden_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000063",
+      "title": "[D] 重力晶护手",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:gravitite_gloves",
+      "x": 3.125,
+      "y": 5.45,
+      "description": [
+        "「重力晶护手」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:gravitite_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000063",
+          "type": "item",
+          "item": "aether:gravitite_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000064",
+      "title": "[D] 寒冰吊坠",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:ice_pendant",
+      "x": 4.375,
+      "y": 5.45,
+      "description": [
+        "「寒冰吊坠」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:ice_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000064",
+          "type": "item",
+          "item": "aether:ice_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000065",
+      "title": "[D] 寒冰戒指",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:ice_ring",
+      "x": 5.625,
+      "y": 5.45,
+      "description": [
+        "「寒冰戒指」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:ice_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000065",
+          "type": "item",
+          "item": "aether:ice_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000066",
+      "title": "[D] 隐形斗篷",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:invisibility_cloak",
+      "x": 6.875,
+      "y": 5.45,
+      "description": [
+        "「隐形斗篷」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:invisibility_cloak`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000066",
+          "type": "item",
+          "item": "aether:invisibility_cloak",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000067",
+      "title": "[D] 坚铁气泡",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:iron_bubble",
+      "x": -6.875,
+      "y": 6.7,
+      "description": [
+        "「坚铁气泡」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:iron_bubble`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000067",
+          "type": "item",
+          "item": "aether:iron_bubble",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000068",
+      "title": "[D] 坚铁护手",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:iron_gloves",
+      "x": -5.625,
+      "y": 6.7,
+      "description": [
+        "「坚铁护手」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:iron_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000068",
+          "type": "item",
+          "item": "aether:iron_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000069",
+      "title": "[D] 坚铁吊坠",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:iron_pendant",
+      "x": -4.375,
+      "y": 6.7,
+      "description": [
+        "「坚铁吊坠」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:iron_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000069",
+          "type": "item",
+          "item": "aether:iron_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006A",
+      "title": "[D] 坚铁手镯",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:iron_ring",
+      "x": -3.125,
+      "y": 6.7,
+      "description": [
+        "「坚铁手镯」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:iron_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006A",
+          "type": "item",
+          "item": "aether:iron_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006B",
+      "title": "[D] 皮革手套",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:leather_gloves",
+      "x": -1.875,
+      "y": 6.7,
+      "description": [
+        "「皮革手套」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:leather_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006B",
+          "type": "item",
+          "item": "aether:leather_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006C",
+      "title": "[D] 海皇护手",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:neptune_gloves",
+      "x": -0.625,
+      "y": 6.7,
+      "description": [
+        "「海皇护手」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:neptune_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006C",
+          "type": "item",
+          "item": "aether:neptune_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006D",
+      "title": "[D] 下界合金护手",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:netherite_gloves",
+      "x": 0.625,
+      "y": 6.7,
+      "description": [
+        "「下界合金护手」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:netherite_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006D",
+          "type": "item",
+          "item": "aether:netherite_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006E",
+      "title": "[D] 黑曜石护手",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:obsidian_gloves",
+      "x": 1.875,
+      "y": 6.7,
+      "description": [
+        "「黑曜石护手」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:obsidian_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006E",
+          "type": "item",
+          "item": "aether:obsidian_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000006F",
+      "title": "[D] 凤凰护手",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:phoenix_gloves",
+      "x": 3.125,
+      "y": 6.7,
+      "description": [
+        "「凤凰护手」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:phoenix_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000006F",
+          "type": "item",
+          "item": "aether:phoenix_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000070",
+      "title": "[D] 红色披风",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:red_cape",
+      "x": 4.375,
+      "y": 6.7,
+      "description": [
+        "「红色披风」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:red_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000070",
+          "type": "item",
+          "item": "aether:red_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000071",
+      "title": "[D] 再生之石",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:regeneration_stone",
+      "x": 5.625,
+      "y": 6.7,
+      "description": [
+        "「再生之石」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:regeneration_stone`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000071",
+          "type": "item",
+          "item": "aether:regeneration_stone",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000072",
+      "title": "[D] 反击之盾",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:shield_of_repulsion",
+      "x": 6.875,
+      "y": 6.7,
+      "description": [
+        "「反击之盾」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:shield_of_repulsion`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000072",
+          "type": "item",
+          "item": "aether:shield_of_repulsion",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000073",
+      "title": "[D] 史维特披风",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:swet_cape",
+      "x": -4.375,
+      "y": 7.95,
+      "description": [
+        "「史维特披风」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:swet_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000073",
+          "type": "item",
+          "item": "aether:swet_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000074",
+      "title": "[D] 武神披风",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:valkyrie_cape",
+      "x": -3.125,
+      "y": 7.95,
+      "description": [
+        "「武神披风」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:valkyrie_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000074",
+          "type": "item",
+          "item": "aether:valkyrie_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000075",
+      "title": "[D] 武神护手",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:valkyrie_gloves",
+      "x": -1.875,
+      "y": 7.95,
+      "description": [
+        "「武神护手」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:valkyrie_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000075",
+          "type": "item",
+          "item": "aether:valkyrie_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000076",
+      "title": "[D] 白色披风",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:white_cape",
+      "x": -0.625,
+      "y": 7.95,
+      "description": [
+        "「白色披风」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:white_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000076",
+          "type": "item",
+          "item": "aether:white_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000077",
+      "title": "[D] 金黄披风",
+      "subtitle": "天境秘宝 · 工作台合成获取，按 I 键天境饰品栏佩戴",
+      "icon": "aether:yellow_cape",
+      "x": 0.625,
+      "y": 7.95,
+      "description": [
+        "「金黄披风」属于「普通天境（The Aether）」专属饰品，可在工作台用天境材料或原版材料直接合成（JEI 搜索中文名查看配方）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:yellow_cape`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000077",
+          "type": "item",
+          "item": "aether:yellow_cape",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000078",
+      "title": "[D] 紫晶护手",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:zanite_gloves",
+      "x": 1.875,
+      "y": 7.95,
+      "description": [
+        "「紫晶护手」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:zanite_gloves`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000078",
+          "type": "item",
+          "item": "aether:zanite_gloves",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000079",
+      "title": "[D] 紫晶吊坠",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:zanite_pendant",
+      "x": 3.125,
+      "y": 7.95,
+      "description": [
+        "「紫晶吊坠」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:zanite_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000079",
+          "type": "item",
+          "item": "aether:zanite_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007A",
+      "title": "[D] 紫晶戒指",
+      "subtitle": "天境秘宝 · 天境地牢宝库掉落或合成，按 I 键天境栏佩戴",
+      "icon": "aether:zanite_ring",
+      "x": 4.375,
+      "y": 7.95,
+      "description": [
+        "「紫晶戒指」属于「普通天境（The Aether）」专属饰品，可通过开启天境青铜、白银或黄金地牢宝库宝箱获取（部分基础款亦可在工作台合成）。",
+        "佩戴提醒：天境饰品请按 **I 键** 打开专属「天境饰品栏」佩戴，不要放错到 G 键 Curios 栏里！",
+        "物品注册 ID：`aether:zanite_ring`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007A",
+          "type": "item",
+          "item": "aether:zanite_ring",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007B",
+      "title": "[E] 战斧挂件",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:battleaxe_pendant",
+      "x": -6.25,
+      "y": 9.9,
+      "description": [
+        "「战斧挂件」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:battleaxe_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007B",
+          "type": "item",
+          "item": "eternal_starlight:battleaxe_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007C",
+      "title": "[E] 蝶翼护符",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:butterfly_wings_amulet",
+      "x": -5.0,
+      "y": 9.9,
+      "description": [
+        "「蝶翼护符」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:butterfly_wings_amulet`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007C",
+          "type": "item",
+          "item": "eternal_starlight:butterfly_wings_amulet",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007D",
+      "title": "[E] 新月吊坠",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:crescent_pendant",
+      "x": -3.75,
+      "y": 9.9,
+      "description": [
+        "「新月吊坠」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:crescent_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007D",
+          "type": "item",
+          "item": "eternal_starlight:crescent_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007E",
+      "title": "[E] 真菌护符",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:fungus_amulet",
+      "x": -2.5,
+      "y": 9.9,
+      "description": [
+        "「真菌护符」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:fungus_amulet`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007E",
+          "type": "item",
+          "item": "eternal_starlight:fungus_amulet",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "401000000000007F",
+      "title": "[E] 珍珠项链",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:pearl_necklace",
+      "x": -1.25,
+      "y": 9.9,
+      "description": [
+        "「珍珠项链」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:pearl_necklace`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "401100000000007F",
+          "type": "item",
+          "item": "eternal_starlight:pearl_necklace",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000080",
+      "title": "[E] 战锤挂饰",
+      "subtitle": "永恒星光饰品 · 星光维度探索、遗迹或首领战利品",
+      "icon": "eternal_starlight:warhammer_pendant",
+      "x": 0.0,
+      "y": 9.9,
+      "description": [
+        "「战锤挂饰」属于异界奇珍饰品，产出于「A01 永恒星光」维度的首领掉落、地牢宝箱或星光特色合成，具体线索可查《漠光石板》或 JEI。",
+        "物品注册 ID：`eternal_starlight:warhammer_pendant`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000080",
+          "type": "item",
+          "item": "eternal_starlight:warhammer_pendant",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000081",
+      "title": "[E] 保管符咒 I",
+      "subtitle": "暮色护身符 · 暮色地牢宝箱与合成，死亡保物或保命神符",
+      "icon": "twilightforest:charm_of_keeping_1",
+      "x": 1.25,
+      "y": 9.9,
+      "description": [
+        "「保管符咒 I」属于异界奇珍饰品，产出于「A04 暮色森林」空心矿山、高塔与迷宫宝箱，高阶版可由 4 枚低阶符咒合成，放背包或 Curios 槽位即可在危急关头自动生效！",
+        "物品注册 ID：`twilightforest:charm_of_keeping_1`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000081",
+          "type": "item",
+          "item": "twilightforest:charm_of_keeping_1",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000082",
+      "title": "[E] 保管符咒 II",
+      "subtitle": "暮色护身符 · 暮色地牢宝箱与合成，死亡保物或保命神符",
+      "icon": "twilightforest:charm_of_keeping_2",
+      "x": 2.5,
+      "y": 9.9,
+      "description": [
+        "「保管符咒 II」属于异界奇珍饰品，产出于「A04 暮色森林」空心矿山、高塔与迷宫宝箱，高阶版可由 4 枚低阶符咒合成，放背包或 Curios 槽位即可在危急关头自动生效！",
+        "物品注册 ID：`twilightforest:charm_of_keeping_2`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000082",
+          "type": "item",
+          "item": "twilightforest:charm_of_keeping_2",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000083",
+      "title": "[E] 保管符咒 III",
+      "subtitle": "暮色护身符 · 暮色地牢宝箱与合成，死亡保物或保命神符",
+      "icon": "twilightforest:charm_of_keeping_3",
+      "x": 3.75,
+      "y": 9.9,
+      "description": [
+        "「保管符咒 III」属于异界奇珍饰品，产出于「A04 暮色森林」空心矿山、高塔与迷宫宝箱，高阶版可由 4 枚低阶符咒合成，放背包或 Curios 槽位即可在危急关头自动生效！",
+        "物品注册 ID：`twilightforest:charm_of_keeping_3`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000083",
+          "type": "item",
+          "item": "twilightforest:charm_of_keeping_3",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000084",
+      "title": "[E] 生命符咒 I",
+      "subtitle": "暮色护身符 · 暮色地牢宝箱与合成，死亡保物或保命神符",
+      "icon": "twilightforest:charm_of_life_1",
+      "x": 5.0,
+      "y": 9.9,
+      "description": [
+        "「生命符咒 I」属于异界奇珍饰品，产出于「A04 暮色森林」空心矿山、高塔与迷宫宝箱，高阶版可由 4 枚低阶符咒合成，放背包或 Curios 槽位即可在危急关头自动生效！",
+        "物品注册 ID：`twilightforest:charm_of_life_1`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000084",
+          "type": "item",
+          "item": "twilightforest:charm_of_life_1",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "4010000000000085",
+      "title": "[E] 生命符咒 II",
+      "subtitle": "暮色护身符 · 暮色地牢宝箱与合成，死亡保物或保命神符",
+      "icon": "twilightforest:charm_of_life_2",
+      "x": 6.25,
+      "y": 9.9,
+      "description": [
+        "「生命符咒 II」属于异界奇珍饰品，产出于「A04 暮色森林」空心矿山、高塔与迷宫宝箱，高阶版可由 4 枚低阶符咒合成，放背包或 Curios 槽位即可在危急关头自动生效！",
+        "物品注册 ID：`twilightforest:charm_of_life_2`（背包持有即自动点亮，绝不消耗）。"
+      ],
+      "tasks": [
+        {
+          "id": "4011000000000085",
+          "type": "item",
+          "item": "twilightforest:charm_of_life_2",
+          "consume_items": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "wintertown_quest_art"
+  ],
+  "images": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 47.0,
+      "height": 26.4375,
+      "rotation": 0.0,
+      "image": "wintertown:textures/quests/bg/bg_c01_relics.png",
+      "alpha": 125,
+      "order": -10
+    }
+  ]
+}

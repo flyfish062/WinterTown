@@ -6,7 +6,7 @@
   "icon": "minecraft:wheat",
   "order_index": 1,
   "subtitle": [
-    "从轻四季种田、野外寻菜到炉灶炖汤、沃土丰收与战前盛宴，吃出舒适与滋养。"
+    "从轻四季种田、农夫乐事灶台炖汤，到发酵酿酒、深海海味与下界热辣佳肴，吃出舒适与滋养。"
   ],
   "quests": [
     {
@@ -206,6 +206,84 @@
           "consume_items": false
         }
       ]
+    },
+    {
+      "id": "2010000000000A01",
+      "title": "10 · 发酵桶酿饮与熟成奶酪",
+      "subtitle": "用 Brewin' And Chewin' 发酵桶（Keg）酿饮品、做奶酪轮",
+      "icon": "brewinandchewin:keg",
+      "x": 5.0,
+      "y": -2.25,
+      "description": [
+        "牛奶和多余农作物喝不完？v0.4.0 实装了农夫乐事经典酿造拓展「Brewin' And Chewin'」，零新增野外作物冲突，完美融入冬日小镇厨房！",
+        "合成核心设备「发酵桶」（英文原名 Keg，本模组 JAR 未附简中，JEI 请搜 Keg 或 @brewinandchewin），按配方调节下方冷热方块（如营火升温、冰块降温）即可发酵出蜂蜜酒（Mead）、啤酒（Beer）、泡菜（Kimchi）和「未熟成亚麻奶酪轮」（Unripe Flaxen Cheese Wheel）。",
+        "把未熟成奶酪轮摆在地上静置熟成，再用菜刀切块就能得到香浓的奶酪角（Flaxen Cheese Wedge），搭上肉干与饮品，酒馆聚餐氛围立刻到位！"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000A02",
+          "type": "item",
+          "item": "brewinandchewin:keg",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2010000000000B01",
+      "title": "11 · 海洋乐事 · 远洋海味",
+      "subtitle": "用菜刀切配鱿鱼与守卫者，做出海鲜串、寿司与守卫者浓汤",
+      "icon": "oceansdelight:baked_tentacle_on_a_stick",
+      "x": 5.0,
+      "y": 0.0,
+      "description": [
+        "喜欢钓鱼或探访海底神殿的玩家，一定要试试实装的「海洋乐事（Ocean's Delight）」！JEI 搜「@oceansdelight」可看全套海鲜食谱。",
+        "击杀鱿鱼拿到「鱿鱼须」，串成「鱿鱼须串」烤熟就是出门极好做的便携零嘴「烤鱿鱼须串」；在砧板上处理河豚与远古守卫者肉，还能切出「河豚寿司」「远古守卫者寿司」与高饱和度的「守卫者浓汤」。",
+        "顺手提醒：如果遇到个别英文海鲜菜名（如 Stuffed Cod 酿鳕鱼、Seagrass Salad 海草沙拉），直接用英文原名在 JEI 搜一下即可查到配方。"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000B02",
+          "type": "item",
+          "item": "oceansdelight:baked_tentacle_on_a_stick",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "2010000000000C01",
+      "title": "12 · 我的下界乐事 · 炽热佳肴",
+      "subtitle": "采集下界疣猪兽腰肉、爆弹椒与恶魂食材，解锁抗火辛辣大餐",
+      "icon": "mynethersdelight:cooked_loin",
+      "x": 5.0,
+      "y": 2.25,
+      "description": [
+        "下界不再只有干巴巴的猪排——v0.4.0 实装了「我的下界乐事（My Nether's Delight）」，去下界探险挖钴矿时记得顺手带一把菜刀！",
+        "猎杀疣猪兽可获得「疣猪兽腰肉」（烤熟为「熟疣猪兽腰肉」），在绯红森林与玄武岩地带还能采到辛辣的「爆弹椒」和「烟药竹」，搭配下界独有的「忘魂肥料」更能在下界安心种菜。",
+        "用厨锅把疣猪兽、炽足兽肉末与恶魂食材做成「盘装填馅疣猪兽」「盘装炽足兽肉卷」或「火辣热狗」，不但回复量惊人，还能提供强力的辛辣与续航增益（提示：恶魂酸面团请走普通工作台合成）。"
+      ],
+      "tasks": [
+        {
+          "id": "2010000000000C02",
+          "type": "item",
+          "item": "mynethersdelight:cooked_loin",
+          "consume_items": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "wintertown_quest_art"
+  ],
+  "images": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 22.0,
+      "height": 12.375,
+      "rotation": 0.0,
+      "image": "wintertown:textures/quests/bg/bg_l01_farm.png",
+      "alpha": 125,
+      "order": -10
     }
   ]
 }

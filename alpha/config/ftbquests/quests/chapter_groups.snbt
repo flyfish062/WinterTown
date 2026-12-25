@@ -9,6 +9,11 @@
       "id": "7000000000000002",
       "title": "炉火之畔 · 生活",
       "icon": "minecraft:campfire"
+    },
+    {
+      "id": "7000000000000003",
+      "title": "图鉴殿堂 · 收藏",
+      "icon": "relics:magic_mirror"
     }
   ]
 }

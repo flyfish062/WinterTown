@@ -1,0 +1,195 @@
+{
+  "id": "1030000000000000",
+  "filename": "a03",
+  "group": "7000000000000001",
+  "title": "A03 深暗之园 · 地底异界与遗忆守卫",
+  "icon": "undergarden:catalyst",
+  "order_index": 3,
+  "subtitle": [
+    "石砖搭门配深园催化石入地底，采扼塞、霜钢与御腐矿，深入地下墓穴战胜实装首领遗忆守卫。"
+  ],
+  "quests": [
+    {
+      "id": "1030000000000001",
+      "title": "1 · 合成深园催化石，搭石砖门",
+      "subtitle": "金锭、铁锭配钻石合成深园催化石，石砖搭 4×5 门框点亮",
+      "icon": "undergarden:catalyst",
+      "x": -3.75,
+      "y": -1.5,
+      "description": [
+        "「深暗之园（The Undergarden）」是一座盘踞在基岩之下的幽暗菌林与奇岩异界。前往这里不需要黑曜石，只要在主世界用普通「石砖」（或深板岩砖）像下界门一样搭出 4 格宽、5 格高的矩形门框即可！",
+        "接着在工作台用 4 个金锭、4 个铁锭围住中央 1 颗钻石，合成「深园催化石」（undergarden:catalyst）。",
+        "手持深园催化石对着石砖门框底部内侧右键点亮，涌出深红旋涡光幕即可穿门出发。建议带上铁套以上护甲、盾牌、火把与几碗热汤！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000101",
+          "type": "item",
+          "item": "undergarden:catalyst",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000002",
+      "title": "2 · 踏入深暗之园与立足要点",
+      "subtitle": "给回程门打标，熟悉地底无昼夜生态与深暗食物",
+      "icon": "undergarden:depthrock",
+      "x": -1.25,
+      "y": -1.5,
+      "description": [
+        "穿门落地后第一时间按 N 给回程传送门打路径点！深暗之园位于穹顶岩层之下，全天没有太阳和昼夜更替，视野幽暗且沟壑纵横，边走边插火把做路标最稳妥。",
+        "这片地下世界栖息着友善的「石生体」商人与「微光蚙蜒」，也潜伏着凶猛的「腐衰生物（Rotspawn）」——一旦听到怪响或看到紫红色腐衰怪，记得迅速拉盾防身。",
+        "平时路边灌木能摘「深暗豆」、浅潭可捞「微深鱼」，都是很有趣的深暗特产。"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000102",
+          "type": "dimension",
+          "dimension": "undergarden:undergarden"
+        }
+      ]
+    },
+    {
+      "id": "1030000000000003",
+      "title": "3 · 扼塞矿与深暗主力装备",
+      "subtitle": "挖掘渊邃扼塞矿熔炼扼塞锭，做扼塞战斧与高耐久护甲",
+      "icon": "undergarden:cloggrum_ingot",
+      "x": 1.25,
+      "y": -1.5,
+      "description": [
+        "「扼塞矿（Cloggrum）」是深暗之园最基础也最实用的核心金属，在渊邃石岩层中随处可见，挖下粗矿放进熔炉（或 L05 匠魂焦黑炉）即可炼出「扼塞锭」。",
+        "用扼塞锭打造的「扼塞盔甲」「扼塞盾牌」与「扼塞工具」耐久扎实、易于修复，而且全套扼塞工具与「扼塞战斧」更是日后用「遗忆锭」升阶为终阶神器的必备胚子，非常值得先做一套！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000103",
+          "type": "item",
+          "item": "undergarden:cloggrum_ingot",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000004",
+      "title": "4 · 渊邃弹弓与破片火把",
+      "subtitle": "巧用卵石弹弓远程点射，插破片火把驱散灼伤腐衰怪",
+      "icon": "undergarden:slingshot",
+      "x": 3.75,
+      "y": -1.5,
+      "description": [
+        "深暗之园有两件极其顺手的特色小工具，探索墓穴前强烈建议顺手做出来：",
+        "· 「渊邃弹弓」（undergarden:slingshot）：随地挖渊邃石掉落的「渊邃卵石」就是免费弹药，蓄力发射伤害极高，还能装填「蚙蜒黏浆球」或腐坏「疱莓」打出特殊效果！",
+        "· 「破片火把」（undergarden:shard_torch）：用御腐破片合成的特制火把，插在据点或墓穴走廊里不仅照亮四方，还会自动灼伤靠近的腐衰生物，堪称地底安全灯！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000104",
+          "type": "item",
+          "item": "undergarden:slingshot",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000005",
+      "title": "5 · 霜钢、御腐水晶与贵豪交易",
+      "subtitle": "霜钢减速控场、御腐克制腐衰怪，用贵豪水晶找石生体换宝",
+      "icon": "undergarden:froststeel_ingot",
+      "x": -3.75,
+      "y": 1.5,
+      "description": [
+        "继续向深暗之园的冰冷群系与深层岩洞探索，你会陆续集齐三种高阶珍稀矿产：",
+        "· 「霜钢锭」（undergarden:froststeel_ingot）：产于寒冷的冻土群系，打造的「霜钢剑」与工具攻击附带「缓慢」减速效果，风筝强敌极其好用；",
+        "· 「御腐水晶」（undergarden:utherium_crystal）：赤红晶矿，打造的「御腐剑」与御腐工具对所有深暗腐衰生物造成额外克制伤害；",
+        "· 「贵豪水晶」（undergarden:regalium_crystal）：闪耀金光的稀有水晶，可以拿去和地底友善的「石生体」以物换物！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000105",
+          "type": "item",
+          "item": "undergarden:froststeel_ingot",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000006",
+      "title": "6 · 定位并深入下僻巢穴",
+      "subtitle": "备齐御腐武器与近战护甲，用结构罗盘寻找地下墓穴",
+      "icon": "undergarden:utherium_crystal",
+      "x": -1.25,
+      "y": 1.5,
+      "description": [
+        "深暗之园的核心地牢是深埋地下的「下僻巢穴（Catacombs，俗称地下墓穴）」。想省去盲挖找路的时间，直接掏出 L04 的「结构罗盘」搜索 `undergarden:catacombs` 即可精准定位！",
+        "墓穴走廊里刷怪密集、机关暗藏，而且镇守深处的 Boss **完全免疫弓箭与弹弓等一切弹射物伤害**！",
+        "进墓穴前务必换上最趁手的近战武器（御腐剑、匠魂劈刀/大剑或 Simply Swords 强力近战兵器）、满耐久盾牌与 L01 热汤硬菜。"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000106",
+          "type": "item",
+          "item": "undergarden:utherium_crystal",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000007",
+      "title": "7 · 首领 · 遗忆守卫",
+      "subtitle": "地下墓穴实装首领（遗忘守卫者）· 免疫远程，近战卡墙稳步击破",
+      "icon": "undergarden:forgotten_nugget",
+      "x": 1.25,
+      "y": 1.5,
+      "description": [
+        "在地下墓穴深处大厅即可迎战深暗之园 0.8.14 的实装首领——「遗忆守卫」（游戏内简中名，俗称「遗忘守卫者」，英文原名 Forgotten Guardian）。",
+        "【核心机制与打法】遗忆守卫身躯庞大、免疫一切远程弹射物伤害，且挥拳击退力惊人！建议先清理房间周围杂兵、插上破片火把，战斗时尽量背靠实心石墙防止被拍飞摔伤，举盾格挡重击后抓住硬直贴身猛砍。",
+        "【战利品与联动】击败它必掉 4～16 颗「遗忆粒」（undergarden:forgotten_nugget），拿在背包里即可同步点亮本任务与「B00 诸界首领讨伐录」的深暗之园终章节点！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000107",
+          "type": "item",
+          "item": "undergarden:forgotten_nugget",
+          "consume_items": false
+        }
+      ]
+    },
+    {
+      "id": "1030000000000008",
+      "title": "8 · 铸造遗忆锭与终阶神兵",
+      "subtitle": "用遗忆锭升级扼塞武器工具，享受深暗维度高额增伤与掘进加成",
+      "icon": "undergarden:forgotten_ingot",
+      "x": 3.75,
+      "y": 1.5,
+      "description": [
+        "把 9 颗「遗忆粒」合成为珍贵的「遗忆锭」（undergarden:forgotten_ingot），就能在「锻造台」里把之前的扼塞武器、工具与「扼塞战斧」升级为深暗之园终阶神器——「遗忆剑」「遗忆战斧」「遗忆镐」等！",
+        "遗忆武器与工具不仅属性全面飞跃，对深暗之园本土生物还自带额外高额增伤、挖掘深暗方块速度大幅飙升，且在 C02「百兵谱 · 武器全收集」中占有一席之地。",
+        "趣闻：把「雕刻过的黯瓜」摆在「遗忆块」上还能召唤友善的「遗忆仆从」帮你守卫基地哦！"
+      ],
+      "tasks": [
+        {
+          "id": "1030000000000108",
+          "type": "item",
+          "item": "undergarden:forgotten_ingot",
+          "consume_items": false
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "wintertown_quest_art"
+  ],
+  "images": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "width": 22.0,
+      "height": 12.375,
+      "rotation": 0.0,
+      "image": "wintertown:textures/quests/bg/bg_a03_undergarden.png",
+      "alpha": 125,
+      "order": -10
+    }
+  ]
+}
