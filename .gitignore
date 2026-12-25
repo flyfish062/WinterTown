@@ -29,11 +29,12 @@ Thumbs.db
 **/crash-reports/
 **/logs/
 
-# Only the project's source pack belongs in the client tree.
+# Only the project's source packs belong in the client tree.
 /client/*
 !/client/resourcepacks/
 /client/resourcepacks/*
 !/client/resourcepacks/WinterTown-ZH/
+!/client/resourcepacks/WinterTown-Quests-Art/
 
 # Source files and our test datapack share the server folder with a live local install.
 /server/*
