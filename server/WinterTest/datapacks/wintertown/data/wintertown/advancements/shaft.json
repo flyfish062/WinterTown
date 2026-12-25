@@ -4,7 +4,7 @@
       "item": "create:shaft"
     },
     "title": "传动杆",
-    "description": "合成传动杆传递旋转动力。鼠标悬停在机械动力物品上按住 W 可看演示。条件：获得传动杆。奖励：10 经验。",
+    "description": "合成传动杆传递旋转动力，鼠标悬停在机械动力物品上按住 W 可看演示，奖励 10 经验。",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,

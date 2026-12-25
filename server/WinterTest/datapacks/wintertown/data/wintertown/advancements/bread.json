@@ -4,7 +4,7 @@
       "item": "create:mechanical_mixer"
     },
     "title": "动力搅拌器",
-    "description": "合成动力搅拌器架在工作盆上方，用于自动和面与混合加工。条件：获得动力搅拌器。奖励：30 经验。",
+    "description": "合成动力搅拌器架在工作盆上方，用于自动和面与混合加工，奖励 30 经验。",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": false,

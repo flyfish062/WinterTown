@@ -4,7 +4,7 @@
       "item": "undergarden:cloggrum_ingot"
     },
     "title": "扼塞锭",
-    "description": "在深暗之园开采扼塞矿并烧炼出扼塞锭，用于制作深暗装备。条件：获得扼塞锭。奖励：25 经验。",
+    "description": "在深暗之园开采扼塞矿并烧炼出扼塞锭，用于制作深暗装备，奖励 25 经验。",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": false,

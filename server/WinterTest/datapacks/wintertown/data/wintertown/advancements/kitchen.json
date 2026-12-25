@@ -4,7 +4,7 @@
       "item": "farmersdelight:iron_knife"
     },
     "title": "铁刀备菜",
-    "description": "合成铁刀。食材放上砧板后，持刀右键切配。条件：获得铁刀。奖励：10 经验。",
+    "description": "合成铁刀，将食材放上砧板后持刀右键切配，奖励 10 经验。",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,

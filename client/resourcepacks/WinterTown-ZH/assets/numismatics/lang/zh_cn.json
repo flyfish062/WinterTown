@@ -78,5 +78,6 @@
   "numismatics.ponder.vendor_intro.text_1": "这台售货机以1枚黄铜齿轮和1枚锌齿轮的价格出售8个苹果。",
   "numismatics.ponder.vendor_intro.text_2": "右键售货机购买8个苹果，潜行右键可一次购买一整组",
   "numismatics.ponder.vendor_intro.text_3": "这台售货机以1枚锌齿轮的价格收购16个橡木原木。",
-  "numismatics.ponder.vendor_intro.text_4": "右键售货机出售16个橡木原木，潜行右键可一次出售一整组"
+  "numismatics.ponder.vendor_intro.text_4": "右键售货机出售16个橡木原木，潜行右键可一次出售一整组",
+  "gui.numismatics.bank_terminal.sub_accounts.configure": "配置子账户"
 }

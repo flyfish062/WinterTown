@@ -4,7 +4,7 @@
       "item": "explorerscompass:explorerscompass"
     },
     "title": "探险家指南针",
-    "description": "合成探险家指南针，右键搜索神殿、地牢和遗迹。箱内物品为每人独立拾取。条件：获得探险家指南针。奖励：20 经验。",
+    "description": "合成探险家指南针并右键搜索神殿、地牢和遗迹，箱内物品每人独立拾取，奖励 20 经验。",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,

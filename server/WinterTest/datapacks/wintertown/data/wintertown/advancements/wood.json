@@ -4,7 +4,7 @@
       "item": "aether:skyroot_log"
     },
     "title": "天根原木",
-    "description": "在天境砍伐天根树获取天根原木，用于制作天境基础工具。条件：获得天根原木。奖励：20 经验。",
+    "description": "在天境砍伐天根树获取天根原木，用于制作天境基础工具，奖励 20 经验。",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": false,

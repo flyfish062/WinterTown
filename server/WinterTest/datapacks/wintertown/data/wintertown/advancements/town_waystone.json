@@ -4,7 +4,7 @@
       "item": "waystones:waystone"
     },
     "title": "传送碑",
-    "description": "制作或激活传送碑，右键可在已激活的石碑间消耗经验传送。条件：获得传送碑。奖励：30 经验。",
+    "description": "制作或获取传送碑，右键可在已激活的石碑间消耗经验传送，奖励 30 经验。",
     "frame": "goal",
     "show_toast": true,
     "announce_to_chat": false,

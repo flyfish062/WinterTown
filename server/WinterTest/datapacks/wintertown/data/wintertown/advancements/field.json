@@ -4,7 +4,7 @@
       "item": "minecraft:compass"
     },
     "title": "指南针与标记",
-    "description": "准备指南针，按 M 查看大地图、按 N 新建路径点。条件：获得指南针。奖励：10 经验。",
+    "description": "准备指南针，按 M 查看大地图、按 N 新建路径点，奖励 10 经验。",
     "frame": "task",
     "show_toast": true,
     "announce_to_chat": false,
