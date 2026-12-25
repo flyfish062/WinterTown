@@ -1,0 +1,1351 @@
+{
+  "version": "0.4.0",
+  "dependencies": {
+    "minecraft": "1.20.1",
+    "forge": "47.4.32"
+  },
+  "mods": [
+    {
+      "title": "Simply Tooltips",
+      "project": "6avVoBVB",
+      "number": "0.1.5-1.20.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/simply-tooltips/version/s87jNabF",
+      "download": "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "filename": "SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "fileSize": 5418741,
+      "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895",
+      "license": "LicenseRef-Timefall-Development-License-1.2",
+      "ids": [
+        "simplytooltips"
+      ],
+      "sides": [
+        "client"
+      ],
+      "required": [
+        "hYykXjDp",
+        "lhGA9TYQ"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "architectury",
+          "range": "[9,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "fzzy_config",
+          "range": "[0.6.6,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Brewin' And Chewin'",
+      "project": "hIu9KJTT",
+      "number": "1.20.1-3.2.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/brewin-and-chewin/version/9myDFPCD",
+      "download": "https://cdn.modrinth.com/data/hIu9KJTT/versions/9myDFPCD/BrewinAndChewin-1.20.1-3.2.1.jar",
+      "filename": "BrewinAndChewin-1.20.1-3.2.1.jar",
+      "fileSize": 1206255,
+      "sha512": "f784c2530f34e56e70a58ee7345e95abc79b312c39fbbef6339ab19dfd20e2842cd7414c5ef2395db2bfa0a9bb1036affc6a3be685b2b731ee3195b2d0d4eb5d",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "brewinandchewin"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "R2OftAxM"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1.0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20,1.20.2)",
+          "side": "BOTH"
+        },
+        {
+          "id": "farmersdelight",
+          "range": "[1.2.5,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Cluttered",
+      "project": "UnAEo77V",
+      "number": "3.0.3-1.20.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/cluttered/version/ROs8Cnzz",
+      "download": "https://cdn.modrinth.com/data/UnAEo77V/versions/ROs8Cnzz/cluttered-%5BForge%5D-3.0.3-1.20.1.jar",
+      "filename": "cluttered-[Forge]-3.0.3-1.20.1.jar",
+      "fileSize": 5551679,
+      "sha512": "c150e4bd8564ed06655bb3d7b49157c925626f6ac05774b24e50b70dd748914947c6e33428415659272aebb05f8e30f329d0ae22b4f53d8209893cdbe6ba6163",
+      "license": "GPL-3.0-or-later",
+      "ids": [
+        "cluttered"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Construction Wand",
+      "project": "bV2crgLh",
+      "number": "1.20.1-2.11",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/construction-wand/version/XCgKj8gL",
+      "download": "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar",
+      "filename": "constructionwand-1.20.1-2.11.jar",
+      "fileSize": 210312,
+      "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95",
+      "license": "MIT",
+      "ids": [
+        "constructionwand"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[46,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20, 1.21)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Copycats+",
+      "project": "UT2M39wf",
+      "number": "3.0.10+mc.1.20.1-forge",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/copycats/version/LlMxIysb",
+      "download": "https://cdn.modrinth.com/data/UT2M39wf/versions/LlMxIysb/copycats-3.0.10%2Bmc.1.20.1-forge.jar",
+      "filename": "copycats-3.0.10+mc.1.20.1-forge.jar",
+      "fileSize": 2003713,
+      "sha512": "b92d506eb21b46e1ad00b53e329e7870b4b5c0b3cbff9a75b560de71c0d950912500384b2ea396f6b0a3a69388a7cd1beaff711cf7501c4cc5512673339d46ff",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "copycats"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.7,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Central Kitchen",
+      "project": "btq68HMO",
+      "number": "1.5.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/create-central-kitchen/version/jMB94kRJ",
+      "download": "https://cdn.modrinth.com/data/btq68HMO/versions/jMB94kRJ/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
+      "filename": "create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar",
+      "fileSize": 1499795,
+      "sha512": "3618a5b2a10db62cd0e511f757ae175339e26467ff0ffd44d1a7bd29355fb1183b3f1e6a72e00d8e096f918f5b611ff4586ae93be8215a7504b8c6013e6d5ec5",
+      "license": "LGPL-3.0-or-later",
+      "ids": [
+        "create_central_kitchen"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.4.10,48)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.20.2)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.8,6.1.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Connected",
+      "project": "Vg5TIO6d",
+      "number": "1.2.4-mc1.20.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/create-connected/version/WVKJEmNH",
+      "download": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar",
+      "filename": "create_connected-1.2.4-mc1.20.1-all.jar",
+      "fileSize": 6791080,
+      "sha512": "81ff2aec14b0d1d988789e259504c378049efaf8ed1b68d2e5eb8cbd6c89456de6ada5a56fc25a363689b13c7d6ea72f976167b201b3288aabedef2e97e39a95",
+      "license": "AGPL-3.0-or-later",
+      "ids": [
+        "create_connected"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.8,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create Deco",
+      "project": "sMvUb4Rb",
+      "number": "2.0.3-1.20.1-forge",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/create-deco/version/e9gaSRMd",
+      "download": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/e9gaSRMd/createdeco-2.0.3-1.20.1-forge.jar",
+      "filename": "createdeco-2.0.3-1.20.1-forge.jar",
+      "fileSize": 3509013,
+      "sha512": "50b7e9bb7b09d720160b2491528f2ab751ad2299541be75cc6941e6b6c3d2d40faff5c5fa07a1bea9e3f43b73146ef6e0fdf6a106e65246b9767dd81053766bf",
+      "license": "MIT",
+      "ids": [
+        "createdeco"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "1.20.1",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "6.0.2",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Diesel Generators",
+      "project": "ZM3tt6p1",
+      "number": "1.20.1-1.3.12",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/create-diesel-generators/version/DTQVvA5H",
+      "download": "https://cdn.modrinth.com/data/ZM3tt6p1/versions/DTQVvA5H/createdieselgenerators-1.20.1-1.3.12.jar",
+      "filename": "createdieselgenerators-1.20.1-1.3.12.jar",
+      "fileSize": 3128610,
+      "sha512": "fc9aebaa5b654078be4736e1c35cc34edda0986db75fc3ce1391a86a499df6dcb3958d9854d402f5479eeb38d0f9388223b0359a34d594589e75ed3a58dd45a1",
+      "license": "MIT",
+      "ids": [
+        "createdieselgenerators"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[40.2.4,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.7,6.1.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Enchantment Industry",
+      "project": "JWGBpFUP",
+      "number": "2.5.4c",
+      "channel": "beta",
+      "source": "https://modrinth.com/mod/create-enchantment-industry/version/pWJRbJwG",
+      "download": "https://cdn.modrinth.com/data/JWGBpFUP/versions/pWJRbJwG/create-enchantment-industry-2.5.4c.jar",
+      "filename": "create-enchantment-industry-2.5.4c.jar",
+      "fileSize": 1653202,
+      "sha512": "544d027975e7dee6ec6c248c1c98ca320aee9bd66dc42d25c234bc7d50110e65765f2ae34ffa506a2bdfb09c3a47f2a0810981dc4e1744b827b48e0d14dbfc47",
+      "license": "LGPL-3.0-or-later",
+      "ids": [
+        "create_enchantment_industry"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc",
+        "dzb1a5WV"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1.0, 48)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1, 1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.8, 6.1.0)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create_dragons_plus",
+          "range": "[1.11.9, 1.12.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Trading floor",
+      "project": "WROfLLvn",
+      "number": "2.0.5",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/create-trading-floor/version/colmW8rh",
+      "download": "https://cdn.modrinth.com/data/WROfLLvn/versions/colmW8rh/trading_floor-forge-1.20.1-2.0.5.jar",
+      "filename": "trading_floor-forge-1.20.1-2.0.5.jar",
+      "fileSize": 288762,
+      "sha512": "39332926527a942f3546f07cd1629682d87999470138ae848c095980b7e5ac35edf559c15a352dec75f58621ef9380581b999b617842ef2a759e669e8dae674c",
+      "license": "MIT",
+      "ids": [
+        "trading_floor"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.2.30,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "1.20.1",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.0,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Dragons Plus",
+      "project": "dzb1a5WV",
+      "number": "1.11.9",
+      "channel": "beta",
+      "source": "https://modrinth.com/mod/create-dragons-plus/version/eMalpJtP",
+      "download": "https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar",
+      "filename": "CreateDragonsPlus-1.11.9.jar",
+      "fileSize": 988334,
+      "sha512": "6c9fe7b2cd0a3431cfb1b5c717fa2b03153c750f53e4cc394a2290447bc52848891627b0131f6e6dbc947e6f0c618e416d34942f9dd963a025f9ad18c015716a",
+      "license": "LGPL-3.0-or-later",
+      "ids": [
+        "create_dragons_plus"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1.33,48)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1]",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.8,6.1.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Fzzy Config",
+      "project": "hYykXjDp",
+      "number": "0.7.7+1.20.1+forge",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/fzzy-config/version/53kg5uoF",
+      "download": "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar",
+      "filename": "fzzy_config-0.7.7+1.20.1+forge.jar",
+      "fileSize": 2397175,
+      "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d",
+      "license": "LicenseRef-TDL-M",
+      "ids": [
+        "fzzy_config"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "ordsPcFz"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1]",
+          "side": "BOTH"
+        },
+        {
+          "id": "kotlinforforge",
+          "range": "[4.11.0,4.99.0]",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Interiors",
+      "project": "r4Knci2k",
+      "number": "1.20.1-forge-0.6.0",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/interiors/version/3Gpm5qDT",
+      "download": "https://cdn.modrinth.com/data/r4Knci2k/versions/3Gpm5qDT/interiors-1.20.1-forge-0.6.0.jar",
+      "filename": "interiors-1.20.1-forge-0.6.0.jar",
+      "fileSize": 489265,
+      "sha512": "02f3f01d627f315a5185848ab20bee3d5269705e6fe9a1f6bb57ae47954231a04c8360c0ebf57c3e0fad2bac8cff0e97417f63982caf4545c624805a02984b5e",
+      "license": "GPL-3.0-or-later",
+      "ids": [
+        "interiors"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "create",
+          "range": "[6,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Macaw's Furniture",
+      "project": "dtWC90iB",
+      "number": "3.4.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/macaws-furniture/version/mvGf4LNK",
+      "download": "https://cdn.modrinth.com/data/dtWC90iB/versions/mvGf4LNK/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+      "filename": "mcw-furniture-3.4.1-mc1.20.1forge.jar",
+      "fileSize": 2174615,
+      "sha512": "8f15825b2a7dbee68f9fde4f6c6d56b0064365832459ac526e8bdf5d00bf5a5348cc19540dc89f2e78b1746941357cc4382ffa409dacca47fe1877a486af60db",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "mcwfurnitures"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": []
+    },
+    {
+      "title": "Majrusz Library",
+      "project": "PYQD8noM",
+      "number": "7.0.8",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/majrusz-library/version/BZzTRseC",
+      "download": "https://cdn.modrinth.com/data/PYQD8noM/versions/BZzTRseC/majrusz-library-forge-1.20.1-7.0.8.jar",
+      "filename": "majrusz-library-forge-1.20.1-7.0.8.jar",
+      "fileSize": 437340,
+      "sha512": "82ec00a6486a67f3270ca3bdf708b1a58fd1e1f7b463e5cd7f5e6189fea57b79a25989f9d0fb5a9aadc323ed2110ab42fe11c740923eb538710059198c5a64a7",
+      "license": "MIT",
+      "ids": [
+        "majruszlibrary"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Majrusz's Accessories",
+      "project": "6roN0iTa",
+      "number": "1.5.3",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/majruszs-accessories/version/ij9jeX6n",
+      "download": "https://cdn.modrinth.com/data/6roN0iTa/versions/ij9jeX6n/majruszs-accessories-forge-1.20.1-1.5.3.jar",
+      "filename": "majruszs-accessories-forge-1.20.1-1.5.3.jar",
+      "fileSize": 316337,
+      "sha512": "664658e779afddb0bdfda0e4dac77003be478c069441b42a85f5dc86611adc0597d98f653738d699ee0c8c44f12973f53fcb20d7e184d219e39990be60a25fdc",
+      "license": "MIT",
+      "ids": [
+        "majruszsaccessories"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "PYQD8noM"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "majruszlibrary",
+          "range": "[7.0.0,8.0.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Mantle",
+      "project": "Cg6Uc79H",
+      "number": "1.11.128",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/mantle/version/WWRIIbP8",
+      "download": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar",
+      "filename": "Mantle-1.20.1-1.11.128.jar",
+      "fileSize": 1668148,
+      "sha512": "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d",
+      "license": "MIT",
+      "ids": [
+        "mantle"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "*",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.20.2)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Moonlight Lib",
+      "project": "twkfQtEc",
+      "number": "1.20-2.16.40-forge",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/moonlight/version/1564o9VP",
+      "download": "https://cdn.modrinth.com/data/twkfQtEc/versions/1564o9VP/moonlight-1.20-2.16.40-forge.jar",
+      "filename": "moonlight-1.20-2.16.40-forge.jar",
+      "fileSize": 1426982,
+      "sha512": "467ef31bd43cd8c497c5aa6c2029b4a8c65fee8ed6a476c1c134fb77c416323b00ecaa16b73a178bb680ad27cb6637d284bd0cb537ca5ee9b1362b36981363f7",
+      "license": "LicenseRef-LGPL-with-additional-dependency-clause",
+      "ids": [
+        "moonlight"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[43.0.0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20,1.20.2)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "My Nether's Delight",
+      "project": "O53VhQoZ",
+      "number": "1.20.1-1.10.4-backport.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/my-nethers-delight/version/pOBasFQT",
+      "download": "https://cdn.modrinth.com/data/O53VhQoZ/versions/pOBasFQT/MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "filename": "MyNethersDelight-1.20.1-1.10.4-backport.1.jar",
+      "fileSize": 903317,
+      "sha512": "e4a141f82790e08b67be2091cd415025a31ec297b8ba36d347108ff109d92c8becd60298cd04ffac04e6128efb89d633af21e8ce2ee03abf7bab1c339ea1f744",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "mynethersdelight"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1.0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "farmersdelight",
+          "range": "[1.3.2,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Night Lights",
+      "project": "s7pMb898",
+      "number": "1.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/nightlights/version/7QFRIFZg",
+      "download": "https://cdn.modrinth.com/data/s7pMb898/versions/7QFRIFZg/nightlights-1.20.1-1.1.jar",
+      "filename": "nightlights-1.20.1-1.1.jar",
+      "fileSize": 377881,
+      "sha512": "803c5e7a2f07584d9c3308d380d8be4e135f0045e2c910d4fd5909e3e5ac33b79c3cad5ba609909346e52df4c678139bd0614f22293b29bd0ac10c23fcdf622a",
+      "license": "LGPL-3.0-only",
+      "ids": [
+        "nightlights"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1]",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Create: Numismatics",
+      "project": "Jdbbtt0i",
+      "number": "1.1.0+forge-mc1.20.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/numismatics/version/OYnlR0GB",
+      "download": "https://cdn.modrinth.com/data/Jdbbtt0i/versions/OYnlR0GB/CreateNumismatics-1.1.0%2Bforge-mc1.20.1.jar",
+      "filename": "CreateNumismatics-1.1.0+forge-mc1.20.1.jar",
+      "fileSize": 1927968,
+      "sha512": "2dccd5c9ca00dd5f7af2249d835a5a6b4d312218168b86205f2d2f8849d41bfe9ff4b7b571eebd3c88dd8e7c9c03cddff2c4ae7f94a982398c8f867a85965f5b",
+      "license": "LGPL-3.0-only",
+      "ids": [
+        "numismatics"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "1.20.1",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.8,6.1.0)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Ocean's Delight",
+      "project": "DGiq4ZSW",
+      "number": "1.0.2-1.20",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/oceans-delight/version/9jLLNENb",
+      "download": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar",
+      "filename": "oceansdelight-1.0.2-1.20.jar",
+      "fileSize": 90353,
+      "sha512": "64ba0396d7168c73c810c8aefc135eebd7c2d5780e482fb36e96de87d0f226625b3ebb4249372b896ededa335895efda5d134846522e2e45c0a8d3a97ae2bf93",
+      "license": "MIT",
+      "ids": [
+        "oceansdelight"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[43,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "farmersdelight",
+          "range": "[1.20,1.21)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Kotlin for Forge",
+      "project": "ordsPcFz",
+      "number": "4.13.0",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/kotlin-for-forge/version/mgARHmaN",
+      "download": "https://cdn.modrinth.com/data/ordsPcFz/versions/mgARHmaN/kotlinforforge-4.13.0-all.jar",
+      "filename": "kotlinforforge-4.13.0-all.jar",
+      "fileSize": 8131545,
+      "sha512": "1a49bac34deb37bb21f8238deb121ab0bcd3dd03c4232da7fb49d7f9e14823c622f70c782d32069b85528371c534ae81dbdc17be5a578a8fcc635709e1792f90",
+      "license": "LGPL-2.1-only",
+      "ids": [
+        "kotlinforforge"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": []
+    },
+    {
+      "title": "Relics",
+      "project": "OCJRPujW",
+      "number": "0.8.0.13",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/relics-mod/version/C7tM1LJR",
+      "download": "https://cdn.modrinth.com/data/OCJRPujW/versions/C7tM1LJR/relics-1.20.1-0.8.0.13.jar",
+      "filename": "relics-1.20.1-0.8.0.13.jar",
+      "fileSize": 1521089,
+      "sha512": "b3fae37b4677c9b3488b9c3059abe428c0e0b066e395120ed7936dc70fe7dd5a828c0c663d17c3a8c59fb5d5316b07427a6afe2fac39de98a12430101d25a37a",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "relics"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "vvuO3ImH",
+        "RH2KUdKJ"
+      ],
+      "dependencies": [
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "curios",
+          "range": "[5.2.0+1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "octolib",
+          "range": "[0.4.2,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Reliquified Artifacts",
+      "project": "GnU07giL",
+      "number": "0.5",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/reliquified-artifacts/version/HwYQ3pio",
+      "download": "https://cdn.modrinth.com/data/GnU07giL/versions/HwYQ3pio/rarcompat-1.20.1-0.5.jar",
+      "filename": "rarcompat-1.20.1-0.5.jar",
+      "fileSize": 409926,
+      "sha512": "c3c4a167ce19e11c5e04bed1347df049afdc1cb1ef35f2e22fdcf4709749a210b9067d1c84eba30c67de03bb8204f4dfb7cdceeea4197250f3f44e77f6ab0653",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "rarcompat"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "P0Mu4wcQ",
+        "OCJRPujW"
+      ],
+      "dependencies": [
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "curios",
+          "range": "[5.2.0+1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "octolib",
+          "range": "[0.3,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "artifacts",
+          "range": "[9.5.13,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "relics",
+          "range": "[0.8.0.7,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "ShatterLib | OctoLib",
+      "project": "RH2KUdKJ",
+      "number": "0.5.0.2",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/shatterbyte-lib/version/DIrIERJm",
+      "download": "https://cdn.modrinth.com/data/RH2KUdKJ/versions/DIrIERJm/OctoLib-FORGE-0.5.0.2%2B1.20.1.jar",
+      "filename": "OctoLib-FORGE-0.5.0.2+1.20.1.jar",
+      "fileSize": 425388,
+      "sha512": "fd60f9661bbfa532a87e9b1c40de44f2429a7ebed7e6ff4ccf680d0540ae78cf2bfa7c78910f8a36c9f6dcafb7a2fdab48c03e37397733cb3877034477248616",
+      "license": "LicenseRef-All-Rights-Reserved",
+      "ids": [
+        "octolib"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "lhGA9TYQ"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "architectury",
+          "range": "[9.2.14,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Simply Swords",
+      "project": "bK3Ubu9p",
+      "number": "1.70.2-1.20.1",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/simply-swords/version/Na6e94J1",
+      "download": "https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+      "filename": "simplyswords-forge-neoforge-1.70.2-1.20.1.jar",
+      "fileSize": 15765792,
+      "sha512": "f4ba377dc5a3cfa99859933c45746f2c730e5fa2b7a0af40fc3b93a396fa3f671799231af0286e9766e5629a334105f1ede63668a3aa9fff72fbf5f97a76ac61",
+      "license": "LicenseRef-Custom",
+      "ids": [
+        "simplyswords"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "6avVoBVB",
+        "lhGA9TYQ",
+        "hYykXjDp"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1, 1.20.2)",
+          "side": "BOTH"
+        },
+        {
+          "id": "architectury",
+          "range": "[9.2.14,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "fzzy_config",
+          "range": "[0.6.6,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "simplytooltips",
+          "range": "[0.1,)",
+          "side": "CLIENT"
+        }
+      ]
+    },
+    {
+      "title": "Create Slice & Dice",
+      "project": "GmjmRQ0A",
+      "number": "3.6.0",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/slice-and-dice/version/KWLI8Ng7",
+      "download": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/KWLI8Ng7/sliceanddice-forge-3.6.0.jar",
+      "filename": "sliceanddice-forge-3.6.0.jar",
+      "fileSize": 588268,
+      "sha512": "b6108218d933ba6b612f2018efe1329957c0cde473f07bc405f7defa76602bb2f6749763db5734ec8547e8c5c1908ef57a9c539c90c23068ed9ab5be267e73a0",
+      "license": "LicenseRef-Custom",
+      "ids": [
+        "sliceanddice"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "LNytGWDc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "create",
+          "range": "[6.0.7,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "kotlinforforge",
+          "range": "[4.3.0,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Supplementaries",
+      "project": "fFEIiSDQ",
+      "number": "1.20-3.1.45-forge",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/supplementaries/version/geO7x6Vi",
+      "download": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/geO7x6Vi/supplementaries-1.20-3.1.45-forge.jar",
+      "filename": "supplementaries-1.20-3.1.45-forge.jar",
+      "fileSize": 13687393,
+      "sha512": "c36348069266890b8476e515bd44a571c6632a406a61b2d2e4fc121fd47fdbb2127e28dbffc8dff0242b8e2dea1968e64c68a370408aee9d090b26070e767bdf",
+      "license": "LicenseRef-Supplementaries-Team-License",
+      "ids": [
+        "supplementaries"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "twkfQtEc"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.20.2)",
+          "side": "CLIENT"
+        },
+        {
+          "id": "moonlight",
+          "range": "[1.20-2.16.26,]",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Tinkers' Construct",
+      "project": "rxIIYO6c",
+      "number": "3.11.2.166",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/tinkers-construct/version/kJ9LD194",
+      "download": "https://cdn.modrinth.com/data/rxIIYO6c/versions/kJ9LD194/TConstruct-1.20.1-3.11.2.166.jar",
+      "filename": "TConstruct-1.20.1-3.11.2.166.jar",
+      "fileSize": 21572031,
+      "sha512": "69da7399162b4de18b3eedf701f6013727ec4ae14b1b746265513bea6c4e88ad64ccb1187d3abca2387aafd37a91c21c56ce9b6fa7b0c26df17dfc1ac8d6a916",
+      "license": "MIT",
+      "ids": [
+        "tconstruct"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "Cg6Uc79H"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "*",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.20.2)",
+          "side": "BOTH"
+        },
+        {
+          "id": "mantle",
+          "range": "[1.11.97,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Tinkers' Delight",
+      "project": "Y4vhKn2h",
+      "number": "2.0.3",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/tinkers-delight/version/iLTKQrxu",
+      "download": "https://cdn.modrinth.com/data/Y4vhKn2h/versions/iLTKQrxu/Tinkers-Delight-1.20.1FORGE-2.0.3.jar",
+      "filename": "Tinkers-Delight-1.20.1FORGE-2.0.3.jar",
+      "fileSize": 1178094,
+      "sha512": "d593e7332e81c1430759ff6cd79beb6dd48e903ed6761e2f6fe6066962d87739a28fed054a92164c5269d123ea266119918e81073fe8ae4bebf34df731bc6efe",
+      "license": "MIT",
+      "ids": [
+        "tinkers_delight"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "R2OftAxM",
+        "rxIIYO6c"
+      ],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,1.21)",
+          "side": "BOTH"
+        },
+        {
+          "id": "tconstruct",
+          "range": "[0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "farmersdelight",
+          "range": "[0,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Tinkers' Things",
+      "project": "fNJfw6Ix",
+      "number": "1.3.2",
+      "channel": "release",
+      "source": "https://modrinth.com/mod/tinkers-things/version/DUDhDaAo",
+      "download": "https://cdn.modrinth.com/data/fNJfw6Ix/versions/DUDhDaAo/Tinker-Things-1.20.1-1.3.2.jar",
+      "filename": "Tinker-Things-1.20.1-1.3.2.jar",
+      "fileSize": 1595407,
+      "sha512": "71e21f14bbe556e5f499e99983be4019232314fdb368310219e407f65b57247839fa0e37df25799df9566166345263319dfd2f8a1323d7bbb1425561fc74ffcc",
+      "license": "MIT",
+      "ids": [
+        "tinkers_things"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [
+        "rxIIYO6c"
+      ],
+      "dependencies": [
+        {
+          "id": "tconstruct",
+          "range": "[3.10.0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "jsonthings",
+          "range": "[0.9.9,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "The Twilight Forest",
+      "project": "cf:the-twilight-forest",
+      "number": "4.3.2508",
+      "channel": "release",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/5468648",
+      "download": "https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+      "filename": "twilightforest-1.20.1-4.3.2508-universal.jar",
+      "fileSize": 23332091,
+      "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c",
+      "license": "GNU LESSER GENERAL PUBLIC LICENSE Version 2.1",
+      "ids": [
+        "twilightforest"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[47.1.0,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20.1,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Building Gadgets 2",
+      "project": "cf:building-gadgets",
+      "number": "1.0.8",
+      "channel": "release",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/building-gadgets/files/6850495",
+      "download": "https://mediafilez.forgecdn.net/files/6850/495/buildinggadgets2-1.0.8.jar",
+      "filename": "buildinggadgets2-1.0.8.jar",
+      "fileSize": 3833683,
+      "sha512": "130261b9e77c7fb968711d377d6cb2b849e172277f996c6f982ab5caa6b891c4d1c8bffd7fac3b79953f47e28d05809647c69675d994201114737d98084ed3c6",
+      "license": "MIT (https://github.com/Direwolf20-MC/BuildingGadgets2/blob/main/LICENSE)",
+      "ids": [
+        "buildinggadgets2"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[43,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.19.2,)",
+          "side": "BOTH"
+        }
+      ]
+    },
+    {
+      "title": "Json Things",
+      "project": "cf:json-things",
+      "number": "0.9.9",
+      "channel": "release",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/json-things/files/6100175",
+      "download": "https://mediafilez.forgecdn.net/files/6100/175/JsonThings-1.20.1-0.9.9.jar",
+      "filename": "JsonThings-1.20.1-0.9.9.jar",
+      "fileSize": 528062,
+      "sha512": "00c84d673d813271dc47151ac57daef217564b6559756240a892d701d043c5a45bcb64e7d8794d8570e52c09dca3a94871d748026229f90fa1d3c49e7dcdca2f",
+      "license": "BSD (3 Clause)",
+      "ids": [
+        "jsonthings"
+      ],
+      "sides": [
+        "client",
+        "server"
+      ],
+      "required": [],
+      "dependencies": [
+        {
+          "id": "forge",
+          "range": "[46.0.12,)",
+          "side": "BOTH"
+        },
+        {
+          "id": "minecraft",
+          "range": "[1.20,1.21)",
+          "side": "BOTH"
+        }
+      ]
+    }
+  ]
+}
