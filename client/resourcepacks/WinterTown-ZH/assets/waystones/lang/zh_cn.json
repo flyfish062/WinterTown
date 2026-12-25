@@ -1,0 +1,9 @@
+{
+  "block.waystones.blackstone_waystone": "传送石碑（黑石）",
+  "block.waystones.deepslate_waystone": "传送石碑（深板岩）",
+  "block.waystones.end_stone_waystone": "传送石碑（末地石）",
+  "item.waystones.crumbling_attuned_shard": "易碎共鸣碎片",
+  "chat.waystones.cannot_break_waystone": "你无法破坏这个传送石碑。",
+  "tooltip.waystones.attuned_shard.attunement_crumbling": "下次传送后将会消耗。",
+  "waystones.iconCredits": "图标作者：乔伊创意，采用知识共享署名-相同方式共享 3.0 协议"
+}
