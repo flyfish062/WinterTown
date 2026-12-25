@@ -1,0 +1,223 @@
+{
+  "g00": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_g00_wintertown.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "b00": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 24.0,
+        "height": 13.5,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_b00_boss_hall.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "a01": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_a01_starlight.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "a02": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_a02_aether.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "a03": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_a03_undergarden.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "a04": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_a04_twilight.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "l01": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_l01_farm.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "l02": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_l02_market.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "l03": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_l03_furniture.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "l04": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_l04_expedition.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "l05": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_l05_forge.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "c01": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_c01_relics.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  },
+  "c02": {
+    "tags": [
+      "wintertown_quest_art"
+    ],
+    "images": [
+      {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 22.0,
+        "height": 12.375,
+        "rotation": 0.0,
+        "image": "wintertown:textures/quests/bg/bg_c02_armory.png",
+        "alpha": 125,
+        "order": -10
+      }
+    ]
+  }
+}
