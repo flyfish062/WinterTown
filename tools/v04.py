@@ -68,6 +68,29 @@ def check(side, folder):
     return {name: digest for name, (digest, _) in rows.items()}
 
 
+def _install_quest_art(dest):
+    """Extend the alpha template only inside a freshly staged v0.4 client."""
+    art = alpha.ART
+    require((art / "pack.mcmeta").is_file(), "Missing quest art pack metadata")
+    options = dest / "options.txt"
+    lines = options.read_text("utf8").splitlines()
+    keys = [i for i, line in enumerate(lines) if line.startswith("resourcePacks:")]
+    require(len(keys) == 1, "Expected one resourcePacks setting")
+    index = keys[0]
+    enabled = json.loads(lines[index].partition(":")[2])
+    require(isinstance(enabled, list) and all(isinstance(p, str) for p in enabled),
+            "Invalid resourcePacks setting")
+    entry = "file/" + art.name
+    if entry not in enabled:
+        enabled.append(entry)
+    lines[index] = "resourcePacks:" + json.dumps(enabled, separators=(",", ":"))
+    shutil.copytree(art, dest / "resourcepacks" / art.name)
+    pending = options.with_suffix(".new")
+    with pending.open("x", encoding="utf8") as output:
+        output.write("\n".join(lines) + "\n")
+    pending.replace(options)
+
+
 def stage(side, cache, dest):
     rows = inventory(side)
     require(not dest.exists(), "Use an unused directory")
@@ -83,6 +106,7 @@ def stage(side, cache, dest):
     if side == "server":
         shutil.copytree(V04 / "wintertown_create", dest / "WinterTownTrial/datapacks/wintertown_create")
     else:
+        _install_quest_art(dest)
         shutil.copytree(V04 / "wintertown_create", dest / "datapacks/wintertown_create")
     manifest = check(side, dest / "mods")
     (dest / "sha512.json").write_text(json.dumps(manifest, indent=2) + "\n", "utf8")
