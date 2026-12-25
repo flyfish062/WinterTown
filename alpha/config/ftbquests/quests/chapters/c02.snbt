@@ -78,40 +78,40 @@
     },
     {
       "id": "4020000000000004",
-      "title": "[A] 魔骨阔剑",
-      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
-      "icon": "eternal_starlight:bonemore",
+      "title": "[A] 星火斧",
+      "subtitle": "永恒星光 · 锻造台由热泉石斧配星火与升阶模板锻造",
+      "icon": "eternal_starlight:starfire_axe",
       "x": -5.625,
       "y": -9.15,
       "description": [
-        "「魔骨阔剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
-        "物品注册 ID：`eternal_starlight:bonemore`（背包持有即点亮，绝不消耗）。"
+        "「星火斧」是永恒星光维度代表兵器，在锻造台由「热泉石斧」搭配「星火」与星火升阶锻造模板（产自傀儡锻造厂/诅咒花园宝箱）升阶锻造获得。",
+        "物品注册 ID：`eternal_starlight:starfire_axe`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
         {
           "id": "4021000000000004",
           "type": "item",
-          "item": "eternal_starlight:bonemore",
+          "item": "eternal_starlight:starfire_axe",
           "consume_items": false
         }
       ]
     },
     {
       "id": "4020000000000005",
-      "title": "[A] 血丝弓",
-      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
-      "icon": "eternal_starlight:bow_of_blood",
+      "title": "[A] 流璃斧",
+      "subtitle": "永恒星光 · 锻造台由永冻石斧配流璃与升阶模板锻造",
+      "icon": "eternal_starlight:flowglaze_axe",
       "x": -4.375,
       "y": -9.15,
       "description": [
-        "「血丝弓」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
-        "物品注册 ID：`eternal_starlight:bow_of_blood`（背包持有即点亮，绝不消耗）。"
+        "「流璃斧」是永恒星光维度代表兵器，在锻造台由「永冻石斧」搭配「流璃」与流璃升阶锻造模板（产自傀儡锻造厂/诅咒花园宝箱）升阶锻造获得。",
+        "物品注册 ID：`eternal_starlight:flowglaze_axe`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
         {
           "id": "4021000000000005",
           "type": "item",
-          "item": "eternal_starlight:bow_of_blood",
+          "item": "eternal_starlight:flowglaze_axe",
           "consume_items": false
         }
       ]
@@ -258,20 +258,20 @@
     },
     {
       "id": "402000000000000D",
-      "title": "[A] 魔窟剑客之剑",
-      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
-      "icon": "eternal_starlight:doomeden_rapier",
+      "title": "[A] 辛果斧",
+      "subtitle": "永恒星光 · 锻造台由瘴紫石斧配辛果与升阶模板锻造",
+      "icon": "eternal_starlight:pungency_fruit_axe",
       "x": 5.625,
       "y": -9.15,
       "description": [
-        "「魔窟剑客之剑」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
-        "物品注册 ID：`eternal_starlight:doomeden_rapier`（背包持有即点亮，绝不消耗）。"
+        "「辛果斧」是永恒星光维度代表兵器，在锻造台由「瘴紫石斧」搭配「辛果」与辛果升阶锻造模板（通过诡秘食尸鬼以物易物获得）升阶锻造获得。",
+        "物品注册 ID：`eternal_starlight:pungency_fruit_axe`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
         {
           "id": "402100000000000D",
           "type": "item",
-          "item": "eternal_starlight:doomeden_rapier",
+          "item": "eternal_starlight:pungency_fruit_axe",
           "consume_items": false
         }
       ]
@@ -518,20 +518,20 @@
     },
     {
       "id": "402000000000001A",
-      "title": "[A] 魔窟魔杖",
-      "subtitle": "永恒星光 · 星光矿材锻造或地牢探索兵器",
-      "icon": "eternal_starlight:living_arm",
+      "title": "[A] 虚素斧",
+      "subtitle": "永恒星光 · 终阶虚素锭与木棍合成的高阶战斧",
+      "icon": "eternal_starlight:unrealium_axe",
       "x": 4.375,
       "y": -7.9,
       "description": [
-        "「魔窟魔杖」是永恒星光维度代表兵器，产出于 A01「永恒星光」维度的特色矿材锻造、合金炉冶炼或星光遗迹探索，配方请查 JEI 或《漠光石板》。",
-        "物品注册 ID：`eternal_starlight:living_arm`（背包持有即点亮，绝不消耗）。"
+        "「虚素斧」是永恒星光维度终阶代表兵器，使用在合金炉熔炼出的「虚素锭」搭配木棍于工作台直接合成获得。",
+        "物品注册 ID：`eternal_starlight:unrealium_axe`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
         {
           "id": "402100000000001A",
           "type": "item",
-          "item": "eternal_starlight:living_arm",
+          "item": "eternal_starlight:unrealium_axe",
           "consume_items": false
         }
       ]
@@ -1919,12 +1919,12 @@
     {
       "id": "4020000000000060",
       "title": "[D] 战斗牌子",
-      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "subtitle": "匠魂远古工具 · 不可普通合成，堡垒遗迹与猪灵战利品获取",
       "icon": "tconstruct:battlesign",
       "x": -6.875,
       "y": 2.95,
       "description": [
-        "「战斗牌子」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "「战斗牌子」：属于 L05《匠魂》「远古工具」，无法在工匠站或工匠砧直接组装，需通过探索下界堡垒遗迹宝箱、猪灵以物易物、抢夺猪灵手持装备或流浪商人交易获得（不限随机材质 NBT，拿到即点亮）！",
         "物品注册 ID：`tconstruct:battlesign`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
@@ -2079,12 +2079,12 @@
     {
       "id": "4020000000000068",
       "title": "[D] 熔炼锅",
-      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "subtitle": "匠魂远古工具 · 不可普通合成，地牢雪屋寻宝与战利品获取",
       "icon": "tconstruct:melting_pan",
       "x": 3.125,
       "y": 2.95,
       "description": [
-        "「熔炼锅」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "「熔炼锅」：属于 L05《匠魂》「远古工具」，无法在工匠站或工匠砧普通合成，需通过地牢、雪屋战利品箱，僵尸掉落，击退袭击后盔甲匠礼物或流浪商人交易获得（不限随机材质 NBT，拿到即点亮）！",
         "物品注册 ID：`tconstruct:melting_pan`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
@@ -2179,12 +2179,12 @@
     {
       "id": "402000000000006D",
       "title": "[D] 喷流刃",
-      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "subtitle": "匠魂远古工具 · 不可普通合成，宝藏沉船与垂钓战利品获取",
       "icon": "tconstruct:swasher",
       "x": -5.625,
       "y": 4.2,
       "description": [
-        "「喷流刃」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "「喷流刃」：属于 L05《匠魂》「远古工具」，无法在工匠站或工匠砧普通合成，需通过埋藏的宝藏与沉船宝箱、溺尸或凋灵骷髅掉落、钓鱼或流浪商人交易获得（不限随机材质 NBT，拿到即点亮）！",
         "物品注册 ID：`tconstruct:swasher`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
@@ -2239,12 +2239,12 @@
     {
       "id": "4020000000000070",
       "title": "[D] 战镐",
-      "subtitle": "匠魂本体武器原型 · 不限部件材质，组装即点亮",
+      "subtitle": "匠魂远古工具 · 不可普通合成，矿井前哨站寻宝与战利品获取",
       "icon": "tconstruct:war_pick",
       "x": -1.875,
       "y": 4.2,
       "description": [
-        "「战镐」：属于 L05《匠魂》核心武器原型，在工匠站或工匠砧用任意材质拼装出成品（不限材质与强化 NBT）即可点亮！",
+        "「战镐」：属于 L05《匠魂》「远古工具」，无法在工匠站或工匠砧普通合成，需通过废弃矿井、掠夺者前哨站战利品箱，卫道士/僵尸村民掉落，武器匠礼物或流浪商人交易获得（不限随机材质 NBT，拿到即点亮）！",
         "物品注册 ID：`tconstruct:war_pick`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
@@ -2319,12 +2319,12 @@
     {
       "id": "4020000000000074",
       "title": "[D] 吹箭筒",
-      "subtitle": "Tinker Things 匠魂拓展武器原型 · 不限材质",
+      "subtitle": "Tinker Things 拓展武器 · 工作台以「竹子 + 纸 + 竹子」直接合成",
       "icon": "tinkers_things:blowpipe",
       "x": 3.125,
       "y": 4.2,
       "description": [
-        "「吹箭筒」：属于 L05「Tinker Things」新增模块化武器原型，在工匠站或工匠砧用任意材质组装出炉即可点亮。",
+        "「吹箭筒」：属于 L05「Tinker Things」特色远程武器，在普通工作台按竖排「竹子 + 纸 + 竹子」直接合成即可出炉点亮（后续可在工匠站为其加持多种药水强化）。",
         "物品注册 ID：`tinkers_things:blowpipe`（背包持有即点亮，绝不消耗）。"
       ],
       "tasks": [
